@@ -1,0 +1,20 @@
+<section id="v-prompts" hidden>
+    <h2>공통 스타일</h2>
+    <p class="note">모든 장면 프롬프트 앞에 붙여 그림체를 맞춥니다. 화면 비율은 16:9로 생성하세요.</p>
+    <div class="pcard"><div class="prompt" id="style"></div><div><button type="button" class="copy" data-copy="style">복사</button></div></div>
+    <h2>캐릭터 고정 묘사</h2>
+    <p class="note">인물이 나오는 장면마다 같은 묘사를 넣어야 얼굴과 옷이 유지됩니다.</p>
+    <div id="charp" style="display:flex;flex-direction:column;gap:10px"></div>
+    <h2>캐릭터 스탠딩</h2>
+    <p class="note">대사창에 뜨는 인물 그림입니다. 장면 그림에서 얼굴을 맞추는 참조로도 썼습니다. 배경을 지운 파일을 <code>images</code> 폴더에 넣고 코드의 <code>SPRITE</code> 목록에 연결합니다. 표정은 같은 프롬프트 끝의 표정 단어만 바꿔 여러 장 뽑으세요.</p>
+    <div class="pcard"><div class="prompt" id="spstyle"></div><div><button type="button" class="copy" data-copy="spstyle">복사</button></div></div>
+    <div id="splist" style="display:flex;flex-direction:column;gap:10px"></div>
+    <h2>장면별 프롬프트</h2>
+    <div id="plist" style="display:flex;flex-direction:column;gap:10px"></div>
+    <h2>배경음 (ElevenLabs)</h2>
+    <p class="note">끊김 없이 반복되는 연주곡 5곡입니다. 파일은 <code>audio/</code> 폴더에 있고, 코드의 <code>BGM</code> 목록에서 장면별 곡을 바꿀 수 있습니다.</p>
+    <div id="bgmlist" style="display:flex;flex-direction:column;gap:10px"></div>
+    <h2>효과음 (ElevenLabs)</h2>
+    <p class="note">짧은 효과음 8종입니다. <code>SFX</code> 목록의 <code>file</code> 경로를 채우면 됩니다.</p>
+    <div id="sfxlist" style="display:flex;flex-direction:column;gap:10px"></div>
+  </section>
