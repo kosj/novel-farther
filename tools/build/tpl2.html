@@ -153,16 +153,23 @@ h1 span{display:inline-block;clip-path:inset(0 100% 0 0);animation:write 1.5s .3
 @keyframes fall{0%{opacity:0}20%{opacity:1}100%{transform:translateY(40px) rotate(18deg);opacity:0}}
 
 /* 대사창 */
-.box{position:absolute;left:50%;bottom:calc(16px + var(--safe-b));transform:translateX(-50%);width:min(980px,calc(100% - 24px));min-height:150px;padding:30px 22px 26px;border:3px solid var(--ink);border-radius:6px;background:repeating-linear-gradient(rgba(241,243,246,.95) 0 31px,rgba(225,230,238,.95) 31px 32px);box-shadow:0 12px 34px rgba(0,0,0,.38);z-index:3;transition:opacity .35s,transform .35s,border-radius .3s,background .3s}
-.box.hid{opacity:0;transform:translate(-50%,26px);pointer-events:none}
+.box{position:absolute;left:50%;bottom:calc(16px + var(--safe-b));transform:translateX(-50%);width:min(980px,calc(100% - 24px));min-height:150px;padding:30px 22px 26px;border:3px solid transparent;border-radius:6px;z-index:3;transition:transform .35s,border-radius .3s}
+/* 대사창의 바탕·테두리·그림자는 ::before 에 그리고, 숨기고 보일 때는 대사창 전체가 아니라 안의 부품을 하나씩 흐리게 합니다.
+   얼굴 창의 흐림(backdrop-filter)은 조상 요소가 반투명한 동안 꺼져서, 대사창 전체를 흐리게 하면 흐림이 늦게 켜지며 깜박입니다. */
+.box::before{content:"";position:absolute;inset:-3px;z-index:-1;border:3px solid var(--ink);border-radius:inherit;background:repeating-linear-gradient(rgba(241,243,246,.95) 0 31px,rgba(225,230,238,.95) 31px 32px);box-shadow:0 12px 34px rgba(0,0,0,.38);transition:opacity .35s}
+.box > .text,.box > .next{transition:opacity .35s}
+.box > .who{transition:left .3s,opacity .35s}
+.box.hid{transform:translate(-50%,26px);pointer-events:none}
+.box.hid::before,.box.hid > .who,.box.hid > .text,.box.hid > .next,.box.hid .face .win,.box.hid .emote{opacity:0}
 .who{position:absolute;top:-17px;left:14px;font-family:var(--display);font-size:27px;line-height:1;padding:4px 14px 2px;background:var(--lamp);border:2px solid var(--ink);border-radius:3px;transform:rotate(-2deg);transition:left .3s;white-space:nowrap}
 .who:empty{display:none}
 .box.hasface .who{left:calc(var(--fs) + 30px)}
 .text{margin:0;font-size:clamp(16px,2.15vh,19px);line-height:32px;white-space:pre-wrap;min-height:64px;max-width:40em}
 .text.narr{color:var(--ink-soft)}
 .text.thought{color:#4a5576}
-.box.thinking{background:repeating-linear-gradient(rgba(233,237,245,.95) 0 31px,rgba(218,224,236,.95) 31px 32px);border-style:dashed}
-.box.sms{border-radius:22px;background:rgba(255,255,255,.97);border-width:2px;animation:buzz .5s}
+.box.thinking::before{background:repeating-linear-gradient(rgba(233,237,245,.95) 0 31px,rgba(218,224,236,.95) 31px 32px);border-style:dashed}
+.box.sms{border-radius:22px;animation:buzz .5s}
+.box.sms::before{background:rgba(255,255,255,.97);border-width:2px}
 .box.sms .who{background:#bfe3c8}
 .box.sms.reply{animation:none}
 .box.sms.reply .who{background:#cfe0f5}
@@ -174,11 +181,14 @@ h1 span{display:inline-block;clip-path:inset(0 100% 0 0);animation:write 1.5s .3
 /* 얼굴 창: 테두리와 그림이 한 덩어리(.win)로 움직여서, 표정 연출 중에 뒤 바탕이 드러나지 않습니다 */
 .face{position:absolute;left:14px;bottom:calc(100% - 26px);width:var(--fs);aspect-ratio:1/1.12;overflow:visible;z-index:4}
 /* 3D 얼굴은 배경을 걷어 낸 그림이라, 창 뒤로 지금 장면이 흐리게 비칩니다(장면의 감정 연출 색도 그대로) */
-.face .win{position:absolute;inset:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 36%,rgba(255,247,232,.4),rgba(255,247,232,.12) 60%,rgba(18,24,46,.22));-webkit-backdrop-filter:blur(9px) saturate(1.15);backdrop-filter:blur(9px) saturate(1.15);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.face .win{position:absolute;inset:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 36%,rgba(255,247,232,.4),rgba(255,247,232,.12) 60%,rgba(18,24,46,.22));-webkit-backdrop-filter:blur(9px) saturate(1.15);backdrop-filter:blur(9px) saturate(1.15);box-shadow:0 8px 20px rgba(0,0,0,.3);transition:opacity .25s}
+/* 처음 나타날 때는 창 자신만 흐리게 띄웁니다(창 자신의 투명도는 흐림을 끄지 않습니다) */
+.face.enter .win{opacity:0;transition:none}
 .face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%;opacity:0;transition:opacity .18s;transform-origin:50% 100%}
 .face img.on{opacity:1}
 .face.pop{animation:pop .45s cubic-bezier(.2,1.5,.4,1)}
-@keyframes pop{from{transform:translateY(16px) scale(.84);opacity:0}}
+/* 크기만 바꿉니다. .face 에 opacity 를 걸면 안쪽 창의 흐림이 애니메이션이 끝날 때까지 꺼집니다 */
+@keyframes pop{from{transform:translateY(16px) scale(.84)}}
 .face.talk img.on{animation:talk .3s ease-in-out infinite alternate}
 @keyframes talk{to{transform:scale(1.02)}}
 .face.e-l .win{animation:hop .5s}
@@ -243,7 +253,9 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .wipe{position:absolute;inset:0;pointer-events:none;z-index:8;background:linear-gradient(100deg,transparent 30%,rgba(255,250,235,.85) 50%,transparent 70%);transform:translateX(-110%)}
 .wipe.go{animation:wipe .9s ease-in-out}
 @keyframes wipe{to{transform:translateX(110%)}}
-#game.bare .box,#game.bare .gear,#game.bare .loc,#game.bare .badge,#game.bare .face{opacity:0;pointer-events:none}
+#game.bare .gear,#game.bare .loc,#game.bare .badge{opacity:0;pointer-events:none}
+#game.bare .box{pointer-events:none}
+#game.bare .box::before,#game.bare .box > .who,#game.bare .box > .text,#game.bare .box > .next,#game.bare .face .win,#game.bare .emote{opacity:0}
 #game.bare .box{transform:translate(-50%,30px)}
 
 /* 엔딩 */
@@ -1027,6 +1039,7 @@ function setFace(who, ex){
   const f = $("face"), was = f.hidden; f.hidden = false;
   const src = faceFile(who, ex), other = who!==faceWho;
   [...f.classList].filter(c=>c.startsWith("e-")).forEach(c=>f.classList.remove(c));
+  if(was){ f.classList.add("enter"); void f.offsetWidth; f.classList.remove("enter"); }
   if(other){ faceWho = who; f.classList.remove("pop"); void f.offsetWidth; f.classList.add("pop"); }
   if(src!==faceSrc) swapFace(src, other || was);
   void f.offsetWidth; f.classList.add("e-"+ex);
