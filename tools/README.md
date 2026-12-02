@@ -17,10 +17,11 @@
 | `build/new_scenes.json` | 대사에 맞춰 추가한 장면 (키, 이름, 효과, 프롬프트, 원본 장면) |
 | `build/i18n/` | 번역 원본. `src.json`(번역할 줄), `en/chNN.txt`·`ja/chNN.txt`(`id\|번역`), `ui.json`, 번역 규칙 `GUIDE.md` |
 | `build/i18n_*.py` | 번역 줄 추출, 줄 번호 다시 연결, 검사 |
-| `art/compose.py` | AI로 고친 그림에서 고친 부분만 원본에 합성 |
+| `art/compose.py` | AI로 고친 그림에서 고친 부분만 원본에 합성 (`--box`, `--diff`, 한 인물만 고쳤을 때 `--focus`) |
 | `art/varco_status.py`, `art/varco_fetch.py` | VARCO 플로의 결과 주소 뽑기, 내려받아 1280×720 JPG로 저장 |
 | `art/itch_art.py` | itch.io 배너(960×320)와 플레이 버튼 뒤 배경(1280×720) 만들기 |
 | `qa/playtest.py` | 헤드리스 브라우저로 처음부터 엔딩까지 자동 플레이 |
+| `qa/scene_sheet.py` | 장면 그림을 이야기 순서대로 모은 대조표. 인물 나이·옷·소품이 장면마다 이어지는지 확인 |
 
 ## 필요한 것
 
@@ -42,6 +43,18 @@ bash tools/build.sh
 
 ```
 python3 tools/art/compose.py 원본.jpg 수정본.png images/anim/bg_장면_컷.jpg --box x0,y0,x1,y1
+```
+
+**인물이 장면마다 같은지 확인** — 빌드 뒤 장 범위를 정해 대조표를 만들고, 그 장의 캐릭터 시트와 나란히 봅니다.
+
+```
+python3 tools/qa/scene_sheet.py --from 5 --to 9 --out /tmp/sheets
+```
+
+어긋난 장면은 그 나이의 캐릭터 시트를 레퍼런스로 넣어 인물만 고친 뒤, 바뀐 곳만 합성합니다.
+
+```
+python3 tools/art/compose.py 편집에넣은원본.png 수정본.png images/anim/bg_장면.jpg --focus --base images/anim/bg_장면.jpg
 ```
 
 **출시 전 확인**
