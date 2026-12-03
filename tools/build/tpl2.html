@@ -76,7 +76,7 @@ h1 span{display:inline-block;clip-path:inset(0 100% 0 0);animation:write 1.5s .3
 .menu button:hover,.menu a:hover{background:var(--lamp);transform:translateY(-2px)}
 .menu .main{background:var(--lamp);font-family:var(--display);font-size:32px;line-height:1.05;padding:8px 16px}
 .menu small{font-family:var(--body);font-size:13px;color:var(--ink-soft)}
-.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.row3{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .row3 button,.row3 a{font-size:15px;justify-content:center;padding:9px 6px}
 
 /* ---------- 게임 무대 ---------- */
@@ -332,9 +332,9 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 #viewer img{max-width:100%;max-height:80vh;border:3px solid var(--paper);border-radius:4px;display:block;animation:sheetup .35s}
 #viewer .vname{font-family:var(--display);font-size:32px;color:var(--paper);line-height:1}
 
-/* ---------- 갤러리, 제작 자료 (스크롤 화면) ---------- */
+/* ---------- 갤러리 (스크롤 화면) ---------- */
 .screen{max-width:900px;margin:0 auto;padding:calc(16px + var(--safe-t)) 16px 48px;display:flex;flex-direction:column;gap:14px}
-#gallery,#docs{background-image:radial-gradient(var(--paper-2) 1px,transparent 1.2px);background-size:18px 18px}
+#gallery{background-image:radial-gradient(var(--paper-2) 1px,transparent 1.2px);background-size:18px 18px}
 h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margin:10px 0 0;text-wrap:balance}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .note{font-size:14px;color:var(--ink-soft);margin:0}
@@ -354,39 +354,6 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 .endtile b{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.1}
 .endtile small{font-size:13px;color:var(--ink-soft);line-height:1.5}
 .endtile .lt{position:absolute;left:8px;top:8px;background:var(--lamp);border:2px solid var(--ink);border-radius:3px;font-size:12px;padding:1px 7px;letter-spacing:.1em}
-#docs section{display:flex;flex-direction:column;gap:14px}
-#docs h3{font-size:17px;margin:8px 0 0}
-#docs p{margin:0;max-width:38em}
-code,.prompt{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-.card{display:flex;flex-direction:column;gap:4px;border:2px solid var(--ink);border-radius:4px;padding:12px 14px;background:var(--paper)}
-.card b{font-family:var(--display);font-weight:400;font-size:28px;line-height:1}
-.card span{font-size:13px;color:var(--ink-soft)}
-.card p{font-size:14.5px;line-height:1.6}
-ol.chs{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;max-width:38em}
-.script{display:flex;flex-direction:column;gap:4px;font-size:15px}
-.script .bg{margin-top:10px;font-size:13px;color:var(--ink-soft);border-top:1.5px dashed var(--ink-soft);padding-top:8px}
-.script .ln b{font-weight:400;background:var(--lamp);padding:0 5px;border-radius:2px;margin-right:6px}
-.script .ln.n{color:var(--ink-soft)}
-.script .ch-box{border-left:4px solid var(--blush);padding:4px 0 4px 12px;margin:6px 0;display:flex;flex-direction:column;gap:6px}
-.script .opt{font-weight:700}
-.script .opt em{font-style:normal;font-weight:400;font-size:12px;color:var(--blush);margin-left:6px}
-.script .rep{padding-left:14px;display:flex;flex-direction:column;gap:2px}
-.pcard{border:2px solid var(--ink);border-radius:4px;padding:12px 14px;background:var(--paper);display:flex;flex-direction:column;gap:8px}
-.pcard header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px}
-.pcard header b{font-size:16px}
-.pcard header span{font-size:13px;color:var(--ink-soft)}
-.copy{font-size:14px;padding:6px 12px;border:1.5px solid var(--ink-soft);border-radius:999px;background:var(--paper)}
-.plan{display:flex;flex-direction:column;gap:8px}
-.plan .row{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start;border:2px solid var(--ink);border-radius:4px;padding:10px 12px;background:var(--paper)}
-.plan .row p{grid-column:2;font-size:14.5px;line-height:1.6}
-.pill{font-size:12px;padding:2px 10px;border-radius:999px;border:1.5px solid var(--ink);white-space:nowrap;margin-top:3px}
-.pill.done{background:var(--ink);color:var(--paper)}
-.pill.wait{border-style:dashed}
-.pill.need{background:var(--lamp)}
-.facegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
-.facegrid figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--ink-soft)}
-.facegrid img{width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:50% 8%;border:2px solid var(--ink);border-radius:8px;background:var(--paper-2)}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
@@ -409,7 +376,6 @@ ol.chs{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;ma
       <div class="row3">
         <a href="#gallery" data-i="gallery">갤러리</a>
         <button type="button" id="mSet" data-i="settings">설정</button>
-        <a href="#plan" data-i="docs">제작 자료</a>
       </div>
       <div class="langrow" role="group" aria-label="언어 · Language · 言語"><button type="button" data-l="ko" lang="ko">한국어</button><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="ja" lang="ja">日本語</button></div>
     </div>
@@ -473,18 +439,6 @@ ol.chs{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;ma
   <div class="gal" id="grid"></div>
 </main>
 
-<main id="docs" class="screen" hidden>
-  <div class="topbar">
-    <h2>제작 자료</h2>
-    <span style="display:flex;gap:6px;flex-wrap:wrap">
-      <a class="pillbtn" href="#plan" data-v="plan">기획서·대본</a>
-      <a class="pillbtn" href="#prompts" data-v="prompts">이미지·사운드 프롬프트</a>
-      <a class="pillbtn" href="#title" data-i="toTitle">타이틀로</a>
-    </span>
-  </div>
-  <!--PLAN-->
-  <!--PROMPTS-->
-</main>
 
 <div class="modal" id="menu" hidden>
   <div class="sheet" role="dialog" aria-labelledby="menuH">
@@ -1241,7 +1195,6 @@ function drawGallery(){
     ? '<button type="button" class="tile" data-k="'+k+'"><img src="'+BG[k].img+'" alt="" loading="lazy"><span>'+esc(BG[k].name)+'</span></button>'
     : '<button type="button" class="tile" disabled><div class="lock">?</div><span>'+esc(U("unseen"))+'</span></button>').join("");
 }
-/*DOCS*/
 
 /* ===== 4. 입력과 화면 전환 ===== */
 $("game").addEventListener("click", e => {
@@ -1300,16 +1253,12 @@ $("viewer").addEventListener("click", () => { $("viewer").hidden = true; });
 // 엔딩 크레딧: 누르면 멈추고 다시 누르면 흐릅니다 (사진을 오래 보고 싶을 때)
 document.querySelector(".rollwin").addEventListener("click", () => $("roll").classList.toggle("paused"));
 $("agrid").addEventListener("click", e => { const b = e.target.closest("[data-p]"); if(!b) return; $("vImg").src = photoSrc(b.dataset.p); $("vName").textContent = U("ph_"+b.dataset.p); $("viewer").hidden = false; });
-document.addEventListener("click", e => { const b = e.target.closest("[data-copy]"); if(b) copyFrom($(b.dataset.copy), b); });
 
 function route(){
   const h = location.hash.slice(1);
   const was = view;
-  view = ["play","gallery","plan","prompts"].includes(h) ? h : "title";
+  view = ["play","gallery"].includes(h) ? h : "title";
   $("title").hidden = view!=="title"; $("game").hidden = view!=="play"; $("gallery").hidden = view!=="gallery";
-  $("docs").hidden = !(view==="plan"||view==="prompts");
-  $("v-plan").hidden = view!=="plan"; $("v-prompts").hidden = view!=="prompts";
-  document.querySelectorAll("#docs [data-v]").forEach(a=>{ if(a.dataset.v===view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   $("menu").hidden = true; $("logm").hidden = true; $("viewer").hidden = true;
   clearTimeout(autoT); clearInterval(timer); typing = false;
   if(view==="play"){
@@ -1349,7 +1298,7 @@ function start(saved){
   if(saved && typeof saved.i==="number" && S[saved.i]) store(SAVE, saved);
   avifOK.then(ok => {
     AVIF = ok;
-    setPics(); buildDocs(); applyLang(conf.lang, false, route);
+    setPics(); applyLang(conf.lang, false, route);
     setTimeout(preload, 1200);
   });
 }

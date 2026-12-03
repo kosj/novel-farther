@@ -194,14 +194,15 @@ AVS = sorted('images/anim/' + f[:-5] + '.jpg' for f in os.listdir(IMGD + 'images
 for v in BGo.values(): v['img'] = v['img'].replace('images/anim/', 'images/').replace('images/', 'images/anim/')
 for k in BGo:
     assert any(os.path.exists(IMGD + 'images/anim/bg_%s.%s' % (k, e)) for e in ('jpg', 'avif')), k
+def noP(v):
+    return {a: b for a, b in v.items() if a != 'p'}
+
 data = '\n'.join([
- 'const STYLE = %s;' % J(C['STYLE']), 'const CHARS = %s;' % J(C['CHARS']), 'const SP_STYLE = %s;' % J(C['SP_STYLE']), 'const SP = %s;' % J(SP),
- 'const PLAN = %s;' % J(PLAN),
- '// 장면: img 그림, fx 입자 효과(rain snow petal leaf motes firefly star confetti none), p 생성 프롬프트',
- 'const BG = {\n' + ',\n'.join('  %s:%s' % (k, J(v)) for k, v in BGo.items()) + '\n};',
+ '// 장면: img 그림, fx 입자 효과(rain snow petal leaf motes firefly star confetti none). 생성 프롬프트(p)는 cur_consts.json에만 두고 게임에는 넣지 않습니다.',
+ 'const BG = {\n' + ',\n'.join('  %s:%s' % (k, J(noP(v))) for k, v in BGo.items()) + '\n};',
  S_src.strip(),
- 'const CAST = %s;' % J(CAST), 'const CHAPTERS = %s;' % J(CHAPTERS),
- 'const BGM = %s;' % J(BGM), 'const SFX = %s;' % J(C['SFX']),
+ 'const CHAPTERS = %s;' % J(CHAPTERS),
+ 'const BGM = %s;' % J({k: noP(v) for k, v in BGM.items()}), 'const SFX = %s;' % J({k: noP(v) for k, v in C['SFX'].items()}),
  '// 그림 파일: AVS는 AVIF로 줄인 장면 그림(원래 JPG 경로로 적음). AVIF를 못 여는 브라우저는 OLD(마지막 JPG 판)에서 같은 그림을 받습니다.',
  'const AVS = new Set(%s);' % J(AVS),
  'const OLD = "https://raw.githubusercontent.com/kosj/novel-farther/d6e325e/";',
@@ -215,34 +216,9 @@ data = '\n'.join([
  '  "지수": () => "jisoo", "어머니": () => "mom", "아버지": () => "dad", "박민호": () => "minho", "정민": () => "jm", "혜린": () => "hr",',
  '};',
 ])
-docs = open('cur_docs.js').read().replace("+firstCh[k]+'장 · '", "+(firstCh[k] ? firstCh[k]+'장' : '선택지')+' · '")
-old_line = '''  const line = n => '<div class="ln'+(n[0]===""?" n":"")+'">'+(n[0]?'<b>'+esc(n[0]==="책"?"<우리 아빠>":n[0])+'</b>':"")+esc(n[1])+'</div>';'''
-assert old_line in docs
-docs = docs.replace(old_line, '''  const FLAGN = {r:"용기", h:"솔직", cf:"고백", love:"사랑"};
-  const flags = f => (f||[]).map(x=>(FLAGN[x[0]]||x[0])+(x[1]==="="?" ":x[1])+x[2]).join(", ");
-  const cond = c => (c||[]).map(x=>x.replace(/^!/,"아님 ").replace(/^(\\w+)/, m=>FLAGN[m]||m)).join(" 그리고 ");
-  const line = n => !Array.isArray(n) ? (n.bg ? '<div class="bg">장면 · '+esc(BG[n.bg].name)+'</div>' : "") : '<div class="ln'+(n[0]===""?" n":"")+'">'+(n[0]?'<b>'+esc(n[0]==="책"?"<우리 아빠>":n[0])+'</b>':"")+esc(n[1])+'</div>';''')
-old_c = '''    if(n.c) return '<div class="ch-box">'+n.c.map(o=>'<div><span class="opt">▶ '+esc(o.t)+'<em>자존감 '+(o.d>0?"+":"")+o.d+'</em></span><div class="rep">'+o.r.map(line).join("")+'</div></div>').join("")+'</div>';'''
-assert old_c in docs
-docs = docs.replace(old_c, '''    if(n.c) return '<div class="ch-box">'+(n.q?'<div class="bg">선택 · '+esc(n.q)+'</div>':'')+n.c.map(o=>'<div><span class="opt">▶ '+esc(o.t)+'<em>자존감 '+(o.d>0?"+":"")+o.d+(o.f?' · '+esc(flags(o.f)):'')+'</em></span><div class="rep">'+o.r.map(line).join("")+'</div></div>').join("")+'</div>';
-    if(n.cnd) return '<div class="ch-box"><span class="opt">조건 · '+esc(cond(n.cnd))+'</span><div class="rep">'+n.a.map(line).join("")+'</div><span class="opt">그 밖</span><div class="rep">'+n.b.map(line).join("")+'</div></div>';
-    if(n.lb) return '<div class="bg">◆ 갈래 지점 · '+esc(n.lb)+'</div>';
-    if(n.go) return '<div class="bg">→ '+esc(n.go)+(n.if?' (조건: '+esc(cond(n.if))+')':'')+'</div>';
-    if(n.set) return '<div class="bg">기록 · '+esc(flags(n.set))+'</div>';
-    if(n.end) return '<h3>엔딩 '+esc(n.end)+' · '+esc(ENDS[n.end].t)+'</h3>';''')
-docs += '''
-function buildFaces(){
-  const sets=[["한정우 30대","jw30"],["한정우 40대","jw40"],["서윤 7세","sy7"],["서윤 10세","sy10"],["서윤 12세","sy12"],["서윤 15세","sy15"],["서윤 18세","sy18"],["서윤 20세","sy20"],["윤지수","jisoo"],["어머니","mom"],["아버지","dad"],["박민호","minho"],["한정민","jm"],["이혜린","hr"]];
-  const ex=[["n","보통"],["s","미소"],["l","활짝"],["sad","슬픔"],["cry","눈물"],["sur","놀람"],["ang","화남"],["emb","부끄러움"],["wor","걱정"],["tsm","눈물 고인 미소"],["ser","진지"],["tir","지침"],["pout","삐침"],["smk","장난"],["thk","머뭇"],["pan","당황"]];
-  $("faces").innerHTML = sets.map(s=>'<h3>'+s[0]+'</h3><div class="facegrid">'+ex.map(e=>'<figure><img loading="lazy" src="images/anim/face_'+s[1]+'_'+e[0]+'.webp" alt=""><figcaption>'+e[1]+'</figcaption></figure>').join("")+'</div>').join("");
-}
-'''
-docs = docs.replace('function buildDocs(){', 'function buildDocs(){\n  buildFaces();', 1)
-plan = open('cur_plan.html').read()
-plan = plan.replace('<div class="plan" id="plan"></div>', '<div class="plan" id="plan"></div>\n    <h2>표정 16종</h2>\n    <p class="note">대사 1,087줄 모두에 내용에 맞는 표정을 직접 지정해 두었습니다. 대본에서는 <code>서윤[cry]:</code>처럼 적습니다. 표정이 없는 새 대사에는 자동으로 붙습니다.</p>\n    <div id="faces"></div>', 1)
-prom = open('cur_prom.html').read()
+# 제작 자료 화면(기획서·대본·프롬프트)은 2026-12-04에 게임에서 뺐습니다. 원본은 cur_docs.js, cur_plan.html, cur_prom.html에 남아 있습니다.
 t = open('tpl2.html').read()
-out = t.replace('/*DATA*/', data).replace('/*DOCS*/', docs).replace('<!--PLAN-->', plan).replace('<!--PROMPTS-->', prom)
+out = t.replace('/*DATA*/', data)
 open(ROOT + 'index.html', 'w').write(out)
 open(CHECK_JS, 'w').write(out.split('<script>')[1].split('</script>')[0])
 print(len(out), 'bg', len(BGo))

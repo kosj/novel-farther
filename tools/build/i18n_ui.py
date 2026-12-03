@@ -11,7 +11,6 @@ UI = {
  'newNote':    ['한 번 더 누르면 저장을 지우고 시작', 'Tap again to erase your save and start over', 'もう一度押すとセーブを消してはじめから'],
  'gallery':    ['갤러리', 'Gallery', 'ギャラリー'],
  'settings':   ['설정', 'Settings', '設定'],
- 'docs':       ['제작 자료', 'Making Of (Korean)', '制作資料（韓国語）'],
  'autoBadge':  ['자동', 'Auto', 'オート'],
  'gearLabel':  ['메뉴 열기', 'Open menu', 'メニューを開く'],
  'bookLab':    ['<우리 아빠> 중에서', 'From <My Dad>', '『うちのパパ』より'],
