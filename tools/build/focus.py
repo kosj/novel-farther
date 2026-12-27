@@ -2,12 +2,12 @@
 # 엔진이 말하는 사람 쪽으로 화면을 옮깁니다. 맨 앞에 적은 사람이 장면이 열릴 때 보이는 곳입니다.
 # j 정우 s 서윤 k 지수 m 어머니 f 아버지 h 혜린 y 정민 b 민호 e 은정 x 민경·남자 c 대표 t 담임·팀장 g 지호 엄마·경비 p 교수 o 물건·그 밖
 FOCUS = '''
-airport j20 s76|airport_hug j42 s55|airport_talk s33 j74|alley_run j35|alley_sign j33|alley_sign_two j30 k50|allnighter j36 b73|allnighter_collapse j30 b68|allnighter_minho j36 b73
+airport j20 s76|airport_hug j42 s55|airport_talk s33 j74|alley_run j35|alley_sign j33|alley_sign_two j30 k50|allnighter j36 b73|allnighter_alone j62|allnighter_collapse j30 b68|allnighter_minho j36 b73
 art_award s57 t22 j78|artroom s50|aunt_kimbap h60 j37 s16|aunt_kimbap_door h73 j27 m42|aunt_kimbap_sign h52 s25|aunt_kimbap_talk j28 h64|aunt_shop j24 h68 s86|backs100 s60 j30|backs100_backs o45
 backs100_folder s60 j25|backs100_laugh s78 j42|bday_bed s27 j64|bday_search j60|beach s63 j34|beach_erase s57 j82|beach_interview j36 s66|beach_pinky j27 s73|beach_sad s65 j34|bestseller k30 o75
 bike s61 f16 j37|bike_hold s54 f25 j78|bike_nightride j33 s84|bike_palm s46 f33 j77|bike_porch f28 j55|bike_yardbike s62 f24 j82|birthday s55 j28|birthday_balloons s33 j77|blind_date e80 j36
-book k28 j62|book_angry k30 j66|book_angry_smile k32 j73|book_bookmarks k40|book_choose j66 k22|book_ledger j56 k20|book_name k26 j63|book_night k28 j70 o55|book_night_postcard k36 j85
-book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_rain k30 j63|book_window j30 k76 x64|brochure j42|bus_home j37 s54|busstop k55 j39|busstop_bookmark o45|busstop_bus k66 j25|cafe j37|cafe_breakup e34 j81
+book k28 j62|book_angry k30 j66|book_angry_smile k46|book_bookmarks k40|book_choose j66 k22|book_ledger j56 k20|book_name k26 j63|book_night k28 j70 o55|book_night_postcard k36 j85
+book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_rain k30 j63|book_window j30 k76 x64|brochure j42|bus_home j37 s54|busstop k55 j39|busstop_bookmark o45|busstop_bus k66 j25|cafe j37|cafe_breakup e52
 call j30 s74|call_cry j30 s78|call_cry_kimbap j37|call_pinky s67|campus j46 s85 p24|campus_file s56 j87 p27|campus_walk j35 s63|car_back j72 h30 s38|chilsun_sea s57 h35 j12|chilsun_sea_beer j26 y66
 chilsun_sea_family f50 s65 m33 h85 y14 j14|chuseok k52 m24 j86|chuseok_drawings f36 j66|chuseok_lying j28 m57 k78|chuseok_whisper k50 h33 j85|commute_call j45|cooking s79 j20|cooking_apron j25 g66 s45
 cooking_stare s77 j20|coupon j55|desk s32 j70|desk_postit s38 j72|desk_shock s30 j70|dishes s60 j43|dishes_before j33 s71|door j41|door_brown o45|door_crack j45|door_knock j45|door_note o45
@@ -15,7 +15,7 @@ dorm j50 s23 k82|dorm_detective k80 s23 j53|dorm_kitchen j47|dorm_kitchen_togeth
 ex_cafe j30 x83|ex_cafe_umbrellas j30 x80|ex_call j47|ex_window j33 s60 x73|ex_window_arm s48 j32|exhibition s28 j43 o80|flu s30 j65|flu_dawn j58 s33|framed s63 j22|freezer s30 j72|friend_visit j32 s65
 gate_lanyard j58 s40|grad_party j80 s43 m12 f24|grad_party_announce f40 m12 j83|grad_party_award j80 s42 m12 f25|graduation s34 j58|hairpin s70 j35|hand_sketch s66 j28|hangang e71 j30|hill k65 j28
 hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hosp_room_angry k32 j80|hosp_room_hand k38 j85|hospital k53 j35|hospital_hall k12 j12|hospital_bed m65 j30|hospital_mom j50 m20 k82
-hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60|k1_question_hunt s32 j58|k1_question_pin s32 j58|k1_question_sad s32 j58
+hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60|k1_question_hunt s57 j57|k1_question_pin s56 j56|k1_question_sad s32 j58
 kamo_night s50 j37|kamo_night_cry s55 j38|kamo_umbrella j35 k53|kamo_umbrella_apart j23 k66|kamo_umbrella_bridge s40|kamogawa j28 k66|kamogawa_hands k57 j34|kamogawa_leave s78 k33 j20|kansai s32 j70
 kansai_bento s25 j57 k83|kansai_bento_solo s30 j70|kansai_cry j70 s30|kansai_gate j36 k66|kansai_hug j49 s47|kansai_immigration j26 o80|kansai_sign s48|kimjang s24 m45 f68 j88|kimjang_hug f58 s45|kitchen j55
 kitchen_hair s54 j40|kitchen_hair_mirror s54 j35|kitchen_lesson j33 s66|kitchen_lesson_burst s66 j34|kitchen_teen j28 s78|lan_braid j58|living j35|living_ramen j35|lonely j32 o85|lonely_fridge j43
