@@ -164,6 +164,7 @@ PLACE = {
   'ward': 'hospital hosp_room',
   'shop': 'book book_night book_notice trio_call',
   'garden': 'yard yard_bye wed wed_call chuseok picnic_box campus kimjang',
+  'room': 'living side_job notice freezer mom_call scarf desk door',
 }
 for p, ks in PLACE.items():
     for k in ks.split():

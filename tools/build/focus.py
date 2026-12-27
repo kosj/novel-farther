@@ -21,7 +21,7 @@ kamo_night s50 j37|kamo_night_cry s55 j38|kamo_umbrella j35 k53|kamo_umbrella_ap
 kansai_bento s25 j57 k83|kansai_bento_solo s30 j70|kansai_cry j70 s30|kansai_gate j36 k66|kansai_hug j49 s47|kansai_immigration j26 o80|kansai_sign s48|kimjang s24 m45 f68 j88|kimjang_hug f58 s45|kitchen j55
 kitchen_hair s54 j40|kitchen_hair_loose s35 j74|kitchen_hair_mirror s54 j35|kitchen_lesson j33 s66|kitchen_lesson_burst s66 j34|kitchen_teen j28 s78|kitchen_teen_cake j24 s77 o42|lan_braid j58|living j35|living_ramen j35|lonely j32 o85|lonely_fridge j43
 lonely_wallet j38|lonely_window j35 o75|lunchbox_night j33|meeting_call j42|menu_board j50 b25|mom_call s66 j35|night_phone j38|notice s34 j62|notice_bag o55|notice_cry s34 j64|notice_iron j45 s78
-office b70 j40|office_ceo c28 j68|office_credits b42 j46|office_down j35 b68|office_matchmake b33 j74|officekid s65 j38|officekid_boss s57 t75 j35|officekid_char1 s58 j38|officekid_paper j40 s67
+office b70 j40|office_ceo c28 j68|office_credits b42 j46|office_down j35 b68|office_matchmake b33 j74|office_sunday j60|officekid s65 j38|officekid_boss s57 t75 j35|officekid_char1 s58 j38|officekid_paper j40 s67
 officekid_staff s60 t28 j66|paper_board s42|parents_leave m33 s26 f64 j84|parents_move s38 j20 m50 f78|peephole s34 o62|photos s55 j38|photos_dol o45|photos_doorway s33 j75|picnic_box s50|plane k53 j27
 plane_solo j37|pojang j40 k70|pojang_alone j63|pojang_pinky k66 j32|pojang_snow j38 k65|portfolio s36 j62|portfolio_cover o50|portfolio_log s38 j62|postit j50|proof o44|proof_cover o55|proof_lastpage o45
 proof_minho_book b27 j73|proof_minho_talk j70 b27|proof_pages o45|rain_eaves s71 j42|rain_eaves_sketch s71 j43|scarf s28 j55|scarf_lap s27 j69|school_gate j66 g22|school_office s38 j20 t82|server_down j45

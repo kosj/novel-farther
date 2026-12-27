@@ -1003,7 +1003,7 @@ function setBgm(id){
   else bgmTo(t.file);
 }
 /* 장소 소리(파도, 매미, 강물, 사무실…): 같은 파일 두 개를 1.6초 겹쳐 이어서 이음매가 들리지 않게 돕니다 */
-const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46, ward:.36, shop:.44, garden:.4};
+const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46, ward:.36, shop:.44, garden:.4, room:.5};
 let place = null, placeId = "";
 function placeTick(){
   const p = place; if(!p) return;

@@ -101,16 +101,36 @@
 1202|I won't come back.
 1203|You don't have to. I'm saying go knowing there's a place to come back to.
 1204|Seoyun nodded, then suddenly buried her face in Father's back. Flustered, he froze with his chili-stained hands in the air.
-1205|January. The interview. Seoyun went to Kyoto on her own. Her first time on a plane.
-1206|I only took her as far as the airport, then spent three days at the office staring at my phone. Minho did my code reviews for me.
-1207|When she got back, Seoyun chattered in the entryway without even taking off her shoes. The Kyoto river, the tatami in the dorm, the mystery fish in the in-flight meal.
-1208|So. The interview.
-1209|The professor looked through my portfolio for a long time. All twenty pages, without skipping one.
-1210|Did he ask why you chose that school?
-1211|Yeah. I answered. Otōsan came up four times.
-1212|Not three?
-1213|It went up in the real thing. …The content is still a secret. I said I'd tell you if I got in.
-1214|Only then did she start taking off her shoes, then looked back to add one thing.
-1215|The professor smiled. And he said, “Show me that character when it's finished.”
-1216|Character? What character?
-1217|I told you, it's a secret.
+1205|January. The interview. Seoyun went to Kyoto alone. It was the first plane she'd ever been on.
+1206|I only went as far as the airport. Three days until she came back.
+1207|Three days, with her over there on her own.
+1208|(Open a map and walk her route before she does)
+1209|If it was a road she didn't know, I could trip on it first.
+1210|(Put my phone in the middle of my desk and work)
+1211|I turned the ringer all the way up. It still didn't feel like enough, so I turned on vibrate too.
+1212|For three days Minho did my code reviews for me. I had a staring contest with my phone.
+1213|Boss. Staring at it won't make it ring.
+1214|I know. I'm just afraid it'll go off while I'm blinking.
+1215|Then let's take shifts. I'll watch it. You sleep for thirty minutes. If it goes off, I'll wake you.
+1216|I meant to laugh it off, but I really did put my head down on the desk. That day I learned that you can fall asleep when someone says they'll keep watch for you.
+1217|Boss! It's here! It went off!
+1218|(text) Dad, I went into a ramen place all by myself! You order from a machine, so I didn't have to say a word!
+1219|It was pitch dark outside. The thirty minutes had passed long ago. Minho had been sitting in front of my phone all that time, his bag already on his shoulder.
+1220|That night I opened my laptop on the kitchen table and pulled up street photos of Kyoto on a map. From the station to the school, I walked it with the mouse.
+1221|A convenience store on the left at the second light. After that, a bridge. In the photos it was midsummer in Kyoto. Outside our window it was eight below.
+1222|(text) The convenience store on the left at the second light is open 24 hours. The next bridge has a low railing.
+1223|(text) …Dad, where are you right now? Don't tell me you came here.
+1224|(reply) Kitchen table. Looking at a map.
+1225|(text) That's creepy. But it's really here. The store.
+1226|I walked that route four times. By the third I had it memorized. The fourth, I just walked. Seoyun would be crossing that bridge about now, and I wanted to cross it too.
+1227|When she got back, Seoyun chattered in the entryway without even taking off her shoes. The Kyoto river, the tatami in the dorm, the mystery fish in the in-flight meal.
+1228|So. The interview.
+1229|The professor looked through my portfolio for a long time. All twenty pages, without skipping one.
+1230|Did he ask why you chose that school?
+1231|Yeah. I answered. Otōsan came up four times.
+1232|Not three?
+1233|It went up in the real thing. …The content is still a secret. I said I'd tell you if I got in.
+1234|Only then did she start taking off her shoes, then looked back to add one thing.
+1235|The professor smiled. And he said, “Show me that character when it's finished.”
+1236|Character? What character?
+1237|I told you, it's a secret.

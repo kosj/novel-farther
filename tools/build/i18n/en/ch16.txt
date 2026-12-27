@@ -1,164 +1,165 @@
-2043|Chapter 16  The Kamo River
-2044|These days, the person who laughs loudest at Studio Moonlight is me.
-2045|Boss, please stop whistling. It's louder than the keyboards.
-2046|Development of the game “My Dad” began. I found myself doing the strange job of turning my own life into code.
-2047|A game about someone being there for someone. The folder I'd confessed to my daughter by the sea at sunset. I opened it for the first time in twenty years.
-2048|A game about someone being there for someone. The folder I'd told my daughter I couldn't remember. I opened it for the first time in twenty years.
-2049|Boss, this choice here. “Dad makes kimbap / Dad buys kimbap.” Which did you actually pick?
-2050|…I went back and forth on both. That's why we're putting in both.
-2051|So which one's the right answer?
-2052|Neither. Either way, I was getting out the seaweed at four in the morning.
-2053|…Then what am I supposed to pick? I like things that have answers.
-2054|The next day there was a note from Minho under the framed Double Serving Award beside my monitor. “Put in your acceptance speech. ‘I'll burst them even harder.’”
-2055|The next day there was a note from Minho under the framed Double Serving Award beside my monitor. “Put in your acceptance speech. ‘I didn't do anything.’ …Did you really say that?”
-2056|In April, the CEO called me in.
-2057|Han, I need you in Kyoto. There's a meeting with the author, and a signing where we announce the game. The author insists we send her father.
-2058|I've never once been abroad.
-2059|You're going to see your daughter, what's scary about that? You have a passport, right?
-2060|I had one. I'd gotten it just in case, back when Seoyun got hers. There wasn't a single stamp in it.
-2061|On Thursday, I brought up the business trip at the bookstore.
-2062|I'm going to Kyoto next week. For five days.
-2063|Oh, how wonderful. You'll be seeing your daughter for the first time in two years, won't you?
-2064|I wanted to… ask you to come with me. But it's a business trip.
-2065|I'm a bit busy next week too. I have some books to bring in.
-2066|She smiled oddly as she poured the barley tea.
-2067|Pack two umbrellas. They say Kyoto gets a lot of spring rain.
-2068|My daughter said exactly the same thing.
-2069|…I must have read it somewhere.
-2070|Kansai Airport. At the first immigration check of my life, I froze when asked the purpose of my visit.
-2071|Uh… daughter. My daughter. Character… number one.
-2072|The officer smiled and stamped my passport. The first stamp in it.
-2073|When the arrivals doors slid open, someone was standing there holding a sign, an art bag on her shoulder.
-2074|A man in glasses, drawn in crayon. I didn't need to see the back to know what it said. “My Dad = Character No. 1.” It was the sign from sports day, eleven years ago.
-2075|Dad!
-2076|Seoyun came running. In two years her hair had grown a little longer, and the faded yellow hairpin was still in her bangs.
-2077|She was going to come home every break. Every break, there was a deadline.
-2078|I dropped my bag and opened my arms. Seoyun crashed into them.
-2079|Dad, you've lost weight. Did you eat?
-2080|Two cups of juice. You?
-2081|Not since this morning. I was too excited you were coming.
-2082|Where's the itinerary?
-2083|Didn't make one.
-2084|Whoa. I have to draw this.
-2085|Where's the itinerary?
-2086|…Up to Plan D.
-2087|I knew it. Hand it over.
-2088|There in the middle of the airport, crying and then laughing, we said the same hello we'd been saying for eleven years.
-2089|Seoyun's dorm room was six tatami mats. One whole wall was drawings.
-2090|In the middle were three hands dusted with chili powder. The drawing from that kimchi-making day.
-2091|In the middle was a single photo. My father, modeling for his granddaughter, not moving a muscle. She'd even written the file name underneath by hand. “v319_father_firstmodel.”
-2092|My hands, my back, my ears. And drawings I'd never seen. A man tilting his umbrella at a rainy bus stop.
-2093|This… when did you draw it?
-2094|Auntie Jisoo told me on a postcard. That you gave her your only umbrella and left. I heard that and drew all night.
-2095|You two talk about things like that?
-2096|We're the author and her first reader, of course we do. We talk about you behind your back, too.
-2097|So the two of them talk about me behind my back.
-2098|“…What do you say about me?”
-2099|That you reply to texts in three seconds, but go four weeks without saying the things that actually matter.
-2100|…I fixed that.
-2101|I know. I heard about that too. The No Running Away Treaty.
-2102|“I'm glad you two get along.”
-2103|Dad, honestly, I was scared. That if someone else came along, my place beside you would shrink.
-2104|But she left my place alone. She's the kind of person who sets one more chair beside it.
-2105|On the desk were a bamboo mat and seaweed for kimbap. Seoyun laughed, embarrassed.
-2106|I roll them here too. They still burst. My Japanese friends think that's the Korean style.
-2107|Next to the bamboo mat was an envelope. From Minkyung. Underneath it lay a half-written reply.
-2108|I've only managed two lines. Don't rush me.
-2109|I won't.
-2110|Next to the bamboo mat was an opened envelope. From Minkyung.
-2111|Mom told me. She said you were scared every day too. You never said that to me.
-2112|…I thought it didn't show.
-2113|The next day, a bookstore in central Kyoto. A signing that doubled as the announcement of the game.
-2114|Seoyun put me not in the reserved seats, but at the very end of the regular readers' line.
-2115|You come through the line. As a reader. That was my wish.
-2116|The line stretched out of the store into the alley. My daughter's book, in a new cover for the game announcement, held to people's chests. Students in uniform, a mother with a baby, a white-haired old man.
-2117|The young Japanese man in front of me glanced at me, then looked from the book cover to my wrist and back. And his eyes went wide.
-2118|I couldn't catch what he shouted. I only heard the word “otōsan,” and “kyarakutā ichiban.”
-2119|The whole line turned around. Applause broke out. People held out their books and pointed at my hands.
-2120|(These people… know me. My kimbap, my dead-last finish, my plates of fruit.)
-2121|The people in line are clapping.
-2122|(Bow clumsily)
-2123|I bowed ninety degrees. I didn't know any Japanese, so I spoke in Korean. “Thank you. For reading my daughter's book.”
-2124|No interpreter was needed. A few people bowed back. The whole bookstore turned into one long exchange of bows.
-2125|(Freeze)
-2126|My legs locked. I'd never been applauded, so I didn't even know how to stand.
-2127|The mother with the baby stopped in front of me. She lifted the sleeping baby's hand and laid it on my palm. It fit, all of it. Only then could I breathe.
-2128|Each time someone held out a hand, I took it, one at a time.
-2129|Each time someone held out a hand, I wiped my palm on my pants first.
-2130|The white-haired old man came up and wrapped my hand in both of his. Then he said one thing in halting Korean. He seemed to have practiced it.
-2131|Good… father.
-2132|In forty-nine years, no one had ever said that to me. Instead of answering, I just nodded.
-2133|The line shrank, and the signing table drew closer. Then someone tapped me on the shoulder from behind.
-2134|Excuse me, is this the end of the line?
-2135|I turned around. Mustard cardigan. Round glasses. In her arms, a book with a water stain on the corner.
-2136|…Jisoo?! How are you here—
-2137|I told you I had books to bring in. The Kyoto book fair. And the author sent me an invitation to the signing.
-2138|So from the start…
-2139|You have no idea how hard I tried not to laugh when you told me your trip dates.
-2140|I looked toward the table. Seoyun, felt-tip pen in hand, was looking our way and grinning. The face of the culprit.
-2141|So this isn't a coincidence.
-2142|No. This time it's on purpose. The author and I planned it.
-2143|…So it wasn't just gossip about me.
-2144|The gossip was a bonus.
-2145|It was our turn. Seoyun took Jisoo's stained book first.
-2146|My first reader. At last we meet. I hear the umbrella request didn't work out.
-2147|No. Your father beat me to it.
-2148|I knew he would. That's why I like him.
-2149|Seoyun signed the book, and drew a picture beside it. One umbrella. Two people beneath it.
-2150|And in my book she wrote: “To Character No. 1. Now it's your turn, Dad. — Your daughter”
-2151|Evening. Seoyun took us to the bank of the Kamo River. The river I'd only seen in photos for two years.
-2152|The cherry blossoms were falling. One by one, the lanterns of the riverside restaurants came on.
-2153|Oh, right. I have a meeting with my editor. An hour… no, about two hours.
-2154|Now? All of a sudden?
-2155|Yep. Very sudden. You two sit here. That rock right there is the best spot.
-2156|Seoyun made a fist where only I could see it, and ran off. Her art bag bounced on her back.
-2157|We sat side by side on the rocks of the bank. About a hand's width apart. The water murmured.
-2158|Your daughter knows how to set a scene.
-2159|I don't know who she gets it from.
-2160|From you. Setting the stage without saying a word.
-2161|For a while we both just looked at the river. My hand and hers lay on the rock, a hand's width apart.
-2162|The book in my bag touched my knee. “Now it's your turn, Dad.”
-2163|A hand's width apart. Say it, or not?
-2164|“Jisoo. I'm not someone who makes hearts flutter. Even so…”
-2165|Never mind the first part. Just tell me what comes after “even so.”
-2166|…Even so, I like you.
-2167|“Jisoo. I like you. I'm asking, not guessing. How do you feel about me?”
-2168|Having said it, I held my breath. The longest three seconds of my forty-nine years.
-2169|“…Seoyun talks about you a lot.”
-2170|Not Seoyun. What about you?
-2171|It was my turn to answer. Once again I was standing behind my daughter. My mouth opened and closed. Three times. The sound of the river swallowed my turn.
-2172|…The river's beautiful. It really is the best spot, like your daughter said.
-2173|Yes. …It is the best spot.
-2174|…Want to see the logs?
-2175|Yes.
-2176|My heart's fluttering right now. It has been for a year. Since the day you took a wrong turn.
-2177|So don't say you're not someone who makes hearts flutter. It's rude to mine.
-2178|She moved her hand. The hand's width was gone. On the back of my hand rested the hand that had carried books.
-2179|My turn to ask. All I have is a bookstore. I've failed once, and I scare easily. Is that all right?
-2180|That bookstore is how I breathe. And I've failed too. As for being scared… let's be scared together.
-2181|Then a drop of water fell on my forehead. Kyoto spring rain.
-2182|I dug through my bag. I'd packed two umbrellas. I was sure of it. Only then did I remember: they were standing side by side on the shoe cabinet in Seoyun's dorm.
-2183|I knew it.
-2184|Jisoo pulled an umbrella out of her bag. A three-thousand-won vinyl umbrella, the handle still marked where the ribbon had been. Rental No. 1.
-2185|Jisoo opened the umbrella and held it over my head. She didn't notice her own shoulder getting wet.
-2186|I'm finally doing what the author asked.
-2187|“If you ever see a man in Seoul with glasses and a wrist brace, please hold an umbrella over him.”
-2188|I took the handle and tilted it toward her. She tilted it back toward me. In the end we had no choice but to sit pressed close together.
-2189|Leaning on the railing at the foot of the bridge, someone was looking our way and sketching furiously in a sketchbook. With an art bag on her shoulder.
-2190|So much for a meeting with her editor.
-2191|I guess that was her deadline. The cover of Volume 2.
-2192|Jisoo looked toward the river. Her hand on the stone didn't move.
-2193|Thank you, Jeongwoo. Truly.
-2194|But… I still don't really know you. You were always one step behind. At the bookstore, on that walk in the rain, in that alley.
-2195|That one step made me stand just as far away. So let's go a little slower. I'm not saying let's go backward.
-2196|Slowly. I retranslated that word in my head over and over. Did it mean no? Did it mean there'd been a mistake?
-2197|Then a drop of water fell on my forehead. Kyoto spring rain. Jisoo took out Rental No. 1 and held it over my head.
-2198|I have to do what the author asked. She asked me to hold an umbrella over you.
-2199|The umbrella tilted my way, and the hand's width between us stayed as it was. Jisoo's outer shoulder was getting wet. By the railing at the foot of the bridge, someone slowly lowered a sketchbook.
-2200|Then a drop of water fell on my forehead. Kyoto spring rain.
-2201|I dug through my bag. I'd packed two umbrellas. I was sure of it. Only then did I remember: they were standing side by side on the shoe cabinet in Seoyun's dorm.
-2202|I knew it.
-2203|Jisoo took out Rental No. 1 and held it over my head. Not noticing that her own shoulder was getting wet.
-2204|I'm finally doing what the author asked. If I ever saw a man in Seoul with a wrist brace, she asked me to hold an umbrella over him.
-2205|I said thank you. It was all I could say. The umbrella had crossed that hand's width between us. What I wanted to say never did.
-2206|By the railing at the foot of the bridge, someone slowly lowered a sketchbook. With an art bag on her shoulder.
+2091|Chapter 16  The Kamo River
+2092|These days, the person who laughs loudest at Studio Moonlight is me.
+2093|Boss, please stop whistling. It's louder than the keyboards.
+2094|Development of the game “My Dad” began. I found myself doing the strange job of turning my own life into code.
+2095|A game about someone being there for someone. The folder I'd confessed to my daughter by the sea at sunset. I opened it for the first time in twenty years.
+2096|A game about someone being there for someone. The folder I'd told my daughter I couldn't remember. I opened it for the first time in twenty years.
+2097|Boss, this choice here. “Dad makes kimbap / Dad buys kimbap.” Which did you actually pick?
+2098|…I went back and forth on both. That's why we're putting in both.
+2099|So which one's the right answer?
+2100|Neither. Either way, I was getting out the seaweed at four in the morning.
+2101|…Then what am I supposed to pick? I like things that have answers.
+2102|The next day there was a note from Minho under the framed Double Serving Award beside my monitor. “Put in your acceptance speech. ‘I'll burst them even harder.’”
+2103|The next day there was a note from Minho under the framed Double Serving Award beside my monitor. “Put in your acceptance speech. ‘I didn't do anything.’ …Did you really say that?”
+2104|In April, the CEO called me in.
+2105|Han, I need you in Kyoto. There's a meeting with the author, and a signing where we announce the game. The author insists we send her father.
+2106|I've never once been abroad.
+2107|You're going to see your daughter, what's scary about that? You have a passport, right?
+2108|I had one. I'd gotten it just in case, back when Seoyun got hers. There wasn't a single stamp in it.
+2109|On Thursday, I brought up the business trip at the bookstore.
+2110|I'm going to Kyoto next week. For five days.
+2111|Oh, how wonderful. You'll be seeing your daughter for the first time in two years, won't you?
+2112|I wanted to… ask you to come with me. But it's a business trip.
+2113|I'm a bit busy next week too. I have some books to bring in.
+2114|She smiled oddly as she poured the barley tea.
+2115|Pack two umbrellas. They say Kyoto gets a lot of spring rain.
+2116|My daughter said exactly the same thing.
+2117|…I must have read it somewhere.
+2118|Kansai Airport. At the first immigration check of my life, I froze when asked the purpose of my visit.
+2119|Uh… daughter. My daughter. Character… number one.
+2120|The officer smiled and stamped my passport. The first stamp in it.
+2121|When the arrivals doors slid open, someone was standing there holding a sign, an art bag on her shoulder.
+2122|A man in glasses, drawn in crayon. I didn't need to see the back to know what it said. “My Dad = Character No. 1.” It was the sign from sports day, eleven years ago.
+2123|Dad!
+2124|Seoyun came running. In two years her hair had grown a little longer, and the faded yellow hairpin was still in her bangs.
+2125|She was going to come home every break. Every break, there was a deadline.
+2126|I dropped my bag and opened my arms. Seoyun crashed into them.
+2127|Dad, you've lost weight. Did you eat?
+2128|Two cups of juice. You?
+2129|Not since this morning. I was too excited you were coming.
+2130|Where's the itinerary?
+2131|Didn't make one.
+2132|Whoa. I have to draw this.
+2133|Where's the itinerary?
+2134|…Up to Plan D.
+2135|I knew it. Hand it over.
+2136|There in the middle of the airport, crying and then laughing, we said the same hello we'd been saying for eleven years.
+2137|Seoyun's dorm room was six tatami mats. One whole wall was drawings.
+2138|In the middle were three hands dusted with chili powder. The drawing from that kimchi-making day.
+2139|In the middle was a single photo. My father, modeling for his granddaughter, not moving a muscle. She'd even written the file name underneath by hand. “v319_father_firstmodel.”
+2140|My hands, my back, my ears. And drawings I'd never seen. A man tilting his umbrella at a rainy bus stop.
+2141|This… when did you draw it?
+2142|Auntie Jisoo told me on a postcard. That you gave her your only umbrella and left. I heard that and drew all night.
+2143|You two talk about things like that?
+2144|We're the author and her first reader, of course we do. We talk about you behind your back, too.
+2145|So the two of them talk about me behind my back.
+2146|“…What do you say about me?”
+2147|That you reply to texts in three seconds, but go four weeks without saying the things that actually matter.
+2148|…I fixed that.
+2149|I know. I heard about that too. The No Running Away Treaty.
+2150|“I'm glad you two get along.”
+2151|Dad, honestly, I was scared. That if someone else came along, my place beside you would shrink.
+2152|But she left my place alone. She's the kind of person who sets one more chair beside it.
+2153|On the desk were a bamboo mat and seaweed for kimbap. Seoyun laughed, embarrassed.
+2154|I roll them here too. They still burst. My Japanese friends think that's the Korean style.
+2155|Next to the bamboo mat was an envelope. From Minkyung. Underneath it lay a half-written reply.
+2156|I've only managed two lines. Don't rush me.
+2157|I won't.
+2158|Next to the bamboo mat was an opened envelope. From Minkyung.
+2159|Mom told me. She said you were scared every day too. You never said that to me.
+2160|…I thought it didn't show.
+2161|The next day, a bookstore in central Kyoto. A signing that doubled as the announcement of the game.
+2162|Seoyun put me not in the reserved seats, but at the very end of the regular readers' line.
+2163|You come through the line. As a reader. That was my wish.
+2164|The line stretched out of the store into the alley. My daughter's book, in a new cover for the game announcement, held to people's chests. Students in uniform, a mother with a baby, a white-haired old man.
+2165|The young Japanese man in front of me glanced at me, then looked from the book cover to my wrist and back. And his eyes went wide.
+2166|I couldn't catch what he shouted. I only heard the word “otōsan,” and “kyarakutā ichiban.”
+2167|The whole line turned around. Applause broke out. People held out their books and pointed at my hands.
+2168|(These people… know me. My kimbap, my dead-last finish, my plates of fruit.)
+2169|The people in line are clapping.
+2170|(Bow clumsily)
+2171|I bowed ninety degrees. I didn't know any Japanese, so I spoke in Korean. “Thank you. For reading my daughter's book.”
+2172|No interpreter was needed. A few people bowed back. The whole bookstore turned into one long exchange of bows.
+2173|(Freeze)
+2174|My legs locked. I'd never been applauded, so I didn't even know how to stand.
+2175|The mother with the baby stopped in front of me. She lifted the sleeping baby's hand and laid it on my palm. It fit, all of it. Only then could I breathe.
+2176|Each time someone held out a hand, I took it, one at a time.
+2177|Each time someone held out a hand, I wiped my palm on my pants first.
+2178|The white-haired old man came up and wrapped my hand in both of his. Then he said one thing in halting Korean. He seemed to have practiced it.
+2179|Good… father.
+2180|In forty-nine years, no one had ever said that to me. Instead of answering, I just nodded.
+2181|The line shrank, and the signing table drew closer. Then someone tapped me on the shoulder from behind.
+2182|Excuse me, is this the end of the line?
+2183|I turned around. Mustard cardigan. Round glasses. In her arms, a book with a water stain on the corner.
+2184|…Jisoo?! How are you here—
+2185|I told you I had books to bring in. The Kyoto book fair. And the author sent me an invitation to the signing.
+2186|So from the start…
+2187|You have no idea how hard I tried not to laugh when you told me your trip dates.
+2188|I looked toward the table. Seoyun, felt-tip pen in hand, was looking our way and grinning. The face of the culprit.
+2189|So this isn't a coincidence.
+2190|No. This time it's on purpose. The author and I planned it.
+2191|…So it wasn't just gossip about me.
+2192|The gossip was a bonus.
+2193|It was our turn. Seoyun took Jisoo's stained book first.
+2194|My first reader. At last we meet. I hear the umbrella request didn't work out.
+2195|No. Your father beat me to it.
+2196|I knew he would. That's why I like him.
+2197|Seoyun signed the book, and drew a picture beside it. One umbrella. Two people beneath it.
+2198|And in my book she wrote: “To Character No. 1. Now it's your turn, Dad. — Your daughter”
+2199|Evening. Seoyun took us to the bank of the Kamo River. The river I'd only seen in photos for two years.
+2200|The cherry blossoms were falling. One by one, the lanterns of the riverside restaurants came on.
+2201|Oh, right. I have a meeting with my editor. An hour… no, about two hours.
+2202|Now? All of a sudden?
+2203|Yep. Very sudden. You two sit here. That rock right there is the best spot.
+2204|Seoyun made a fist where only I could see it, and ran off. Her art bag bounced on her back.
+2205|We sat side by side on the rocks of the bank. About a hand's width apart. The water murmured.
+2206|Your daughter knows how to set a scene.
+2207|I don't know who she gets it from.
+2208|From you. Setting the stage without saying a word.
+2209|For a while we both just looked at the river. My hand and hers lay on the rock, a hand's width apart.
+2210|The book in my bag touched my knee. “Now it's your turn, Dad.”
+2211|A hand's width apart. Say it, or not?
+2212|“Jisoo. I'm not someone who makes hearts flutter. Even so…”
+2213|Never mind the first part. Just tell me what comes after “even so.”
+2214|…Even so, I like you.
+2215|“Jisoo. I like you. I'm asking, not guessing. How do you feel about me?”
+2216|Having said it, I held my breath. The longest three seconds of my forty-nine years.
+2217|“…Seoyun talks about you a lot.”
+2218|Not Seoyun. What about you?
+2219|It was my turn to answer. Once again I was standing behind my daughter. My mouth opened and closed. Three times. The sound of the river swallowed my turn.
+2220|…The river's beautiful. It really is the best spot, like your daughter said.
+2221|Yes. …It is the best spot.
+2222|…Want to see the logs?
+2223|Yes.
+2224|My heart's fluttering right now. It has been for a year. Since the day you took that “wrong” turn.
+2225|So don't say you're not someone who makes hearts flutter. It's rude to mine.
+2226|She moved her hand. The hand's width was gone. On the back of my hand rested the hand that had carried books.
+2227|My turn to ask. All I have is a bookstore. I've failed once, and I scare easily. Is that all right?
+2228|That bookstore is how I breathe. And I've failed too. As for being scared… let's be scared together.
+2229|Then a drop of water fell on my forehead. Kyoto spring rain.
+2230|I dug through my bag. I'd packed two umbrellas. I was sure of it. Only then did I remember: they were standing side by side on the shoe cabinet in Seoyun's dorm.
+2231|I knew it.
+2232|Jisoo pulled an umbrella out of her bag. A three-thousand-won vinyl umbrella, the handle still marked where the ribbon had been. Rental No. 1.
+2233|Jisoo opened the umbrella and held it over my head. She didn't notice her own shoulder getting wet.
+2234|I'm finally doing what the author asked.
+2235|“If you ever see a man in Seoul with glasses and a wrist brace, please hold an umbrella over him.”
+2236|I took the handle and tilted it toward her. She tilted it back toward me. In the end we had no choice but to sit pressed close together.
+2237|Leaning on the railing at the foot of the bridge, someone was looking our way and sketching furiously in a sketchbook. With an art bag on her shoulder.
+2238|So much for a meeting with her editor.
+2239|I guess that was her deadline. The cover of Volume 2.
+2240|Jisoo looked toward the river. Her hand on the stone didn't move.
+2241|Thank you, Jeongwoo. Truly.
+2242|But… I still don't really know you. You were always one step behind. Even the day you opened the door and came in, you just bought a book and left.
+2243|But… I still don't really know you. You were always one step behind. At the bookstore, on that walk in the rain, in that alley.
+2244|That one step made me stand just as far away. So let's go a little slower. I'm not saying let's go backward.
+2245|Slowly. I retranslated that word in my head over and over. Did it mean no? Did it mean there'd been a mistake?
+2246|Then a drop of water fell on my forehead. Kyoto spring rain. Jisoo took out Rental No. 1 and held it over my head.
+2247|I have to do what the author asked. She asked me to hold an umbrella over you.
+2248|The umbrella tilted my way, and the hand's width between us stayed as it was. Jisoo's outer shoulder was getting wet. By the railing at the foot of the bridge, someone slowly lowered a sketchbook.
+2249|Then a drop of water fell on my forehead. Kyoto spring rain.
+2250|I dug through my bag. I'd packed two umbrellas. I was sure of it. Only then did I remember: they were standing side by side on the shoe cabinet in Seoyun's dorm.
+2251|I knew it.
+2252|Jisoo took out Rental No. 1 and held it over my head. Not noticing that her own shoulder was getting wet.
+2253|I'm finally doing what the author asked. If I ever saw a man in Seoul with a wrist brace, she asked me to hold an umbrella over him.
+2254|I said thank you. It was all I could say. The umbrella had crossed that hand's width between us. What I wanted to say never did.
+2255|By the railing at the foot of the bridge, someone slowly lowered a sketchbook. With an art bag on her shoulder.
