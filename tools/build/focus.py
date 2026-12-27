@@ -12,7 +12,7 @@ book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_rain k30 j63|b
 call j30 s74|call_cry j30 s78|call_cry_kimbap j37|call_pinky s67|campus j46 s85 p24|campus_file s56 j87 p27|campus_walk j35 s63|car_back j72 h30 s38|chilsun_sea s57 h35 j12|chilsun_sea_beer j26 y66
 chilsun_sea_family f50 s65 m33 h85 y14 j14|chuseok k52 m24 j86|chuseok_drawings f36 j66|chuseok_lying j28 m57 k78|chuseok_whisper k50 h33 j85|commute_call j45|cooking s79 j20|cooking_apron j25 g66 s45
 cooking_stare s77 j20|coupon j55|desk s32 j70|desk_postit s38 j72|desk_shock s30 j70|dishes s60 j43|dishes_before j33 s71|door j41|door_brown o45|door_crack j45|door_knock j45|door_note o45
-dorm j50 s23 k82|dorm_detective k80 s23 j53|dorm_kitchen j47|dorm_kitchen_together j38 s68|dorm_night_post s42|dorm_night_post_photo o50|dorm_two s28 j66|dorm_two_kimbap2 s30 j70|dorm_wall s42 j76|entrance j42 s33
+dorm j50 s23 k82|dorm_detective k80 s23 j53|dorm_kitchen j47|dorm_kitchen_together j38 s68|dorm_night_post s42|dorm_night_post_nopin s46|dorm_night_post_phone s46|dorm_night_post_photo o50|dorm_two s28 j66|dorm_two_kimbap2 s30 j70|dorm_wall s42 j76|entrance j42 s33
 ex_cafe j30 x83|ex_cafe_umbrellas j30 x80|ex_call j47|ex_window j33 s60 x73|ex_window_arm s48 j32|exhibition s28 j43 o80|flu s30 j65|flu_dawn j58 s33|framed s63 j22|freezer s30 j72|friend_visit j32 s65
 gate_lanyard j58 s40|grad_party j80 s43 m12 f24|grad_party_announce f40 m12 j83|grad_party_award j80 s42 m12 f25|graduation s34 j58|hairpin s70 j35|hand_sketch s66 j28|hangang e71 j30|hill k65 j28
 hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hosp_room_angry k32 j80|hosp_room_hand k38 j85|hospital k53 j35|hospital_hall k12 j12|hospital_bed m65 j30|hospital_mom j50 m20 k82
@@ -24,7 +24,7 @@ lonely_wallet j38|lonely_window j35 o75|lunchbox_night j33|meeting_call j42|menu
 office b70 j40|office_ceo c28 j68|office_credits b42 j46|office_down j35 b68|office_matchmake b33 j74|officekid s65 j38|officekid_boss s57 t75 j35|officekid_char1 s58 j38|officekid_paper j40 s67
 officekid_staff s60 t28 j66|paper_board s42|parents_leave m33 s26 f64 j84|parents_move s38 j20 m50 f78|peephole s34 o62|photos s55 j38|photos_dol o45|photos_doorway s33 j75|picnic_box s50|plane k53 j27
 plane_solo j37|pojang j40 k70|pojang_alone j63|pojang_pinky k66 j32|pojang_snow j38 k65|portfolio s36 j62|portfolio_cover o50|portfolio_log s38 j62|postit j50|proof o44|proof_cover o55|proof_lastpage o45
-proof_minho_book b27 j73|proof_minho_talk j70 b27|proof_pages o45|rain_eaves s71 j42|rain_eaves_sketch s71 j43|scarf s28 j55|school_gate j66 g22|school_office s38 j20 t82|server_down j45
+proof_minho_book b27 j73|proof_minho_talk j70 b27|proof_pages o45|rain_eaves s71 j42|rain_eaves_sketch s71 j43|scarf s28 j55|scarf_lap s27 j69|school_gate j66 g22|school_office s38 j20 t82|server_down j45
 shirt_mirror j72|side_dishes h55 y73 j20|side_job j42|side_job_paper s28 j70|side_job_shelf s31 j68|signing j75 s12|signing_applause j55|signing_jisoo s58 k43 j30|signing_grandpa o35 j65|signing_sign s60 k20 j32
 songpyeon s57 j38|songpyeon_answer s60 j84 o18|songpyeon_prep j53 m27 f86|songpyeon_speech s50 j26 t86|sports j28 s80|sports_eve s32 j57|sports_finish j34 s40|sports_start j30|store j37 o85|street j38|street_jisoo k62 j28|street_glass j30|street_across k43
 street_vinyl j42|taxi_mom m30 j72|taxi_night j44|teen_fight s36 j72|trio_call j32 k53 s77|trio_call_close k55 j28 s77|umbrella_teen s58 j42|uniform s28 j78|vac_plan s44 j65|valley_trip s33 h22 y52 j85
