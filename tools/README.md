@@ -13,6 +13,7 @@
 | `build/conv2.py` | 대본 → 게임 데이터, 문법 검사. 맨 위 주석에 대본 문법이 있습니다 |
 | `build/tpl2.html` | 엔진 템플릿 (화면, 연출, 저장, 메뉴) |
 | `build/build2.py` | 템플릿 + 데이터 → `index.html`. 장면 목록, 장면별 배경음, 갤러리 순서가 여기 있습니다 |
+| `build/focus.py` | 휴대폰 세로 화면에서 볼 곳: 장면마다 누가 가로 몇 %에 있는지. 새 장면 그림을 넣으면 한 줄 적습니다 |
 | `build/cur_consts.json` 등 `cur_*` | 처음 버전에서 가져온 장면·음원·엔딩 데이터와 문서 화면 조각 |
 | `build/new_scenes.json` | 대사에 맞춰 추가한 장면 (키, 이름, 효과, 프롬프트, 원본 장면) |
 | `build/i18n/` | 번역 원본. `src.json`(번역할 줄), `en/chNN.txt`·`ja/chNN.txt`(`id\|번역`), `ui.json`, 번역 규칙 `GUIDE.md` |
@@ -21,6 +22,9 @@
 | `art/varco_status.py`, `art/varco_fetch.py` | VARCO 플로의 결과 주소 뽑기, 내려받아 1280×720 JPG로 저장 |
 | `art/itch_art.py` | itch.io 배너(960×320)와 플레이 버튼 뒤 배경(1280×720) 만들기 |
 | `qa/playtest.py` | 헤드리스 브라우저로 처음부터 엔딩까지 자동 플레이 |
+| `qa/playtest.js` | 같은 자동 플레이의 Node 판. `--lang=en`, 무작위 전략 `rand` |
+| `qa/ending_sim.js` | 브라우저 없이 전략마다 닿는 엔딩, 무작위 엔딩 분포, 쓰이지 않는 기록을 셈 |
+| `qa/SCORECARD.md` | 작품을 고칠 때 쓰는 점수표 (아홉 항목, 비중, 채점 방법) |
 | `qa/scene_sheet.py` | 장면 그림을 이야기 순서대로 모은 대조표. 인물 나이·옷·소품이 장면마다 이어지는지 확인 |
 
 ## 필요한 것
@@ -36,6 +40,8 @@
 ```
 bash tools/build.sh
 ```
+
+장면 지시(`!!` 줄)를 비롯한 대본 문법은 `build/conv2.py` 맨 위 주석에 있습니다. 선택지나 갈래 조건을 고쳤으면 `node tools/qa/ending_sim.js` 로 네 엔딩에 고루 닿는지 봅니다.
 
 번역이 없는 새 줄이 생기면 5단계에서 멈추고 `build/i18n/.miss.json` 에 목록을 남깁니다. 번역을 `build/i18n/new_tr.json` 에 `{"종류\t화자\t원문": {"en": "…", "ja": "…"}}` 로 넣고 다시 실행하세요.
 
