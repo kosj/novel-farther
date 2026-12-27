@@ -7,6 +7,9 @@
   #ch 0 제목             장 시작 (번호는 자동)
   N: 내레이션            !sfx 를 끝에 붙이면 효과음
   인물: 대사             인물[표정]: 대사 로 표정을 직접 지정
+  !! 지시 [값]           장면 지시. 다음 장면까지 이어지는 것: dark(암전) memory(회상) light(되돌림) quiet(음악 멎음)
+                         music 곡 · push(천천히 다가감) pull(물러남). 한 번: hold 밀리초(그림만 보며 숨 고르기)
+                         montage 장면[/컷],장면…(지난 장면이 흘러감). 선택지 응답과 ?if 안에서는 쓰지 않음
   ?  /  > 선택지 | 점수  /  (두 칸 들여쓴) 응답 줄
   ?? 높은 자존감 줄  /  ?: 낮은 자존감 줄
   #end
@@ -46,6 +49,7 @@ def parse_bg(raw):
     parts = raw.strip()[1:].split(); node = {'bg': parts[0]}
     if len(parts) > 1 and parts[1].startswith('~'): node['fx'] = parts[1][1:]
     return node
+SDS = {'dark', 'memory', 'light', 'quiet', 'music', 'push', 'pull', 'hold', 'montage'}
 cur = None; opt = None; iff = None; blk = None; chn = 0; labels = {}; gotos = []
 for f in sorted(glob.glob('script/s[0-9][0-9].txt')):
     for ln, raw in enumerate(open(f), 1):
@@ -55,6 +59,12 @@ for f in sorted(glob.glob('script/s[0-9][0-9].txt')):
             assert not raw.strip().startswith(('@=', '@+')), (f, ln, '@= @+ 는 선택지 밖에서만')
             if raw.strip().startswith('@'): opt['r'].append(parse_bg(raw)); continue
             opt['r'].append(parse_line(raw)); stats['lines'] += 1; continue
+        if raw.startswith('!!'):   # 장면 지시
+            parts = raw[2:].split(); assert parts and parts[0] in SDS and blk is None, (f, ln, raw)
+            assert (len(parts) == 2) == (parts[0] in ('hold', 'music', 'montage')), (f, ln, raw)
+            cur = None; opt = None; n = {'sd': parts[0]}
+            if len(parts) == 2: n['a'] = parts[1]
+            S.append(n); continue
         if raw.startswith('> '):
             parts = [p.strip() for p in raw[2:].split(' | ')]
             o = {'t': parts[0], 'd': int(parts[1]), 'r': []}

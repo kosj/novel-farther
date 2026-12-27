@@ -18,8 +18,10 @@ def key(o):
 
 
 pool = collections.defaultdict(list)
+again = {}   # 같은 문장을 대본에 한 번 더 썼을 때 앞의 번역을 다시 씁니다
 for o in old:
     pool[key(o)].append(o)
+    again[key(o)] = o
 out = {'en': {}, 'ja': {}}
 miss = []
 for o in new:
@@ -35,6 +37,10 @@ for o in new:
             out['ja'][o['id']] = src['ja']
         continue
     ek = '\t'.join(k)
+    if ek not in extra and k in again and o['k'] != 'chapter':
+        out['en'][o['id']] = again[k]['en']
+        out['ja'][o['id']] = again[k]['ja']
+        continue
     if ek in extra:
         out['en'][o['id']] = extra[ek]['en']
         out['ja'][o['id']] = extra[ek]['ja']

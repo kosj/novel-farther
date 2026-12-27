@@ -58,8 +58,8 @@ NEW = [
  ('dorm_kitchen','공용 주방의 칼질 소리','none',"A small shared kitchen in a Japanese student dormitory at night, a man in his late 40s with glasses holding a knife over chopped yellow pickled radish, frozen and listening, a door ajar behind him spilling warm light with two women's silhouettes talking inside, quiet and emotional."),
  ('chuseok','추석, 꽃무늬 앞치마','leaf','Chuseok at an old Korean family house in autumn, in the kitchen an elderly mother tying a faded floral apron around a woman with round glasses, both laughing, barley roasting on the stove, through the open door an elderly father and a man with glasses sitting on the wooden porch, persimmons on the tree.'),
  ('wed_call','화면 너머의 축하','petal','A small outdoor spring wedding in a garden, a groom in his late 40s with glasses and a bride with round glasses in a simple dress holding up a smartphone together, on the screen a young woman with a bob haircut and a yellow hairpin crying and smiling from a small room, cherry petals falling, guests in the background, bittersweet.'),
- ('exhibition','졸업 전시','motes',"A graduation exhibition at an art university in Kyoto, a huge drawing on the gallery wall of a big hand with a black wrist brace holding a small child's hand, a 23-year-old woman with a bob haircut and a yellow hairpin in a cream hoodie standing proudly beside her father in his late 40s with glasses who is wiping his eyes, visitors in the background, bright gallery light."),
- ('lonely','진눈깨비 정류장','sleet','A bus stop on a cold winter evening in freezing rain mixed with sleet, a man in his late 40s with glasses in a navy coat holding out his transparent umbrella to a high school student who has none, he himself standing in the rain, blurred city lights, lonely but kind.'),
+ ('exhibition','첫 개인전','motes',"A graduation exhibition at an art university in Kyoto, a huge drawing on the gallery wall of a big hand with a black wrist brace holding a small child's hand, a 23-year-old woman with a bob haircut and a yellow hairpin in a cream hoodie standing proudly beside her father in his late 40s with glasses who is wiping his eyes, visitors in the background, bright gallery light."),
+ ('lonely','그해 겨울','sleet','A bus stop on a cold winter evening in freezing rain mixed with sleet, a man in his late 40s with glasses in a navy coat holding out his transparent umbrella to a high school student who has none, he himself standing in the rain, blurred city lights, lonely but kind.'),
  ('k1_night','밤 열한 시의 부엌','rain',"A small cluttered Korean apartment kitchen at 11 p.m. on a rainy night. A tired single father in his mid 30s with glasses and short black hair (the man in the character sheet) sits ALONE at a small wooden dining table, rubbing his forehead in front of a laptop whose screen is full of red error messages. Dirty dishes piled in the sink, an overflowing laundry basket on a chair, an old fridge covered with a little child's cute stickers, one pendant lamp, heavy rain streaking down the dark window with blurred city lights. No child in the scene. Quiet, lonely, worn out, but warm-toned."),
  ('friend_visit','친구가 온 날','leaf','An autumn afternoon in the same small Korean apartment. In the kitchen a father in his late 30s with glasses (the man in the sheet) wearing an apron freezes mid-motion while flipping a Korean rolled omelette in a square pan with chopsticks, listening, his ears turning red. In the background at the front entrance, his 11-year-old daughter with a bob haircut and a small yellow hairpin (the girl in the sheet) stands proudly with her hands on her hips, explaining something to a curious classmate girl of the same age with two pigtails and an art academy bag, who is taking off her shoes and looking around the apartment. Warm afternoon sunlight, a few autumn leaves visible outside the window.'),
  ('rain_eaves','민박집 처마 밑','rain','First day of a summer trip, heavy rain. Under the eaves of an old seaside guesthouse with a tiled roof, a father in his late 30s with glasses in a short-sleeve shirt (the man in the sheet) holds a soggy, wet printed schedule table and looks apologetic, while his 12-year-old daughter with a bob haircut and yellow hairpin (the girl in the sheet) sits on the wooden step beside him, happily sketching the grey stormy sea in a sketchbook with colored pencils. Grey and navy sea, rain falling in sheets, puddles, water dripping in a line from the eaves, cool blue-grey light with a warm lamp glowing behind them.'),
@@ -139,6 +139,32 @@ SA.update(k1_box=['warm',''], k1_late=['warm','keys'], lan_braid=['child',''], p
   car_back=['warm',''], server_down=['farewell','keys'], ex_call=['farewell',''], brochure=['farewell',''], desk_postit=['farewell',''], hiragana_office=['warm','keys'],
   alley_sign=['jisoo',''], taxi_night=['farewell',''], taxi_mom=['warm',''], shirt_mirror=['warm',''], alley_run=['reveal',''], bestseller=['warm',''],
   menu_board=['warm',''], dorm_night_post=['kyoto',''], plane=['kyoto',''], plane_solo=['kyoto',''])
+# 슬픈 장면이 모두 한 곡(farewell)에 몰려 있던 것을 넷으로 나눴습니다: 헤어짐 farewell, 문 앞 tender, 혼자 alone, 소동 comic
+for k in 'door teen_fight framed yard_talk photos notice hand_sketch uniform umbrella_teen mom_call commute_call desk_postit homecome call'.split(): SA[k] = ['tender', SA.get(k, ['',''])[1]]
+for k in 'street cafe living ex_call ex_window book_window book_notice lonely hangang side_job taxi_night ex_cafe blind_date shirt_mirror'.split(): SA[k] = ['alone', SA.get(k, ['',''])[1]]
+for k in 'kitchen_hair lan_braid hiragana_office songpyeon_prep bday_search birthday side_dishes menu_board peephole scarf store officekid trio_call'.split(): SA[k] = ['comic', SA.get(k, ['',''])[1]]
+# 장소 소리(audio/amb_*.mp3): 장면마다 하나. 비 오는 장면은 브라우저가 합성한 빗소리만 씁니다
+PLACE = {
+  'sea': 'beach chilsun_sea',
+  'river': 'valley_trip kamogawa kamo_night kamo_umbrella hangang',
+  'summer': 'bike yard_hw',
+  'night': 'yard_talk',
+  'street': 'store alley_run busstop street book_night taxi_night taxi_mom door night_phone',
+  'office': 'office officekid k1_late postit gate_lanyard server_down hiragana_office allnighter meeting_call desk_postit',
+  'airport': 'airport kansai',
+  'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang picnic_box aunt_kimbap songpyeon_prep',
+  'school': 'sports entrance songpyeon friend_visit cooking school_gate graduation',
+  'cafe': 'cafe ex_cafe signing exhibition blind_date pojang bestseller grad_party',
+  'car': 'car_back bus_home commute_call plane plane_solo',
+  'wind': 'lonely hill',
+}
+for p, ks in PLACE.items():
+    for k in ks.split():
+        assert k in SA, k
+        SA[k] = [SA[k][0], SA[k][1], p]
+# 실내 장면: 그림의 창밖에 이미 비·눈이 그려져 있으므로 빗줄기를 화면에 덧그리지 않고, 소리만 창문 너머처럼 작게 냅니다
+INDOOR = 'k1_night k1_question flu homecome ex_cafe kitchen lonely_fridge lonely_wallet'.split()
+from focus import FOC
 PLAN = [r for r in C['PLAN'] if r[0] not in ('L','M','N','O')] + [['J','몰입형 화면과 표정','done','성장 단계별 배경 13장, 인물 10명분 표정 시트(8종씩 80개)를 VARCO로 만들었습니다. 대사마다 표정이 바뀌고, 조작은 톱니 버튼 하나로 모았습니다. 장면 전환, 켄 번스, 날씨 입자, 장 카드, 문자·책 연출, 엔딩 크레딧을 넣었습니다.']] + [['K','엄마가 없어 불편했던 일','done','3장에 학부모 참여 수업 사건(봄의 조리실, 구겨진 가정통신문, 가을의 송편 수업)을 넣고, 15장 딸의 책과 18장 추석 장면에서 다시 떠오르게 했습니다. 장면 그림 3장 추가.']] + [
  ['L','대본 다듬기','done','7·8장 합격 장면 중복과 학비 설명의 모순을 고치고, 나이·햇수 표기를 맞췄습니다. 2·3장 순서를 학년 순으로 다시 엮고 3장 제목을 ‘어머님들께서는’으로 바꿨습니다. 면접 답변은 17장 교수의 연구실에서 밝혀지고, 9장 세 번째 만남(은정)과 15장 전처와의 마지막 만남을 장면으로 새로 썼습니다. 이름 없이 따옴표로만 있던 대사 14곳에 이름표를 달고, 선택지마다 정우의 속마음 질문을 붙였습니다.'],
  ['M','고른 갈래에 따른 엔딩 넷','done','선택지에 ‘지수에게 낸 용기’와 ‘서윤에게 솔직했던 순간’을 기록합니다. 가모가와에서 고백했는지, 용기가 쌓였는지, 딸에게 솔직했는지에 따라 A 우리 가족, B 두 사람의 봄, C 우리 둘, D 착한 아저씨로 갈라집니다. 17·18장 일부가 갈래마다 다르게 흐르고, 찾은 엔딩은 갤러리에 모입니다. 아직 지나지 않은 장은 장 이동에서 잠겨 있습니다.'],
@@ -165,10 +191,19 @@ for lang in ('en', 'ja'):
             if ln: i, tx = ln.split('|', 1); T[int(i)] = tx
     arr = [T[i] for i in range(len(T))]
     open(ROOT + 'i18n/%s.js' % lang, 'w', encoding='utf-8').write('(window.I18N_T = window.I18N_T || {}).%s = %s;\n' % (lang, J(arr)))
+SFX = dict(C['SFX'])
+for k, n in dict(door='방문 닫히는 소리', slam='문이 쾅 닫히는 소리', pencil='연필 소리', chop='도마 소리', umbrella='우산 펴는 소리', tea='보리차 따르는 소리',
+                 crumple='종이 구기는 소리', clap='박수', beat='심장 소리', pistol='출발 총소리', knock='노크 소리').items():
+    SFX[k] = {'name': n, 'file': 'audio/%s.mp3' % k}
 BGM = dict(C['BGM'])
 BGM['child'] = {'name': '작은 손', 'file': 'audio/child.mp3', 'use': '1~4장 어린 시절의 일상', 'p': 'playful and tender music box, ukulele and soft felt piano with light pizzicato strings, childhood memories of a single father raising a little daughter, warm, a little clumsy, gently funny, 90 bpm, instrumental, seamless loop, 90 seconds'}
 BGM['jisoo'] = {'name': '책방 쉼표', 'file': 'audio/jisoo.mp3', 'use': '10~15장 책방과 지수', 'p': 'intimate soft jazz trio with brushed drums, warm upright bass and gentle piano, a tiny cozy bookstore on a rainy evening with barley tea, quietly romantic, shy and hopeful, 78 bpm, instrumental, seamless loop, 90 seconds'}
 BGM['kyoto'] = {'name': '가모가와의 봄', 'file': 'audio/kyoto.mp3', 'use': '16~17장 교토, 엔딩 C', 'p': 'gentle koto and soft piano with light strings and a faint shakuhachi, spring evening by the Kamo river in Kyoto with falling cherry blossoms, nostalgic, tender reunion of a father and daughter, 72 bpm, instrumental, seamless loop, 90 seconds'}
+BGM['tender'] = {'name': '문 앞에서', 'file': 'audio/tender.mp3', 'use': '사춘기의 닫힌 문, 말을 고르는 장면', 'p': 'hesitant and tender, sparse warm electric piano with muted nylon guitar, a father outside a closed bedroom door, 70 bpm, instrumental (VARCO Sound)'}
+BGM['alone'] = {'name': '일 인분', 'file': 'audio/alone.mp3', 'use': '빈집과 거절, 혼자 남은 저녁', 'p': 'lonely quiet solo felt piano with a single soft cello line, a middle-aged man alone at night, 60 bpm, instrumental (VARCO Sound)'}
+BGM['comic'] = {'name': '랜선 세 가닥', 'file': 'audio/comic.mp3', 'use': '서툰 아빠의 소동', 'p': 'light slice-of-life pizzicato strings, clarinet, small ukulele, a clumsy dad in the morning, 104 bpm, instrumental (VARCO Sound)'}
+# 곡마다 녹음 크기가 달라(-14 ~ -21 LUFS) 같은 크기로 들리게 맞추는 값
+for k, g in dict(rain=1, warm=.55, farewell=.6, reveal=.62, spring=.6, child=.9, jisoo=.78, kyoto=.7, tender=.9, alone=.8, comic=.92).items(): BGM[k]['g'] = g
 CAST = C['CAST'] + [['한정민·이혜린', '정우의 동생 부부', '동생 정민과 보건 선생님인 제수씨 혜린. 서윤이의 작은아빠, 작은엄마. 아빠가 해 줄 수 없는 일을 맡아 준다.'], ['은정', '빈집의 세 번째 만남', '석 달을 만난 사람. 정우에게 딸 말고 당신이 좋아하는 게 뭐냐고 처음 물었다.'], ['민경', '서윤의 엄마', '정우의 전처. 서윤의 책을 읽고 십사 년 만에 정우를 찾아와 사과한다.']]
 CHAPTERS = [list(c) for c in C['CHAPTERS']]
 CHAPTERS[1] = ['꼴찌 아빠', '초등학교 1~3학년. 입학식, 토요일 출근, 랜선 머리 땋기, 가족 신문, ‘아빠 (2인분)’, 운동회 꼴찌, 풍선 오십 개의 생일, 진눈깨비 내리던 독감의 밤.']
@@ -202,7 +237,7 @@ data = '\n'.join([
  'const BG = {\n' + ',\n'.join('  %s:%s' % (k, J(noP(v))) for k, v in BGo.items()) + '\n};',
  S_src.strip(),
  'const CHAPTERS = %s;' % J(CHAPTERS),
- 'const BGM = %s;' % J({k: noP(v) for k, v in BGM.items()}), 'const SFX = %s;' % J({k: noP(v) for k, v in C['SFX'].items()}),
+ 'const FOC = %s;' % J(FOC), 'const INDOOR = new Set(%s);' % J(INDOOR), 'const BGM = %s;' % J({k: noP(v) for k, v in BGM.items()}), 'const SFX = %s;' % J({k: noP(v) for k, v in SFX.items()}),
  '// 그림 파일: AVS는 AVIF로 줄인 장면 그림(원래 JPG 경로로 적음). AVIF를 못 여는 브라우저는 OLD(마지막 JPG 판)에서 같은 그림을 받습니다.',
  'const AVS = new Set(%s);' % J(AVS),
  'const OLD = "https://raw.githubusercontent.com/kosj/novel-farther/d6e325e/";',

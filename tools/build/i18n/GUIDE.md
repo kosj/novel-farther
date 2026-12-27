@@ -21,7 +21,7 @@
 - 손목 보호대 wrist brace / 手首のサポーター, 노란 머리핀 yellow hairpin / 黄色いヘアピン
 - 이인분 / 2인분: "for two", "a double serving" / 二人前
 - 가모가와 the Kamo River / 鴨川, 간사이 공항 Kansai Airport / 関西空港, 추석 Chuseok / チュソク, 송편 songpyeon / ソンピョン, 김장 kimjang / キムジャン
-- 대여용 일 호 Rental No. 1 / 貸出用1号, 팀장님(민호가 부름) Boss / チーム長, 대표 the CEO / 代表, 작가님 the author / 作家さん
+- 대여용 일 호 Rental No. 1 / 貸出用1号, 팀장님(민호가 부름) Boss / チーム長, 대표 the CEO / 社長, 작가님 the author / 作家さん
 - 자존감 self-worth / 自己肯定感, 아빠 밥 먹었어? "Dad, did you eat?" / 「パパ、ごはん食べた？」
 - 착한 아저씨 "a nice guy" / いい人のおじさん, 설레다 flutter / ときめく
 - 말투: en 담백한 현대 영어, 서윤은 어릴 때 짧고 귀엽게. ja 地の文はだ・である調のやわらかい一人称「俺」ではなく「僕」。ジョンウの台詞は丁寧語(ジスへ)/くだけた口調(ソユンへ)。
