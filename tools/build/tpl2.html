@@ -14,7 +14,7 @@
   color-scheme: light;
   --ink:#1d2742;        /* 펜 잉크 남색 */
   --ink-soft:#56617f;   /* 연필 회청 */
-  --tx:clamp(16px,2.5vh,21px);   /* 대사 글자 크기 */
+  --tx:clamp(16px,2.78vh,22px);   /* 대사 글자 크기 */
   --paper:#f1f3f6;      /* 스케치북 종이 */
   --paper-2:#e1e6ee;    /* 접힌 종이 그늘 */
   --lamp:#f4b740;       /* 새벽 부엌 불빛 */
@@ -245,7 +245,7 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 .book{position:absolute;left:50%;bottom:calc(5vh + var(--safe-b));width:min(620px,86vw);transform:translate(-50%,0) rotate(-1.2deg);background:repeating-linear-gradient(#fbf8f1 0 35px,#ece4d4 35px 36px);border:1px solid #d6ccb8;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.5);padding:40px 30px 34px;z-index:4;animation:bookin .6s cubic-bezier(.2,.9,.3,1)}
 @media (max-aspect-ratio:4/5){.book{bottom:calc(9vh + var(--safe-b))}}
 @media (max-aspect-ratio:4/5) and (max-height:700px){.book{bottom:calc(4vh + var(--safe-b))}}
-html[lang=ja] .book p{font-size:clamp(17px,2.4vh,22px)}
+html[lang=ja] .book p{font-family:"Klee One","Noto Sans JP",cursive;font-weight:600;font-size:clamp(18px,2.6vh,24px)}
 html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .book .lab{position:absolute;top:10px;left:30px;font-size:12px;letter-spacing:.2em;color:#9a8b6c}
 .book p{margin:0;font-family:var(--display);font-size:clamp(25px,3.4vh,32px);line-height:36px;color:#2b2a35;white-space:pre-wrap}
@@ -292,6 +292,7 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 #game[data-size] .box.sms::before{background:rgba(255,255,255,.97)}
 #game[data-size] .choices button{font-size:calc(17px*var(--tz))}
 #game[data-size="2"] .book{max-height:64vh;overflow:auto}
+@media (max-aspect-ratio:4/5){html[lang=en] #game[data-size="1"]{--tz:1.12;--lh:33px}html[lang=en] #game[data-size="2"]{--tz:1.26;--lh:36px}}
 /* 장면 지시: 암전, 회상, 천천히 다가가기 */
 .tone{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.6s ease}
 #game[data-tone=dark] .tone{opacity:1;background:radial-gradient(ellipse at 50% 40%,rgba(8,10,22,.8),rgba(5,7,16,.96) 70%)}
@@ -413,6 +414,11 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 .logbox{display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.6}
 .logbox b{font-weight:400;background:var(--lamp);padding:0 6px;border-radius:2px;margin-right:6px}
 .logbox .n{color:var(--ink-soft)}
+.logbox .go{cursor:pointer;border-radius:4px;padding:2px 6px;margin:0 -6px;border:0;background:none;font:inherit;color:inherit;text-align:left;display:block;width:calc(100% + 12px)}
+.logbox .n.go{color:var(--ink-soft)}
+.logbox .go:hover,.logbox .go:focus-visible{background:var(--paper-2)}
+.tnote{display:block;font-size:12px;line-height:1.5;color:var(--ink-soft);margin-top:4px}
+.lognote{margin:0;font-size:13px;color:var(--ink-soft)}
 #viewer{align-items:center;padding:16px}
 #viewer .vbox{display:flex;flex-direction:column;gap:10px;align-items:center;max-height:100%}
 #viewer img{max-width:100%;max-height:80vh;border:3px solid var(--paper);border-radius:4px;display:block;animation:sheetup .35s}
@@ -477,7 +483,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
   .box{min-height:100px;padding:22px 18px 8px;bottom:calc(10px + var(--safe-b))}
   .face{bottom:calc(100% - 20px)}
   /* 선택지: 얼굴 창 오른쪽, 위 장소 이름 아래와 이름표 위 사이에. 넘치면 그 안에서 스크롤 */
-  .choices{top:calc(50px + var(--safe-t));bottom:calc(136px + var(--safe-b));left:calc(var(--fs) + 44px + var(--safe-l));right:calc(16px + var(--safe-r));width:auto;max-width:640px;margin:0 auto;transform:none;gap:6px;overflow-x:hidden;overflow-y:auto;padding:2px 8px 10px}
+  .choices{top:calc(50px + var(--safe-t));bottom:calc(136px + var(--safe-b));left:calc(var(--fs) + 44px + var(--safe-l));right:calc(16px + var(--safe-r));width:auto;max-width:min(440px,54vw);margin:0 0 0 auto;transform:none;gap:6px;overflow-x:hidden;overflow-y:auto;padding:2px 8px 10px}
   .choices > :first-child{margin-top:auto}
   .choices > :last-child{margin-bottom:0}
   .choices button{padding:8px 14px;font-size:15px;line-height:1.4;box-shadow:0 4px 12px rgba(0,0,0,.35);flex:none}
@@ -612,7 +618,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 <div class="modal" id="menu" hidden>
   <div class="sheet" role="dialog" aria-labelledby="menuH">
     <h2 id="menuH" data-i="menuH">잠시 멈춤</h2>
-    <p class="where" data-game><span id="menuWhere"></span><span data-main><span data-i="selfWorth">자존감</span> <span class="ticks" id="ticks"></span></span></p>
+    <p class="where" data-game><span id="menuWhere"></span><span data-main><span data-i="selfWorth">자존감</span> <span class="ticks" id="ticks"></span><small class="tnote" data-i="heartNote">엔딩은 이 막대가 아니라 갈림길에 꽂힌 책갈피가 정합니다</small></span></p>
     <button type="button" class="resume" id="resume" data-game data-i="resume">이어서 보기</button>
     <div class="grid2" data-game>
       <button type="button" class="tbtn" id="saveb" data-main><span data-i="save">저장</span><small data-i="saveS">여섯 칸에 나누어 저장합니다</small></button>
@@ -657,7 +663,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 
 <div class="modal" id="logm" hidden>
   <div class="sheet" role="dialog" aria-labelledby="logH">
-    <div class="topbar"><h2 id="logH" data-i="log">지난 대사</h2><button type="button" class="pillbtn" id="logClose" aria-pressed="true" data-i="close">닫기</button></div>
+    <div class="topbar"><div><h2 id="logH" data-i="log">지난 대사</h2><p class="lognote" data-i="logGo">줄을 누르면 그 자리로 돌아갑니다</p></div><button type="button" class="pillbtn" id="logClose" aria-pressed="true" data-i="close">닫기</button></div>
     <div class="logbox" id="logbox"></div>
   </div>
 </div>
@@ -837,7 +843,7 @@ function setPics(){
   Object.values(BG).forEach(b=>{ b.img = IMG(b.img); });
   $("cover").src = IMG("images/bg_beach.jpg");
 }
-const FONTQ = {en:"family=Caveat:wght@500;600&family=Nunito:wght@400;600", ja:"family=Noto+Sans+JP:wght@400;500;700"};
+const FONTQ = {en:"family=Caveat:wght@500;600&family=Nunito:wght@400;600", ja:"family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600"};
 function loadFont(l){
   if(!FONTQ[l] || document.getElementById("font-"+l)) return;
   const k = document.createElement("link"); k.id = "font-"+l; k.rel = "stylesheet";
@@ -1565,11 +1571,18 @@ function remember(who, t){
   if(last && last[0]===who && last[1]===t) return;
   st.log.push([who,t]); if(st.log.length>120) st.log.shift();
 }
+/* 지난 대사 가운데 되돌릴 수 있는 줄(hist 에 남은 줄)은 눌러서 그 자리로 돌아갑니다 */
 function showLog(){
-  const box = $("logbox");
-  box.innerHTML = st.log.map(l=>"<div"+(l[0]?"":' class="n"')+">"+(l[0]?"<b>"+esc(l[0])+"</b>":"")+esc(l[1])+"</div>").join("");
+  const box = $("logbox"), at = new Map();
+  hist.forEach((h,n)=>{ if(n===hist.length-1) return; const k = h.log.length ? st.log.indexOf(h.log[h.log.length-1])+1 : 0; if((k>0 || !h.log.length) && k<st.log.length) at.set(k,n); });
+  box.innerHTML = st.log.map((l,k)=>{ const go = at.has(k), g = go ? "button" : "div";
+    return "<"+g+' class="'+(l[0]?"":"n")+(go?" go":"")+'"'+(go?' type="button" data-h="'+at.get(k)+'"':"")+">"+(l[0]?"<b>"+esc(l[0])+"</b>":"")+esc(l[1])+"</"+g+">"; }).join("");
   $("logm").hidden = false; const sh = $("logm").querySelector(".sheet"); sh.scrollTop = sh.scrollHeight;
 }
+$("logbox").addEventListener("click", e => {
+  const b = e.target.closest("[data-h]"); if(!b) return; const h = hist[Number(b.dataset.h)]; if(!h) return;
+  keepSlot("b"); hist.length = Number(b.dataset.h); $("logm").hidden = true; goTo(h);
+});
 
 /* ===== 3. 타이틀, 메뉴, 갤러리 ===== */
 const hasSave = () => { const s = load(SAVE, null); return !!(s && typeof s.i==="number" && s.i>1 && S[s.i]); };

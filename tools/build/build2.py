@@ -152,7 +152,7 @@ PLACE = {
   'river': 'valley_trip kamogawa kamo_night kamo_umbrella hangang',
   'summer': 'bike yard_hw',
   'night': 'yard_talk',
-  'street': 'store alley_run busstop street book_night taxi_night taxi_mom night_phone commute_call',
+  'street': 'store alley_run busstop street taxi_night taxi_mom night_phone commute_call',
   'office': 'office officekid k1_late postit server_down hiragana_office allnighter meeting_call',
   'airport': 'airport kansai',
   'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang aunt_kimbap songpyeon_prep friend_visit',
@@ -162,7 +162,7 @@ PLACE = {
   'wind': 'lonely hill',
   'pojang': 'pojang',
   'ward': 'hospital hosp_room',
-  'shop': 'book book_notice trio_call',
+  'shop': 'book book_night book_notice trio_call',
 }
 for p, ks in PLACE.items():
     for k in ks.split():
@@ -225,7 +225,7 @@ CHAPTERS[16] = ['교토의 닷새', '교수의 연구실에서 밝혀진 면접 
 CHAPTERS[17] = ['우리 가족', '게임 출시, 그리고 고른 길에 따라 갈라지는 네 개의 엔딩.']
 CHAPTERS[0] = ['옆구리 터진 김밥', '일곱 살. 이혼 직후의 집, 첫 김밥, 서울로 올라오기를 자처한 부모님, 노란 머리핀, 아빠 손 그림.']
 CHAPTERS[1] = ['꼴찌 아빠', '초등학교 1~3학년. 네 식구의 식탁, 토요일 출근, 랜선 머리 땋기, ‘아빠 (2인분)’, 여섯 식구의 계곡 여행과 작은엄마, 운동회 꼴찌, 독감의 밤.']
-CHAPTERS[3] = ['열두 살의 여름', '육 학년. 시골집 자전거, 둘만의 바다 여행, 졸업식의 이인분 상, 육 년 만에 시골로 돌아가신 부모님.']
+CHAPTERS[3] = ['열세 살의 여름', '육 학년. 시골집 자전거, 둘만의 바다 여행, 졸업식의 이인분 상, 육 년 만에 시골로 돌아가신 부모님.']
 CHAPTERS[4] = ['닫힌 문', '중학교. 사춘기, 문 앞의 과일 접시, 작은엄마와의 첫 쇼핑, 싸움과 화해, 우산 하나.']
 CHAPTERS[5] = ['백 장의 등', '고등학교. 입시와 주말 외주, 전처의 연락, 아버지 칠순의 바다 여행, 백업 폴더와 등 백 장.']
 CHAPTERS[7] = ['간사이행 7시 40분', '합격과 출국. 김밥 수업, 작은엄마의 꽃무늬 파우치, 공항, 불 켜 둔 빈방.']

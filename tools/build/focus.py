@@ -2,11 +2,12 @@
 # 엔진이 말하는 사람 쪽으로 화면을 옮깁니다. 맨 앞에 적은 사람이 장면이 열릴 때 보이는 곳입니다.
 # j 정우 s 서윤 k 지수 m 어머니 f 아버지 h 혜린 y 정민 b 민호 e 은정 x 민경·남자 c 대표 t 담임·팀장 g 지호 엄마·경비 p 교수 o 물건·그 밖
 FOCUS = '''
-airport j20 s76|airport_hug j42 s55|airport_talk s33 j74|alley_run j35|alley_sign j33|alley_sign_two j30 k50|allnighter j36 b73|allnighter_alone j62|allnighter_collapse j30 b68|allnighter_minho j36 b73
+airport j20 s76|airport_hug j42 s55|airport_talk s33 j74|alley_run j35|alley_run_empty o35|alley_sign j33|alley_sign_two j30 k50|allnighter j36 b73|allnighter_alone j62|allnighter_collapse j30 b68|allnighter_minho j36 b73
 art_award s57 t22 j78|artroom s50|aunt_kimbap h60 j37 s16|aunt_kimbap_door h73 j27 m42|aunt_kimbap_sign h52 s25|aunt_kimbap_talk j28 h64|aunt_shop j24 h68 s86|backs100 s60 j30|backs100_backs o45
 backs100_folder s60 j25|backs100_laugh s78 j42|bday_bed s27 j64|bday_search j60|beach s63 j34|beach_erase s57 j82|beach_interview j36 s66|beach_pinky j27 s73|beach_sad s65 j34|bestseller k30 o75
 bike s61 f16 j37|bike_hold s54 f25 j78|bike_nightride j33 s84|bike_palm s46 f33 j77|bike_porch f28 j55|bike_yardbike s62 f24 j82|birthday s55 j28|birthday_balloons s33 j77|blind_date e80 j36
-book k28 j62|book_angry k30 j66|book_angry_smile k46|book_bookmarks k40|book_choose j66 k22|book_ledger j56 k20|book_name k26 j63|book_night k28 j70 o55|book_night_postcard k36 j85
+book k28 j62|book_angry k30 j66|book_angry_smile k46|book_bookmarks k40|book_choose j66 k22|book_ledger j56 k20|book_name k26 j63|book_night k28 j70 o55|book_night_postcard k36 j85|book_night_solo k25
+book_night_card k48|book_night_ledger o42|book_night_wait o62|book_night_gasp k52|book_ribbon_solo k45|chuseok_paper o42 f36 j66
 book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_rain k30 j63|book_window j30 k76 x64|brochure j42|bus_home j37 s54|busstop k55 j39|busstop_bookmark o45|busstop_bus k66 j25|cafe j37|cafe_breakup e52
 call j30 s74|call_cry j30 s78|call_cry_kimbap j37|call_pinky s67|campus j46 s85 p24|campus_file s56 j87 p27|campus_walk j35 s63|car_back j72 h30 s38|chilsun_sea s57 h35 j12|chilsun_sea_beer j26 y66
 chilsun_sea_family f50 s65 m33 h85 y14 j14|chuseok k52 m24 j86|chuseok_drawings f36 j66|chuseok_lying j28 m57 k78|chuseok_whisper k50 h33 j85|commute_call j45|cooking s79 j20|cooking_apron j25 g66 s45

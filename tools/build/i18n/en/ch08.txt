@@ -1,117 +1,116 @@
-1096|Chapter 8  The Last Winter
-1097|Once the applications were in, our fridge turned into a Japanese classroom.
-1098|Seoyun stuck Japanese flash cards on the fridge door. To get the milk, you had to be able to read the word for it.
-1099|You memorize them too, Dad. You have to play the interviewer when I practice.
-1100|Dad's forty-six. The last new language I learned was Python.
-1101|Python's a snake. These are letters. Easier.
-1102|And so at forty-six I learned hiragana. One row taped around my monitor, one row inside a stall in the office restroom.
-1103|Boss, there's a “ぬ” taped up in the restroom. That's yours, isn't it?
-1104|It's “nu.” I keep mixing it up with “め,” so I put it up.
-1105|I thought it was a drawing of an earthworm.
-1106|Every night we practiced interviews at the kitchen table. I played the professor. Seoyun wrote the questions, and I read them without understanding a word.
-1107|Anata wa… naze… kono daigaku o… erabimashita ka.
-1108|Your pronunciation makes me less nervous. Good. Once more.
-1109|Seoyun answered at length in Japanese. I didn't understand a single word. But in the middle I heard “otōsan” three times.
-1110|You were talking about me just now, weren't you?
-1111|…No.
-1112|Otōsan means dad. I memorized that one.
-1113|Ugh, I shouldn't have taught you.
-1114|I heard “otōsan” three times.
-1115|“Can't you tell me what you said?”
-1116|No. Interview answers are trade secrets.
-1117|I'll tell you if I get in. If I fail, it stays secret forever.
-1118|(Pretend not to notice and read the next question)
-1119|I pretended not to hear and turned a page of the questions.
-1120|…You're not asking.
-1121|I figure you've got your own order for things.
-1122|Yeah. I do.
-1123|December. The portfolio deadline approached. She had to choose twenty pieces.
-1124|Seoyun had spread about a hundred drawings across the academy studio floor and sat in the middle of them.
-1125|I can't choose. They all seem bad, and I can't let any of them go.
-1126|I opened the “seoyun_art” folder on my phone. It was past v300 now.
-1127|I don't know the first thing about art, but I can read logs. I know which ones you kept working on the longest.
-1128|I sorted by file modification time. The drawings Seoyun had reworked for days rose to the top.
-1129|A man running dead last. The plate outside the door. A back asleep at the table. Grandpa fixing a bicycle. A wrinkled hand pouring barley tea.
-1130|…They're all people. And they're all our people.
-1131|You finished the landscapes in a day. The people you held on to for a week each.
-1132|Seoyun ran her eyes down the screen twice. Then she began picking those drawings up off the floor, one by one.
-1133|My teacher says to mix it up. Some still life, some landscape, some figures.
-1134|Twenty pieces. What should go in?
-1135|“Wouldn't it be safer to mix them evenly, like your teacher says?”
-1136|Safe is boring. You didn't live a safe life either.
-1137|I wanted to, though.
-1138|But you had me. That's the least safe thing there is.
-1139|“Put in the ones you looked at the longest. Those are your drawings.”
-1140|And if I fail?
-1141|Then that school's a poor judge of people.
-1142|…Dad, that was kind of cool just now. If only you weren't wearing your company ID.
-1143|Of the twenty, three became landscapes and still lifes. The other seventeen were all people.
-1144|All twenty ended up being people.
-1145|On the cover, she put Dad's hand drawn in crayon at seven beside Dad's hand drawn in pencil at nineteen.
-1146|Seoyun gave it a title. “The Same Hand, Twelve Years.”
-1147|That winter, there was one more incident.
-1148|Ten at night, I heard someone at the front door. Through the peephole I saw Seoyun standing with someone. A boy in a school uniform.
-1149|The boy handed Seoyun something, bowed his head, and ran down the stairs.
-1150|Seoyun came in holding a wrapped scarf. Her cheeks were red. Not just from the cold, it seemed.
-1151|(Here it is. Here it is again. This is harder than kimbap.)
-1152|A scarf seen through the peephole.
-1153|(Pretend I saw nothing and watch TV)
-1154|I was watching the switched-off TV very seriously.
-1155|Dad, that's off.
-1156|…It's in power-saving mode.
-1157|You saw everything. Through the peephole.
-1158|“Who is he. Name, grade, class, career goals.”
-1159|Dad, are you an interviewer?
-1160|These days Dad conducts interviews in Japanese.
-1161|A friend from the academy. Just a friend. …Or he was, until he told me he likes me.
-1162|Seoyun flopped down on the sofa. She put the scarf on her knees and counted the tassels one by one.
-1163|I turned him down.
-1164|Oh… okay. Why?
-1165|If I get in, I'm leaving for Japan in three months. And… he's nice to me, but he doesn't look at my drawings. He just says they're pretty.
-1166|I like people who look at my drawings for a long time. Like you. You don't know the first thing about art, but you keep looking.
-1167|Seoyun. Someone like Dad might be a little boring.
-1168|I know. They don't make your heart flutter.
-1169|Seoyun laughed, and I laughed too. Then I washed the same cup twice.
-1170|Seoyun said she politely returned the scarf the next day. And that she drew the boy a picture.
-1171|When I asked what she drew, Seoyun laughed. “The scarf. I told him to count it as accepted.”
-1172|At the end of December we did the kimjang at my parents' house. It was the last one all four of us would do together.
-1173|The photo of The Bunny and Puppy Daily was still on their fridge. Father had gone all the way to a photo studio to have it printed. Ten years of sun had turned it yellow.
-1174|Mother picked up my phone to check the time and laughed. The wallpaper was The Bunny and Puppy Daily again. That winter I kept going back to old photos.
-1175|For the first time, Mother taught Seoyun the seasoning ratios. Moving forty years of eyeballing into measuring cups.
-1176|Write it down. When I die, this taste is gone.
-1177|Grandma, don't say that.
-1178|I'm not saying I'm dying. I'm saying write it down. Your dad backs up everything, doesn't he?
-1179|Seoyun took notes on her phone, then pulled out her sketchbook. She began drawing Mother's hands in rubber gloves covered with red pepper flakes.
-1180|I hauled the cabbages. Father had stopped working and kept stealing looks at the drawing.
-1181|Aren't you going to draw my hands?
-1182|I drew yours last time, Grandpa. Fixing the bicycle.
-1183|Draw them once more. So you can look at them in Japan.
-1184|Laughing, Seoyun turned the page. Father laid his chili-stained hands on his knees and modeled for the first time in his life. He didn't move a muscle.
-1185|Seoyun is drawing Grandpa's hands.
-1186|(Put my hand beside theirs)
-1187|I can draw your hand with my eyes closed now, Dad.
-1188|Draw it once more anyway. So you can look at it in Japan.
-1189|Seoyun drew all three of our hands on one page. Grandma's, Grandpa's, and the one in the wrist brace. All three covered in chili powder.
-1190|(Take a photo of the scene)
-1191|A granddaughter drawing and a grandfather modeling. I took a photo and put it in the folder. File name: “v319_father_firstmodel.”
-1192|Dad, backing up again?
-1193|This one I have to.
-1194|While the pork boiled, Father spoke abruptly.
-1195|Seoyun. If it's hard over there, just come home. It's nothing to be ashamed of.
-1196|I won't come back.
-1197|You don't have to. I'm saying go knowing there's a place to come back to.
-1198|Seoyun nodded, then suddenly buried her face in Father's back. Flustered, he froze with his chili-stained hands in the air.
-1199|January. The interview. Seoyun went to Kyoto on her own. Her first time on a plane.
-1200|I only took her as far as the airport, then spent three days at the office staring at my phone. Minho did my code reviews for me.
-1201|When she got back, Seoyun chattered in the entryway without even taking off her shoes. The Kyoto river, the tatami in the dorm, the mystery fish in the in-flight meal.
-1202|So. The interview.
-1203|The professor looked through my portfolio for a long time. All twenty pages, without skipping one.
-1204|Did he ask why you chose that school?
-1205|Yeah. I answered. Otōsan came up four times.
-1206|Not three?
-1207|It went up in the real thing. …The content is still a secret. I said I'd tell you if I got in.
-1208|Only then did she start taking off her shoes, then looked back to add one thing.
-1209|The professor smiled. And he said, “Show me that character when it's finished.”
-1210|Character? What character?
-1211|I told you, it's a secret.
-1212|I would have to wait two more years to hear that secret.
+1095|Chapter 8  The Last Winter
+1096|Once the applications were in, our fridge turned into a Japanese classroom.
+1097|Seoyun stuck Japanese flash cards on the fridge door. To get the milk, you had to be able to read the word for it.
+1098|You memorize them too, Dad. You have to play the interviewer when I practice.
+1099|Dad's forty-six. The last new language I learned was Python.
+1100|Python's a snake. These are letters. Easier.
+1101|And so at forty-six I learned hiragana. One row taped around my monitor, one row inside a stall in the office restroom.
+1102|Boss, there's a “ぬ” taped up in the restroom. That's yours, isn't it?
+1103|It's “nu.” I keep mixing it up with “め,” so I put it up.
+1104|I thought it was a drawing of an earthworm.
+1105|Every night we practiced interviews at the kitchen table. I played the professor. Seoyun wrote the questions, and I read them without understanding a word.
+1106|Anata wa… naze… kono daigaku o… erabimashita ka.
+1107|Your pronunciation makes me less nervous. Good. Once more.
+1108|Seoyun answered at length in Japanese. I didn't understand a single word. But in the middle I heard “otōsan” three times.
+1109|You were talking about me just now, weren't you?
+1110|…No.
+1111|Otōsan means dad. I memorized that one.
+1112|Ugh, I shouldn't have taught you.
+1113|I heard “otōsan” three times.
+1114|“Can't you tell me what you said?”
+1115|No. Interview answers are trade secrets.
+1116|I'll tell you if I get in. If I fail, it stays secret forever.
+1117|(Pretend not to notice and read the next question)
+1118|I pretended not to hear and turned a page of the questions.
+1119|…You're not asking.
+1120|I figure you've got your own order for things.
+1121|Yeah. I do.
+1122|December. The portfolio deadline approached. She had to choose twenty pieces.
+1123|Seoyun had spread about a hundred drawings across the academy studio floor and sat in the middle of them.
+1124|I can't choose. They all seem bad, and I can't let any of them go.
+1125|I opened the “seoyun_art” folder on my phone. It was past v300 now.
+1126|I don't know the first thing about art, but I can read logs. I know which ones you kept working on the longest.
+1127|I sorted by file modification time. The drawings Seoyun had reworked for days rose to the top.
+1128|A man running dead last. The plate outside the door. A back asleep at the table. Grandpa fixing a bicycle. A wrinkled hand pouring barley tea.
+1129|…They're all people. And they're all our people.
+1130|You finished the landscapes in a day. The people you held on to for a week each.
+1131|Seoyun ran her eyes down the screen twice. Then she began picking those drawings up off the floor, one by one.
+1132|My teacher says to mix it up. Some still life, some landscape, some figures.
+1133|Twenty pieces. What should go in?
+1134|“Wouldn't it be safer to mix them evenly, like your teacher says?”
+1135|Safe is boring. You didn't live a safe life either.
+1136|I wanted to, though.
+1137|But you had me. That's the least safe thing there is.
+1138|“Put in the ones you looked at the longest. Those are your drawings.”
+1139|And if I fail?
+1140|Then that school's a poor judge of people.
+1141|…Dad, that was kind of cool just now. If only you weren't wearing your company ID.
+1142|Of the twenty, three became landscapes and still lifes. The other seventeen were all people.
+1143|All twenty ended up being people.
+1144|On the cover, she put Dad's hand drawn in crayon at seven beside Dad's hand drawn in pencil at nineteen.
+1145|Seoyun gave it a title. “The Same Hand, Twelve Years.”
+1146|That winter, there was one more incident.
+1147|Ten at night, I heard someone at the front door. Through the peephole I saw Seoyun standing with someone. A boy in a school uniform.
+1148|The boy handed Seoyun something, bowed his head, and ran down the stairs.
+1149|Seoyun came in holding a wrapped scarf. Her cheeks were red. Not just from the cold, it seemed.
+1150|(Here it is. Here it is again. This is harder than kimbap.)
+1151|A scarf seen through the peephole.
+1152|(Pretend I saw nothing and watch TV)
+1153|I was watching the switched-off TV very seriously.
+1154|Dad, that's off.
+1155|…It's in power-saving mode.
+1156|You saw everything. Through the peephole.
+1157|“Who is he. Name, grade, class, career goals.”
+1158|Dad, are you an interviewer?
+1159|These days Dad conducts interviews in Japanese.
+1160|A friend from the academy. Just a friend. …Or he was, until he told me he likes me.
+1161|Seoyun flopped down on the sofa. She put the scarf on her knees and counted the tassels one by one.
+1162|I turned him down.
+1163|Oh… okay. Why?
+1164|If I get in, I'm leaving for Japan in three months. And… he's nice to me, but he doesn't look at my drawings. He just says they're pretty.
+1165|I like people who look at my drawings for a long time. Like you. You don't know the first thing about art, but you keep looking.
+1166|Seoyun. Someone like Dad might be a little boring.
+1167|I know. They don't make your heart flutter.
+1168|Seoyun laughed, and I laughed too. Then I washed the same cup twice.
+1169|Seoyun said she politely returned the scarf the next day. And that she drew the boy a picture.
+1170|When I asked what she drew, Seoyun laughed. “The scarf. I told him to count it as accepted.”
+1171|At the end of December we did the kimjang at my parents' house. It was the last one all four of us would do together.
+1172|The photo of The Bunny and Puppy Daily was still on their fridge. Father had gone all the way to a photo studio to have it printed. Ten years of sun had turned it yellow.
+1173|Mother picked up my phone to check the time and laughed. The wallpaper was The Bunny and Puppy Daily again. That winter I kept going back to old photos.
+1174|For the first time, Mother taught Seoyun the seasoning ratios. Moving forty years of eyeballing into measuring cups.
+1175|Write it down. When I die, this taste is gone.
+1176|Grandma, don't say that.
+1177|I'm not saying I'm dying. I'm saying write it down. Your dad backs up everything, doesn't he?
+1178|Seoyun took notes on her phone, then pulled out her sketchbook. She began drawing Mother's hands in rubber gloves covered with red pepper flakes.
+1179|I hauled the cabbages. Father had stopped working and kept stealing looks at the drawing.
+1180|Aren't you going to draw my hands?
+1181|I drew yours last time, Grandpa. Fixing the bicycle.
+1182|Draw them once more. So you can look at them in Japan.
+1183|Laughing, Seoyun turned the page. Father laid his chili-stained hands on his knees and modeled for the first time in his life. He didn't move a muscle.
+1184|Seoyun is drawing Grandpa's hands.
+1185|(Put my hand beside theirs)
+1186|I can draw your hand with my eyes closed now, Dad.
+1187|Draw it once more anyway. So you can look at it in Japan.
+1188|Seoyun drew all three of our hands on one page. Grandma's, Grandpa's, and the one in the wrist brace. All three covered in chili powder.
+1189|(Take a photo of the scene)
+1190|A granddaughter drawing and a grandfather modeling. I took a photo and put it in the folder. File name: “v319_father_firstmodel.”
+1191|Dad, backing up again?
+1192|This one I have to.
+1193|While the pork boiled, Father spoke abruptly.
+1194|Seoyun. If it's hard over there, just come home. It's nothing to be ashamed of.
+1195|I won't come back.
+1196|You don't have to. I'm saying go knowing there's a place to come back to.
+1197|Seoyun nodded, then suddenly buried her face in Father's back. Flustered, he froze with his chili-stained hands in the air.
+1198|January. The interview. Seoyun went to Kyoto on her own. Her first time on a plane.
+1199|I only took her as far as the airport, then spent three days at the office staring at my phone. Minho did my code reviews for me.
+1200|When she got back, Seoyun chattered in the entryway without even taking off her shoes. The Kyoto river, the tatami in the dorm, the mystery fish in the in-flight meal.
+1201|So. The interview.
+1202|The professor looked through my portfolio for a long time. All twenty pages, without skipping one.
+1203|Did he ask why you chose that school?
+1204|Yeah. I answered. Otōsan came up four times.
+1205|Not three?
+1206|It went up in the real thing. …The content is still a secret. I said I'd tell you if I got in.
+1207|Only then did she start taking off her shoes, then looked back to add one thing.
+1208|The professor smiled. And he said, “Show me that character when it's finished.”
+1209|Character? What character?
+1210|I told you, it's a secret.

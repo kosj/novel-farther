@@ -27,7 +27,7 @@
 322|But you said you used to be a runner.
 323|“Used to” was… quite a while ago.
 324|The next week, Seoyun drew “My Dad Running Dead Last” and won a prize in the school art contest.
-325|Holding the certificate, her homeroom teacher spoke to me quietly.
+325|As she handed over the certificate, her homeroom teacher spoke to me quietly.
 326|Mr. Han, Seoyun doesn't say much, but her drawings have a lot to say.
 327|And everything they say is about you.
 328|Ten days after sports day came the autumn picnic.
@@ -136,4 +136,4 @@
 431|Dad, I want to take art lessons. I really want to learn.
 432|I calculated the tuition. Tight. Very tight.
 433|Then go. Dad will handle it.
-434|“Dad will handle it.” I didn't know then how many years of weekends those words would take.
+434|“Dad will handle it.” With those words I put up years of weekends.

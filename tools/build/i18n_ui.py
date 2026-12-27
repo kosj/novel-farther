@@ -56,6 +56,8 @@ UI = {
  'sizeL':      ['크게', 'Large', '大きい'],
  'sizeX':      ['아주 크게', 'Extra Large', 'とても大きい'],
  'log':        ['지난 대사', 'Backlog', 'バックログ'],
+ 'logGo':      ['줄을 누르면 그 자리로 돌아갑니다', 'Tap a line to go back to it', '行を押すと、そこへ戻ります'],
+ 'heartNote':  ['엔딩은 이 막대가 아니라 갈림길에 꽂힌 책갈피가 정합니다', 'Endings are decided by the bookmarks you leave at turning points, not by this meter', 'エンディングを決めるのはこのメーターではなく、分かれ道にはさんだしおりです'],
  'logS':       ['지나온 대사 다시 읽기', 'Reread earlier lines', 'これまでのセリフを読み返す'],
  'bare':       ['그림만 보기', 'Hide Text', '絵だけ見る'],
  'bareS':      ['대사창을 잠시 숨깁니다', 'Hide the text box for a moment', 'セリフ枠を一時的に隠します'],
