@@ -1744,6 +1744,7 @@ function route(){
     curBg = ""; curVar = ""; curFx = ""; setMood(""); faceWho = ""; faceSrc = ""; cardOn = false; endOn = false; lastSfxKey = ""; setBare(false);
     $("chcard").hidden = true; $("ending").hidden = true; efx.stop();
     requestAnimationFrame(()=>{ render(); $("box").focus({preventScroll:true}); });
+    setTimeout(()=>{ if(view==="play") preload(side ? 99 : 0); }, 500);
   } else { bgmStop(); ambStop(); setPlace(""); fx.stop(); efx.stop(); curFx = ""; }
   if(view==="title"){ drawTitle(); requestAnimationFrame(()=>tfx.set("motes")); } else tfx.stop();
   if(view==="gallery") drawGallery();
@@ -1754,23 +1755,27 @@ function route(){
 addEventListener("hashchange", route);
 
 // 미리 받기는 지금 장과 다음 장에 나오는 장면·얼굴만 (전부 받던 것을 줄여 데이터를 아낌). 장이 바뀔 때마다 다시 부릅니다.
-function preload(ch){
+// 제목 화면에서는 cap장만 받고, 읽기 시작하면 지금 자리 뒤의 그림부터 받습니다.
+function preload(ch, cap){
   ch = ch || chNow() || 1;
-  const list = [];
-  let c = 0, key = "";
+  const list = [], past = [], at = view==="play" ? st.i : 0;
+  let c = 0, key = "", ix = 0;
+  const add = u => (ix<at ? past : list).push(u);
   const one = x => {
-    if(Array.isArray(x)){ if(c>=ch && c<=ch+1 && FACE[x[0]]) list.push(IMG("images/face_"+FACE[x[0]](c)+"_"+(x[3]||"n")+".webp")); return; }
+    if(Array.isArray(x)){ if(c>=ch && c<=ch+1 && FACE[x[0]]) add(IMG("images/face_"+FACE[x[0]](c)+"_"+(x[3]||"n")+".webp")); return; }
     if(!x) return;
     if(x.ch) c = x.ch;
     if(x.sx) c = 99;
-    if(x.bg && BG[x.bg]){ key = x.bg; if(c>=ch && c<=ch+1) list.push(BG[x.bg].img); }
-    if(x.v && key && c>=ch && c<=ch+1) list.push(bgSrc(key, x.v));
+    if(x.bg && BG[x.bg]){ key = x.bg; if(c>=ch && c<=ch+1) add(BG[x.bg].img); }
+    if(x.v && key && c>=ch && c<=ch+1) add(bgSrc(key, x.v));
     if(x.c) x.c.forEach(o=>o.r.forEach(one));
     if(x.cnd){ x.a.forEach(one); x.b.forEach(one); }
     if(x.iff) x.iff.forEach(one);
   };
-  S.forEach(one);
-  if(ch>=NCH-1) PHOTOS.forEach(k=>list.push(photoSrc(k)));
+  S.forEach((x,i)=>{ ix = i; one(x); });
+  if(cap) list.splice(cap);
+  else list.push(...past);
+  if(ch>=NCH-1 && ch<99 && !cap) PHOTOS.forEach(k=>list.push(photoSrc(k)));
   let i = 0; const next = () => { while(i<list.length && fetched.has(list[i])) i++; if(i>=list.length) return; const src = list[i++]; fetched.add(src); const im = new Image(); im.onload = im.onerror = next; im.src = src; };
   for(let k=0;k<4;k++) next();
 }
@@ -1779,7 +1784,7 @@ function start(saved){
   avifOK.then(ok => {
     AVIF = ok;
     setPics(); applyLang(conf.lang, false, route);
-    setTimeout(preload, 1200);
+    setTimeout(()=>{ if(view!=="play") preload(0, 16); }, 1200);
   });
 }
 window.claude?.hot?.snapshot?.(()=>side ? load(SAVE, {}) : st);
