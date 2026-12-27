@@ -7,7 +7,7 @@ art_award s57 t22 j78|artroom s50|aunt_kimbap h60 j37 s16|aunt_kimbap_door h73 j
 backs100_folder s60 j25|backs100_laugh s78 j42|bday_bed s27 j64|bday_search j60|beach s63 j34|beach_erase s57 j82|beach_interview j36 s66|beach_pinky j27 s73|beach_sad s65 j34|bestseller k30 o75
 bike s61 f16 j37|bike_hold s54 f25 j78|bike_nightride j33 s84|bike_palm s46 f33 j77|bike_porch f28 j55|bike_yardbike s62 f24 j82|birthday s55 j28|birthday_balloons s33 j77|blind_date e80 j36
 book k28 j62|book_angry k30 j66|book_angry_smile k32 j73|book_bookmarks k40|book_choose j66 k22|book_ledger j56 k20|book_name k26 j63|book_night k28 j70 o55|book_night_postcard k36 j85
-book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_window j30 k76 x64|brochure j42|bus_home j37 s54|busstop k55 j39|busstop_bookmark o45|busstop_bus k66 j25|cafe j37|cafe_breakup e34 j81
+book_notice j30 k82|book_reunion k30 j66|book_ribbon k30 j63|book_rain k30 j63|book_window j30 k76 x64|brochure j42|bus_home j37 s54|busstop k55 j39|busstop_bookmark o45|busstop_bus k66 j25|cafe j37|cafe_breakup e34 j81
 call j30 s74|call_cry j30 s78|call_cry_kimbap j37|call_pinky s67|campus j46 s85 p24|campus_file s56 j87 p27|campus_walk j35 s63|car_back j72 h30 s38|chilsun_sea s57 h35 j12|chilsun_sea_beer j26 y66
 chilsun_sea_family f50 s65 m33 h85 y14 j14|chuseok k52 m24 j86|chuseok_drawings f36 j66|chuseok_lying j28 m57 k78|chuseok_whisper k50 h33 j85|commute_call j45|cooking s79 j20|cooking_apron j25 g66 s45
 cooking_stare s77 j20|coupon j55|desk s32 j70|desk_postit s38 j72|desk_shock s30 j70|dishes s60 j43|dishes_before j33 s71|door j41|door_brown o45|door_crack j45|door_knock j45|door_note o45
