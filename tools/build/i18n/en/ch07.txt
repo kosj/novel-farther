@@ -66,92 +66,93 @@
 1003|All the way home, Seoyun didn't bring up her mother again. The kimbap we bought didn't have a single burst side.
 1004|That autumn, Father turned seventy. He said he didn't want a party, so instead the whole family went to the East Sea for two nights. His timetable read: “Day 2, sunrise 6:40. No latecomers.”
 1005|Jeongmin's son Hajun was two. Seoyun had him on her back before dawn, walking along the sand. We'd picked her up straight from extra classes, so her school uniform was all she had to wear. She said Hajun was the only person who never brought up entrance exams.
-1006|We're taking one picture. Everyone smile. I'm not taking two.
-1007|Father, you say that every year and take ten every year.
-1008|Hajun closed his eyes. One more.
-1009|When the pictures were done, Hyerin and Seoyun were sitting side by side at the end of the breakwater. Hajun had fallen back asleep in Hyerin's arms.
-1010|I pretended to go buy coffee and sat on a bench behind them. The wind carried their words my way.
-1011|Auntie. I met her this summer. Mom.
-1012|Mm. Your dad told me. How was it?
-1013|She was pretty. She's doing well. But she felt like a guest. And I was the only one who was super nervous.
-1014|What did you two drink?
-1015|Lemonade. She'd ordered it ahead. She thought I liked it. It was so sour I couldn't finish half.
-1016|But you stayed and sat with her. …You don't have to give her a key to the house, though. Keys go to the people who opened the door for you every day.
-1017|…Grandma, Grandpa, Dad. And Auntie.
-1018|What about Uncle?
-1019|Uncle loses his keys all the time.
-1020|They laughed at the same time. Hajun stirred in his sleep.
-1021|The two of them at the end of the breakwater.
-1022|(Walk over and talk to them)
-1023|I got coffee. …What were you talking about?
-1024|Girl talk. Dad, just leave the coffee.
-1025|Jeongwoo, we were talking about keys. She says you made the cut.
-1026|(Pretend I didn't hear and finish my coffee)
-1027|I stayed until the paper cup was empty. The last sip was cold, and only sweet.
-1028|That night, Jeongmin and I drank beer in the yard of the inn. It was the first time the two of us had drunk alone together since the night before his wedding.
-1029|Hyung. You didn't do it all by yourself. You know that, right?
-1030|I know. Mother and Father moved in with us for six years, and you two—
-1031|Still, you did the most… I mean, what I'm saying is, all of us… Ah, forget it. Drink.
-1032|Jeongmin knocked his beer can against mine and looked off at the sea for no reason. His ears were red. It runs in the family.
-1033|Spring of twelfth grade. The national art competition.
-1034|Seoyun prepared for three months. She didn't even get an honorable mention.
-1035|That night she didn't come home from the academy. After midnight, I went there.
-1036|In the dark studio, a single desk lamp was on. Seoyun was curled up in front of an easel.
-1037|I guess I have no talent. After ten years of drawing.
-1038|Such a waste of tuition. And of your weekends.
-1039|…Weekends?
-1040|You think I'm dumb? I read the front of that contract too. Do you know how many times I've seen you asleep at the table at four in the morning?
-1041|She knew. She'd known since that winter. I had nothing left to say.
-1042|She found out about my weekend freelancing.
-1043|“You caught me. Sorry I hid it.”
-1044|Don't say sorry. It makes me feel like the bad kid.
-1045|“It's not a waste. Those are the best-spent weekends of my life.”
-1046|Liar. …Your ears aren't red. …Oh. You mean it.
-1047|I took out my phone and opened a folder. Its name was “seoyun_art.”
-1048|Inside were dated folders, ten years' worth. Every scanned drawing had a file name.
-1049|“v001_dadhand_crayon.” “v047_deadlastdad_prizewinner.” “v212_plate_outside_door_silver.”
-1050|What is this…
-1051|Version control. Dad backs up everything important.
-1052|…The last one's from the winter before last.
-1053|I haven't seen any since then.
-1054|We both knew that winter. Seoyun couldn't lift her finger off the date.
-1055|Start from the beginning. Look at v001, then look at now. Is this what ten years of no talent looks like?
-1056|Seoyun scrolled. From a wobbly hand drawn at seven to a hand drawn at seventeen, every tendon alive.
-1057|Partway through, she started crying. Silently, rubbing her eyes with the charcoal-stained back of her hand.
-1058|Why are the file names so lame?
-1059|Because I'm a programmer.
-1060|There are commit messages too? …“Drew a rabbit today. Looks like a pig but the artist insists it's a rabbit.” You drew that one!
-1061|There are commit messages too? …“Hand is larger than actual size. Not a bug. Do not fix.” Dad, what is this!
-1062|Seoyun laughed through her tears. Then she pulled a sketchbook out from behind the easel.
-1063|I hid something too.
-1064|The sketchbook was full of my back. My back asleep at the table, in front of the monitor, setting down a plate in the hallway.
-1065|The thirty-seventh sheet was different paper. Letters showed through from the back. It was a contract, the stamp smudged black.
-1066|You tried to get away with a sticky note that time. I've only half forgiven you.
-1067|…And the other half?
-1068|Pay it off in installments.
-1069|You made yourself late for work to say sorry that day. That's why it made it in.
-1070|On the last page was a number. 100.
-1071|The hundred hands were homework. These I just drew. Your back, a hundred times.
-1072|I bombed the competition. But no matter what anyone says, nobody draws this better than me. Nobody in the world.
-1073|Under the lamp, we paged through each other's ten years. When I looked at the clock, it was three in the morning.
-1074|That summer, the academy director asked to see me alone.
-1075|He said Seoyun's drawings didn't fit the mold of Korean exam art, but were a perfect fit for Japanese universities in character design and manga. There was a good school in Kyoto.
-1076|Seoyun had taken the brochure but never showed it to me. I found it under the recycling bag.
-1077|(Tuition, dorm fees, plane tickets. …And me, left alone in this apartment.)
-1078|Will you send her?
-1079|I have to. They say that's where her drawings belong.
-1080|And money?
-1081|I'll take on more freelancing.
-1082|You do know you've only got two wrists.
-1083|Father went into his room and came back with a bankbook.
-1084|I've been putting money in since the day Seoyun was born. It's not much. Your mother doesn't know. Or so I thought.
-1085|I knew. I was putting money in too.
-1086|The bankbook my parents are holding out.
-1087|“…I'll accept it. Thank you.”
-1088|Good. When someone gives you something, you just take it.
-1089|This time I bowed my head and accepted it.
-1090|“This is your retirement money. I can't take it.”
-1091|Our retirement is watching Seoyun draw. Take it.
-1092|I kept waving it away, and the bankbook stayed on the porch. When I got home and opened my bag, there was a bundle inside. I untied it. The bankbook.
-1093|That night I ironed the crumpled brochure and put it on Seoyun's desk. With a sticky note.
-1094|“Apply. Worrying about money is the grown-ups' job. — Dad (a double serving), Grandpa, Grandma”
+1006|Father even put on his reading glasses to find the button on the camera. Jeongmin backed away with his phone, saying he had to get a picture of that.
+1007|We're taking one picture. Everyone smile. I'm not taking two.
+1008|Father, you say that every year and take ten every year.
+1009|Hajun closed his eyes. One more.
+1010|When the pictures were done, Hyerin and Seoyun were sitting side by side at the end of the breakwater. Hajun had fallen back asleep in Hyerin's arms.
+1011|I pretended to go buy coffee and sat on a bench behind them. The wind carried their words my way.
+1012|Auntie. I met her this summer. Mom.
+1013|Mm. Your dad told me. How was it?
+1014|She was pretty. She's doing well. But she felt like a guest. And I was the only one who was super nervous.
+1015|What did you two drink?
+1016|Lemonade. She'd ordered it ahead. She thought I liked it. It was so sour I couldn't finish half.
+1017|But you stayed and sat with her. …You don't have to give her a key to the house, though. Keys go to the people who opened the door for you every day.
+1018|…Grandma, Grandpa, Dad. And Auntie.
+1019|What about Uncle?
+1020|Uncle loses his keys all the time.
+1021|They laughed at the same time. Hajun stirred in his sleep.
+1022|The two of them at the end of the breakwater.
+1023|(Walk over and talk to them)
+1024|I got coffee. …What were you talking about?
+1025|Girl talk. Dad, just leave the coffee.
+1026|Jeongwoo, we were talking about keys. She says you made the cut.
+1027|(Pretend I didn't hear and finish my coffee)
+1028|I stayed until the paper cup was empty. The last sip was cold, and only sweet.
+1029|That night, Jeongmin and I drank beer in the yard of the inn. It was the first time the two of us had drunk alone together since the night before his wedding.
+1030|Hyung. You didn't do it all by yourself. You know that, right?
+1031|I know. Mother and Father moved in with us for six years, and you two—
+1032|Still, you did the most… I mean, what I'm saying is, all of us… Ah, forget it. Drink.
+1033|Jeongmin knocked his beer can against mine and looked off at the sea for no reason. His ears were red. It runs in the family.
+1034|Spring of twelfth grade. The national art competition.
+1035|Seoyun prepared for three months. She didn't even get an honorable mention.
+1036|That night she didn't come home from the academy. After midnight, I went there.
+1037|In the dark studio, a single desk lamp was on. Seoyun was curled up in front of an easel.
+1038|I guess I have no talent. After ten years of drawing.
+1039|Such a waste of tuition. And of your weekends.
+1040|…Weekends?
+1041|You think I'm dumb? I read the front of that contract too. Do you know how many times I've seen you asleep at the table at four in the morning?
+1042|She knew. She'd known since that winter. I had nothing left to say.
+1043|She found out about my weekend freelancing.
+1044|“You caught me. Sorry I hid it.”
+1045|Don't say sorry. It makes me feel like the bad kid.
+1046|“It's not a waste. Those are the best-spent weekends of my life.”
+1047|Liar. …Your ears aren't red. …Oh. You mean it.
+1048|I took out my phone and opened a folder. Its name was “seoyun_art.”
+1049|Inside were dated folders, ten years' worth. Every scanned drawing had a file name.
+1050|“v001_dadhand_crayon.” “v047_deadlastdad_prizewinner.” “v212_plate_outside_door_silver.”
+1051|What is this…
+1052|Version control. Dad backs up everything important.
+1053|…The last one's from the winter before last.
+1054|I haven't seen any since then.
+1055|We both knew that winter. Seoyun couldn't lift her finger off the date.
+1056|Start from the beginning. Look at v001, then look at now. Is this what ten years of no talent looks like?
+1057|Seoyun scrolled. From a wobbly hand drawn at seven to a hand drawn at seventeen, every tendon alive.
+1058|Partway through, she started crying. Silently, rubbing her eyes with the charcoal-stained back of her hand.
+1059|Why are the file names so lame?
+1060|Because I'm a programmer.
+1061|There are commit messages too? …“Drew a rabbit today. Looks like a pig but the artist insists it's a rabbit.” You drew that one!
+1062|There are commit messages too? …“Hand is larger than actual size. Not a bug. Do not fix.” Dad, what is this!
+1063|Seoyun laughed through her tears. Then she pulled a sketchbook out from behind the easel.
+1064|I hid something too.
+1065|The sketchbook was full of my back. My back asleep at the table, in front of the monitor, setting down a plate in the hallway.
+1066|The thirty-seventh sheet was different paper. Letters showed through from the back. It was a contract, the stamp smudged black.
+1067|You tried to get away with a sticky note that time. I've only half forgiven you.
+1068|…And the other half?
+1069|Pay it off in installments.
+1070|You made yourself late for work to say sorry that day. That's why it made it in.
+1071|On the last page was a number. 100.
+1072|The hundred hands were homework. These I just drew. Your back, a hundred times.
+1073|I bombed the competition. But no matter what anyone says, nobody draws this better than me. Nobody in the world.
+1074|Under the lamp, we paged through each other's ten years. When I looked at the clock, it was three in the morning.
+1075|That summer, the academy director asked to see me alone.
+1076|He said Seoyun's drawings didn't fit the mold of Korean exam art, but were a perfect fit for Japanese universities in character design and manga. There was a good school in Kyoto.
+1077|Seoyun had taken the brochure but never showed it to me. I found it under the recycling bag.
+1078|(Tuition, dorm fees, plane tickets. …And me, left alone in this apartment.)
+1079|Will you send her?
+1080|I have to. They say that's where her drawings belong.
+1081|And money?
+1082|I'll take on more freelancing.
+1083|You do know you've only got two wrists.
+1084|Father went into his room and came back with a bankbook.
+1085|I've been putting money in since the day Seoyun was born. It's not much. Your mother doesn't know. Or so I thought.
+1086|I knew. I was putting money in too.
+1087|The bankbook my parents are holding out.
+1088|“…I'll accept it. Thank you.”
+1089|Good. When someone gives you something, you just take it.
+1090|This time I bowed my head and accepted it.
+1091|“This is your retirement money. I can't take it.”
+1092|Our retirement is watching Seoyun draw. Take it.
+1093|I kept waving it away, and the bankbook stayed on the porch. When I got home and opened my bag, there was a bundle inside. I untied it. The bankbook.
+1094|That night I ironed the crumpled brochure and put it on Seoyun's desk. With a sticky note.
+1095|“Apply. Worrying about money is the grown-ups' job. — Dad (a double serving), Grandpa, Grandma”

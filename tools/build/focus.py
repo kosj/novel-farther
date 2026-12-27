@@ -19,14 +19,14 @@ hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hos
 hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60|k1_question_hunt s57 j57|k1_question_pin s56 j56|k1_question_sad s32 j58
 kamo_night s50 j37|kamo_night_cry s55 j38|kamo_umbrella j35 k53|kamo_umbrella_apart j23 k66|kamo_umbrella_bridge s40|kamogawa j28 k66|kamogawa_hands k57 j34|kamogawa_leave s78 k33 j20|kansai s32 j70
 kansai_bento s25 j57 k83|kansai_bento_solo s30 j70|kansai_cry j70 s30|kansai_gate j36 k66|kansai_hug j49 s47|kansai_immigration j26 o80|kansai_sign s48|kimjang s24 m45 f68 j88|kimjang_hug f58 s45|kitchen j55
-kitchen_hair s54 j40|kitchen_hair_mirror s54 j35|kitchen_lesson j33 s66|kitchen_lesson_burst s66 j34|kitchen_teen j28 s78|lan_braid j58|living j35|living_ramen j35|lonely j32 o85|lonely_fridge j43
+kitchen_hair s54 j40|kitchen_hair_mirror s54 j35|kitchen_lesson j33 s66|kitchen_lesson_burst s66 j34|kitchen_teen j28 s78|kitchen_teen_cake j24 s77 o42|lan_braid j58|living j35|living_ramen j35|lonely j32 o85|lonely_fridge j43
 lonely_wallet j38|lonely_window j35 o75|lunchbox_night j33|meeting_call j42|menu_board j50 b25|mom_call s66 j35|night_phone j38|notice s34 j62|notice_bag o55|notice_cry s34 j64|notice_iron j45 s78
 office b70 j40|office_ceo c28 j68|office_credits b42 j46|office_down j35 b68|office_matchmake b33 j74|officekid s65 j38|officekid_boss s57 t75 j35|officekid_char1 s58 j38|officekid_paper j40 s67
 officekid_staff s60 t28 j66|paper_board s42|parents_leave m33 s26 f64 j84|parents_move s38 j20 m50 f78|peephole s34 o62|photos s55 j38|photos_dol o45|photos_doorway s33 j75|picnic_box s50|plane k53 j27
 plane_solo j37|pojang j40 k70|pojang_alone j63|pojang_pinky k66 j32|pojang_snow j38 k65|portfolio s36 j62|portfolio_cover o50|portfolio_log s38 j62|postit j50|proof o44|proof_lastpage o45
 proof_minho_book b27 j73|proof_minho_talk j70 b27|proof_pages o45|rain_eaves s71 j42|rain_eaves_sketch s71 j43|scarf s28 j55|school_gate j66 g22|school_office s38 j20 t82|server_down j45
 shirt_mirror j72|side_dishes h55 y73 j20|side_job j42|side_job_paper s28 j70|side_job_shelf s31 j68|signing j75 s12|signing_applause j55|signing_jisoo s58 k43 j30|signing_grandpa o35 j65|signing_sign s60 k20 j32
-songpyeon s57 j38|songpyeon_answer s60 j84 o18|songpyeon_prep j53 m27 f86|songpyeon_speech s50 j26 t86|sports j28 s80|sports_eve s32 j57|sports_finish j34 s40|sports_start j30|store j37 o85|street j38|street_across k43
+songpyeon s57 j38|songpyeon_answer s60 j84 o18|songpyeon_prep j53 m27 f86|songpyeon_speech s50 j26 t86|sports j28 s80|sports_eve s32 j57|sports_finish j34 s40|sports_start j30|store j37 o85|street j38|street_jisoo k62 j28|street_glass j30|street_across k43
 street_vinyl j42|taxi_mom m30 j72|taxi_night j44|teen_fight s36 j72|trio_call j32 k53 s77|trio_call_close k55 j28 s77|umbrella_teen s58 j42|uniform s28 j78|vac_plan s44 j65|valley_trip s33 h22 y52 j85
 valley_trip_dam s23 j48|valley_trip_dusk s38 h22 j83|valley_trip_pebbles s60 j25|valley_trip_play y33 s32 j70|wed j42 s30 k58 m75|wed_bento_wed k60 s24 j35 m85|wed_call s47 k58 j37|wed_call_chair o50
 wed_call_letter k50 j27 m85|wed_face s36 k60|wed_frame s28 j66|wed_speech c13 j42 k55 m76 f90|yard s60 j43 m27 f67|yard_bye s30 m43 f75 j20|yard_bye_pouch s30 h72 y48|yard_dinner j83 f42 m18
