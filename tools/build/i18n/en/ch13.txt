@@ -1,125 +1,158 @@
-1720|Chapter 13  New Project
-1721|In the first week after the site opened, a hundred orders came in. Jisoo's handwritten recommendation cards were going around online.
-1722|In the second week, three hundred. Jisoo hurt her wrist wrapping packages, and borrowed one of my braces.
-1723|The “Closing” notice came off the window. A new one went up in its place. “We're staying open. Wrong turns welcome.”
-1724|The landlord wants to renew the lease. He'll even lower the increase. He says more people have been coming to this alley lately.
-1725|That's great.
-1726|So what's your fee, Mr. Developer?
-1727|Unlimited barley tea.
-1728|That was always unlimited.
-1729|Then I've already been paid.
-1730|Jisoo laughed, then glanced down under the counter once. Where that thin book was.
-1731|…Just a little longer. I think the time is almost here.
-1732|Friday afternoon, the CEO of Studio Moonlight clapped his hands in the middle of the office. The team lead Seoyun once drew with a big belly is the CEO now. He says he lost twenty kilos because of that drawing.
-1733|We've landed a big contract. We're turning an illustrated essay that sold three hundred thousand copies in Japan into a visual novel.
-1734|The author named our company personally. Said she wouldn't do it anywhere else.
-1735|Us? Why? We've never worked with a title that big.
-1736|Well… you'll understand when you see the book, Han.
-1737|Everyone in the office was looking at me and trying not to laugh. The very faces I'd been seeing these past few months.
-1738|Friday night. With everyone gone home, Minho brought the source materials to me in the empty office.
-1739|Boss. I think you should look at these materials yourself.
-1740|Minho wouldn't meet my eyes. He set a thin book on my desk. Face down.
-1741|Yellow sticky notes lined every page. Korean, copied out line by line in Minho's handwriting.
-1742|I turned the book over.
-1743|The cover. A drawing of a big hand holding a small one. A black brace on the wrist.
-1744|The same composition as the drawing that had been stuck beside my monitor for fourteen years. Only the lines were the lines of a twenty-year-old.
-1745|Title: <My Dad>. Words and pictures by Han Seoyun.
-1746|…Seoyun?
-1747|My hands were shaking so much the pages wouldn't turn.
-1748|Episode 1, “Kimbap with Burst Sides.” Episode 2, “Dead-Last Dad.” Episode 3, “The Plate Outside the Door.” Episode 4, “A Hundred Backs.”
-1749|At seven, I asked why Mom wasn't coming. Dad said he wasn't going anywhere. And he really didn't go anywhere.
-1750|Dad's kimbap always had burst sides. Because he put in too much filling. I didn't understand that this was the shape of love until I was twenty.
-1751|Just once, there was store-bought kimbap mixed in. I gave it to the kid beside me and ate the burst one.
-1752|At sports day, Dad came in dead last. In dress shoes, smiling. I am the daughter of the man who ran the longest in the world.
-1753|In the spring of fourth grade, I lied that Mom was busy. In the fall, Dad came to school wearing Grandma's flowered apron. Among all the moms, his songpyeon were the ugliest. I haven't lied since that day.
-1754|In middle school, I closed my door. Every day, there was cut fruit outside it. That plate was the whole of my adolescence.
-1755|Every weekend Dad secretly took freelance jobs. To pay for my art lessons. I pretended not to know, and drew his back a hundred times instead.
-1756|Dad backed up every one of my drawings. The file names were lame. I love that lame folder more than anything in the world.
-1757|I was on every page. Me running last, me setting down the plate, me asleep at the table, me waving at the airport.
-1758|Views of my back I had never once seen.
-1759|And the last episode. Drawn in Kyoto, a story I didn't know.
-1760|Dad once told me that someone like him might be a little boring. I laughed and said, I know. They don't make your heart flutter.
-1761|Dad laughed along with me that day, and then washed the same cup twice. It didn't come back to me until I was in Kyoto.
-1762|I was wrong. Nothing in the world makes your heart flutter like someone who is there, in the same place, every day. I should have said so to his back that day, while he did the dishes.
-1763|On rainy days, Dad brings only one umbrella. He forgets about his own. So I wish someone would hold an umbrella over my dad.
-1764|The letters blurred until I couldn't read on. The book wasn't wet.
-1765|Minho. Did you… know?
-1766|We've all read it. The CEO bought it on a business trip to Japan, and we translated it as we passed it around. The main character's face is exactly yours.
-1767|Even clients recognize you. As the real-life “Character No. 1.”
-1768|So that's why everyone… lately, toward me…
-1769|But I didn't learn it from the book. I've known since my first year who was fixing my bugs at night.
-1770|So when I read it, there wasn't a single thing to correct… Uh, what did I come in here for? Tissues. Where are the tissues?
-1771|My hands shake as I hold my daughter's book.
-1772|(Hold the book close)
-1773|For the first time in forty-eight years, I sobbed out loud.
-1774|Minho slid the whole box of tissues over and turned off the office lights for me.
-1775|“…Let's set the schedule first. It's my daughter's work; there can't be any bugs.”
-1776|I said that, but the text on the monitor blurred until I couldn't see a single line.
-1777|Minho slid the whole box of tissues over.
-1778|Boss. We'll set the schedule on Monday. Tonight, just cry.
-1779|When about half the tissues were gone, I picked up the book again. And I realized something strange.
-1780|This book. This size, this thickness. A thin, pretty Japanese book full of pictures.
-1781|The rainy bus stop. The edge of the puddle. The last book, which I'd wiped with my sleeve and handed over face down.
-1782|(No way.)
-1783|I ran with the book. Eleven on a Friday night, to the alley behind the office.
-1784|The bookstore lights were still on. Jisoo, holding packing tape, looked startled to see me, then saw the book in my hand and stopped.
-1785|And slowly smiled. The face of someone who had waited a long time.
-1786|The time has finally come.
-1787|She took the thin book out from under the counter. The same cover. Only there was a water stain on the corner.
-1788|This is the book you wiped with your sleeve at the bus stop that day. I couldn't get the stain out. I didn't want to.
-1789|How long… have you known?
-1790|At the bus stop I didn't. I just thought you were a strange man. Getting soaked himself, holding an umbrella over books.
-1791|The second time, you told me. That your daughter studies art in Kyoto. That she'd drawn nothing but her dad's hands since she was seven.
-1792|That night I reread this book. A dad who brings only one umbrella. A dad whose ears go red first. It all matched.
-1793|Why didn't you tell me?
-1794|“Why didn't you tell me?”
-1795|“Did you like me… because I'm the man in the book?”
-1796|After asking, I was afraid. If she said yes, all of this would be thanks to what my daughter drew.
-1797|No. That's why I didn't tell you.
-1798|(Wait in silence)
-1799|I'd decided not to guess. So I kept my mouth shut and waited.
-1800|…You don't guess anymore. You've learned well.
-1801|“You're the one who told me to ask.”
-1802|I surprised myself. It was the first time I'd ever told her I was hurt.
-1803|…You're right. I made the rule, and then I hid the biggest thing.
-1804|Knowing you through a book felt like cheating. You didn't know anything about me, and I knew thirteen years of you.
-1805|So I closed the book and left it closed. But your hands shaking at the ER. That wasn't in the book.
-1806|Jisoo rubbed the water-stained corner of the book with her thumb. She knew it wouldn't come out.
-1807|…I was wrong to hide it. The longer I put it off, the harder it got to say. I'm sorry.
-1808|…Let's add one to the No Running Away Treaty. No hiding.
-1809|Okay. That goes for me too.
-1810|She took a postcard from between the pages. It had a Japanese postmark.
-1811|I was the first person in Korea to order this book. I loved it so much I sent the author a reader's postcard. And she wrote back.
-1812|The postcard was in Seoyun's handwriting. Handwriting I had seen for fourteen years.
-1813|“To my first reader in Korea. Thank you. If you ever see a man in Seoul with glasses and a wrist brace, please hold an umbrella over him. — Han Seoyun”
-1814|…That kid.
-1815|I couldn't do what she asked. It happened the other way around. You were the one who held the umbrella first.
-1816|I set the two books side by side. The stained one and the clean one. The same hands on the covers.
-1817|At home I made a video call. Kyoto is in the same time zone. Seoyun picked up right away.
-1818|Dad! That face… you found out? I was going to keep it secret until the game was announced!
-1819|I insisted that if it was going to be a game, it had to be your company. The editors fought it hard, but I won.
-1820|Dad, do you remember our promise at the West Sea? I draw, you make the game.
-1821|…When you were twelve. With our pinkies.
-1822|That's why I came to Kyoto, to keep it. Your dream was on standby, wasn't it? Standby's over now.
-1823|Why didn't you tell me? For two years.
-1824|You run away when you're praised. So I told three hundred thousand people first, so you couldn't run.
-1825|Dad. You know the plates you used to leave outside my door. I never once left any. …Except one time.
-1826|Except for that one day, I ate it all. I was full. All fourteen years.
-1827|So that promise, the one about doing Mom's share too. You don't have to keep it anymore.
-1828|“I was full. All fourteen years.”
-1829|“…Then that's enough. I'm full too.”
-1830|Liar. You haven't had dinner.
-1831|…I was thinking of making kimbap.
-1832|“Thank you. And Seoyun, I haven't really been eating lately.”
-1833|I know. Tell me things like that from now on.
-1834|Eat today. Make kimbap. Not for a photo. For real.
-1835|And Seoyun. I saw the postcard. The one you sent your first reader.
-1836|Huh? How did you… wait. Wait a second. The bookstore. Barley tea. Don't tell me the bookstore owner is…
-1837|Yoon Jisoo.
-1838|Seoyun screamed on the screen. Someone banged on the wall from the next dorm room.
-1839|You and the woman I asked to hold an umbrella over you?! Even if I drew this, my editor would say it's too contrived!
-1840|I was the one who held the umbrella.
-1841|Of course you were. You're Dad. Oh, man… Dad, can I cry?
-1842|Go ahead. I was crying until a minute ago too.
-1843|That night I rolled kimbap by myself. For the first time since Seoyun left. The sides burst again. I took a photo and sent it to her.
-1844|(text) Same as ever. That's why I love it.
+1608|Chapter 13  One Step Back
+1609|Autumn came. Now I stopped by the bookstore every Thursday after work. On purpose, going straight there.
+1610|Seoyun's interrogation continued by text. This week's question was the strength of the barley tea.
+1611|(text) Dad, be good to her. And wait just a little. Something good is coming soon.
+1612|(reply) Like what?
+1613|(text) Secret. I'm on deadline!
+1614|Boss, you looked at my branch last night before you left, didn't you? The bug I couldn't catch for three days was fixed.
+1615|I saw it in passing. It was nothing.
+1616|I fixed the broken wheel on the building cleaner's cart, and bought dinner ahead of time for the youngest guy working late. Same as always.
+1617|But lately, every time I did, people looked at me with an odd expression.
+1618|(They've all got the wrong idea about something. They'll be disappointed when they find out what kind of person I am.)
+1619|Still, that Thursday, I made a decision. I would ask her to have dinner somewhere other than the bookstore.
+1620|I got out the shirt Minho had picked for me and pulled my hoodie over it, since the wind was cold. I booked a restaurant. I even went ahead of time and memorized the menu.
+1621|There was an expensive foreign car I'd never seen parked at the mouth of the alley. Then my feet stopped. Through the bookstore window, I saw two people.
+1622|Jisoo, and a man I'd never seen before. A tailored suit. A watch on his wrist.
+1623|The man was holding Jisoo's hand and saying something. Jisoo's head was bowed.
+1624|Voices leaked through the gap in the door.
+1625|…So close this shop and let's start over. I'll take care of everything. I can't stand watching you struggle anymore.
+1626|I didn't hear the rest. I didn't listen. My feet were already backing away.
+1627|(Her ex-husband? …They look good together. That's the kind of man who suits her.)
+1628|(And I'm the guy who holds out a three-thousand-won umbrella.)
+1629|The shirt collar showing under my hoodie was, for once, perfectly straight. That made it more of a waste.
+1630|In the glass, one side of my shirt collar was folded under. Apparently no one had thought to tell me.
+1631|The two of them through the window.
+1632|(Open the door and go in anyway)
+1633|The bell rang. They both turned at once. Jisoo pulled her hand away from his.
+1634|Jeongwoo…
+1635|Someone you know?
+1636|…He's a regular.
+1637|A regular. It wasn't wrong. I picked up the nearest book and set it on the counter.
+1638|Please, don't let me interrupt. I'll just buy this and go.
+1639|I was all the way out of the alley before I looked at the book in my hand. “Lighthouses of the World.” I called the restaurant and canceled the reservation.
+1640|(Decide not to intrude)
+1641|I quietly turned away. I called the restaurant to cancel. They said there was no fee.
+1642|I didn't go to the bookstore for three weeks after that.
+1643|I ordered Seoyun's books online and mailed them from the post office.
+1644|Rental No. 1 still stood propped by the front door. The umbrella with no return date.
+1645|On rainy Thursdays I wondered whose hands Rental No. 1 was in now.
+1646|Two texts came from Jisoo. “Busy these days?” and “I roasted fresh barley.”
+1647|All I replied was “Work's been busy.” It wasn't a lie. I'd made sure of that.
+1648|The second Thursday, it rained. I waited for my bus across the road from the stop, under a convenience store awning.
+1649|At the stop on the other side stood a mustard-colored cardigan. One umbrella open, one hanging from her arm.
+1650|(…Why two?)
+1651|A bus came and went. Jisoo didn't get on. She didn't get on the second one either. She only looked, one by one, at the faces getting off.
+1652|All I had to do was cross. The light changed three times. Each time the green began to blink, I pretended to look at my phone.
+1653|Twenty minutes later, Jisoo went back up the alley with both umbrellas.
+1654|I was under the awning. Not one drop had touched me. I was cold anyway.
+1655|The second Thursday, in the evening, Jisoo was standing in front of the convenience store on the ground floor of my office. There was no pillar to hide behind.
+1656|Your change. You left without it that day. Two thousand won.
+1657|I took the two folded bills. They were warm. She must have been holding them a long time.
+1658|Have you been… very busy lately?
+1659|Yes. Work's been busy.
+1660|It was the lie I'd been texting. The first time I'd told it to her face.
+1661|And the book? Did you read it? “Lighthouses of the World.”
+1662|Oh. Yes. There were… a lot of lighthouses.
+1663|…Right. A lot of them.
+1664|Jisoo gave a quick bow and ran for the crosswalk. I didn't open the book until that night.
+1665|A handwritten card was tucked inside the first page. “This book doesn't sell. I like it, so I keep ordering it.”
+1666|(text) Dad, you didn't pick these books, did you?
+1667|(reply) How did you know?
+1668|(text) They don't smell. The ones you pick have a kind of smell. Did something happen?
+1669|My daughter asks if something happened.
+1670|(reply) “There's someone who suits her better.”
+1671|(text) Did you see that? Did she say that?
+1672|(reply) No. I could just see it.
+1673|(text) Dad. When you code, do you fix bugs by guessing?
+1674|(reply) …No. I look at the logs.
+1675|(text) Then why do you jump to conclusions about people without looking at the logs.
+1676|(reply) “It's nothing. I'm just busy.”
+1677|(text) That took you three seconds. You're fastest when you're lying, Dad.
+1678|(reply) …I'm always fast.
+1679|(text) I know. Dad, don't run away. With Mom, she was the one who left, but this time you're the one leaving.
+1680|I looked at that message for a long time. In the reply box, only the cursor blinked.
+1681|On Friday of the fourth week, I went as far as the mouth of the alley. I still didn't have the courage to go in.
+1682|But there was a sheet of paper on the bookstore window. I could read it from a distance.
+1683|“Due to a rent increase, we will close at the end of next month. Thank you for everything. — Comma Books”
+1684|My breath stopped. I heard that man's words from that day again. “Close this shop.”
+1685|(So she's closing it. To start over with him.)
+1686|(…No. This is the person who saw my hands shaking in the ER and went and got me tea.)
+1687|Inside the window, Jisoo was putting price tags on books alone. Half-price stickers. Her shoulders looked small.
+1688|Never fix a bug on a guess. I'd been telling my juniors that for ten years.
+1689|The closing notice.
+1690|(Go in and ask)
+1691|The bell rang. Jisoo looked up. She almost looked glad to see me, then stopped herself.
+1692|Um… is it the rent? Is that the problem?
+1693|Four weeks, and that's what you came to ask?
+1694|I'm fine. I'll handle it.
+1695|I'm fine. I'll handle it. That had been my answer all my life. No one knew better than I did what it meant.
+1696|(Pick a book with a half-price sticker and pay full price)
+1697|The bell rang. I peeled off the sticker, put it in my pocket, and set the book on the counter.
+1698|…That one's half price.
+1699|Full price is the right price.
+1700|Jisoo was about to ask something, then didn't. She folded the receipt twice and slipped it between the pages. I didn't ask either. That day, it seemed right not to.
+1701|If the rent was the problem, sales were the problem. And sales were bad because nobody could find a shop at the end of an alley. That was a problem I could solve.
+1702|From that night, I stayed at the office after work.
+1703|An online ordering site for Comma Books. Carrying over the handwritten recommendation cards Jisoo used to write, just as they were, so anyone anywhere in the country could order.
+1704|The first card I copied over was for “Lighthouses of the World.” “This book doesn't sell. I like it, so I keep ordering it.” I didn't change a single letter.
+1705|At the very top of the home page I put a drawing of an umbrella. By the time I was done, there were two.
+1706|Office work by day, the site by night. It felt like going back to my freelancing days four years ago. Except I was four years older.
+1707|Boss, you haven't gone home in three days, have you? What is this? Comma…?
+1708|A hobby.
+1709|Your hobby is overtime again. …This is that bookstore, isn't it? The one you went to every Thursday.
+1710|Minho looked at the screen for a long while, then dragged a chair over and sat beside me.
+1711|I'll handle hooking up payments. You get some sleep, Boss.
+1712|At dawn on the fifth day, the last test passed. Green text came up on the screen.
+1713|I stood up to go get coffee. The floor tilted. The monitor's glow drifted away.
+1714|Boss? Boss!
+1715|Minho's voice sounded like it was underwater. Then I heard nothing.
+1716|When I opened my eyes, there was a white ceiling. An IV was in my arm.
+1717|Overwork and dehydration. Minho told me later what the doctor had said. “Five all-nighters at his age is throwing your body in the trash.”
+1718|Someone was sitting beside the bed. A mustard-colored cardigan. Her head was down, and she hadn't noticed her glasses sliding down her nose.
+1719|…Jisoo?
+1720|She raised her head. Her eyes were red.
+1721|Minho called me. He said two of our bookstore's bookmarks came out of your wallet. Even the crumpled one.
+1722|And he showed me this too.
+1723|Jisoo held out her phone. On the screen was the site I'd built. “Comma Books — It's all right to take a wrong turn.”
+1724|“Work's been busy.” That's all I got from you for four weeks. And then you collapse making this?
+1725|Jeongwoo, what is wrong with you… Why do you do things like this without saying anything?
+1726|It was an angry voice. But tears kept falling from her eyes.
+1727|And what was that, that day? “I'll just buy this and go.” That hurt more than anything he said.
+1728|You said I was a regular…
+1729|Then what should I have said! You'd never told me anything! What was I supposed to call you, in front of him?
+1730|And that book? There are only three lighthouses in it. A lot, you said.
+1731|…I'm sorry. I read it that night. Three times.
+1732|That Thursday it rained, I went out to the bus stop. With two umbrellas. I stood there for twenty minutes.
+1733|…I saw you. From across the road.
+1734|You saw me? You saw me and you didn't cross?
+1735|The light… changed three times.
+1736|You should've been crossing, not counting!
+1737|“Why do you do things like this without saying anything?”
+1738|“I'm not good with words. This is all I know how to do.”
+1739|Then why didn't you come for four weeks? That's not about being bad with words.
+1740|…That day, I heard him ask you to start over. So I stepped back.
+1741|“That day, I heard him ask you to start over.”
+1742|…You heard that?
+1743|Yes. I'd even booked a restaurant. But when I heard that… I stepped back.
+1744|Jisoo looked at me as if she couldn't believe it.
+1745|That man is my ex-husband. He heard a rumor that I was closing the bookstore and came. To say “See, what did I tell you?”
+1746|Do you know what he meant by starting over? Close the bookstore and come work as a bookkeeper at his company.
+1747|If he'd come to laugh at me, it would've been easy. But he was really worried. I hated that more.
+1748|I sent him away and ran to the end of the alley. You were already gone.
+1749|I shook off his hand. And then I looked out the door… and there was nobody in the alley.
+1750|That was the Thursday you were supposed to come. I'd roasted fresh barley that day.
+1751|I'm sorry. I… have a habit of getting ready to be rejected first.
+1752|When something good happens, I think it must be some mistake. If I step back before the mistake gets corrected, it hurts less.
+1753|And did it hurt less?
+1754|…No. It hurt more.
+1755|Jisoo started to say something more, then didn't. She laid her hand over the IV tape on the back of mine. With the brace taken off, my bare wrist felt empty.
+1756|I have conditions.
+1757|All right.
+1758|No running away. When you're curious about something, ask instead of guessing. And no all-nighters.
+1759|The third one's a bit hard, given my job…
+1760|Then when you pull one, report it to me.
+1761|…Yes.
+1762|Let's go slowly. I've been burned once too, so I can't go fast. But let's not go backward.
+1763|Outside the window, it was getting light. Without letting go of my hand, Jisoo began to doze in her chair.
+1764|I looked down at that hand. The hand that carried books, the hand that handed me a cup of tea.
+1765|(Seoyun. This time Dad didn't run away. …To be exact, I ran away and got caught.)

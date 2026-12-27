@@ -3,9 +3,9 @@ import json
 
 UI = {
  'title':      ['우리 아빠', 'My Dad', 'うちのパパ'],
- 'tagline':    ['사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.',
-                'A father who believes he can’t be loved, and the daughter who spent years watching his back. 17 chapters, four endings shaped by the paths you choose.',
-                '自分は愛されないと信じているパパと、その背中をずっと見つめてきた娘の物語。全17章、選んだ道によってエンディングは四つ。'],
+ 'tagline':    ['사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 18장, 고른 길에 따라 엔딩 넷.',
+                'A father who believes he can’t be loved, and the daughter who spent years watching his back. 18 chapters, four endings shaped by the paths you choose.',
+                '自分は愛されないと信じているパパと、その背中をずっと見つめてきた娘の物語。全18章、選んだ道によってエンディングは四つ。'],
  'continue':   ['이어하기', 'Continue', 'つづきから'],
  'newGame':    ['처음부터', 'New Game', 'はじめから'],
  'newNote':    ['한 번 더 누르면 저장을 지우고 시작', 'Tap again to erase your save and start over', 'もう一度押すとセーブを消してはじめから'],
@@ -110,7 +110,7 @@ UI = {
  'sideH':      ['등을 본 사람들', 'The Ones Who Saw His Back', '背中を見ていた人たち'],
  'sideNote':   ['엔딩을 하나 볼 때마다, 그 길을 곁에서 지켜본 사람의 짧은 이야기가 열립니다.', 'Each ending opens a short story told by someone who was watching from close by.', 'エンディングをひとつ見るたびに、その道をそばで見ていた人の短い物語が開きます。'],
  'sideGo':     ['뒷이야기', 'After story', 'アフターストーリー'],
- 'sideLock':   ['엔딩 {0}을 보면 열립니다', 'Opens after Ending {0}', 'エンディング{0}を見ると開きます'],
+ 'sideLock':   ['엔딩 {0} 뒤에 열립니다', 'Opens after Ending {0}', 'エンディング{0}を見ると開きます'],
  'unseen2':    ['아직 듣지 못한 이야기', 'Not heard yet', 'まだ聞いていない話'],
  'sideA':      ['지수의 이야기', 'Jisoo’s story', 'ジスの話'],
  'sideB':      ['서윤의 이야기', 'Seoyun’s story', 'ソユンの話'],
@@ -124,7 +124,7 @@ UI = {
  'rollArt':    ['그림', 'Art', '絵'],
  'rollArtV':   ['생성형 AI VARCO(NC AI)로 생성', 'Generated with VARCO (NC AI), a generative AI tool', '生成AI VARCO（NC AI）で生成'],
  'rollSound':  ['소리', 'Sound', '音'],
- 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리는 브라우저에서 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain synthesized in the browser', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音はブラウザで合成'],
+ 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리와 병원·책방의 고요는 코드로 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain, hospital and bookstore ambience synthesized in code', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音と病院・本屋の静けさはコードで合成'],
  'rollTrans':  ['', 'Translation', '翻訳'],
  'rollTransV': ['', 'English translation by Claude', '日本語訳 Claude'],
  'rollJourney':['이번 여정', 'This Journey', '今回の旅'],
@@ -288,8 +288,8 @@ BGN = {
 }
 
 AGE = {
- 'en': {1:'Seoyun 7 · Dad 34',2:'Grades 1–3',3:'Grades 4–5',4:'Grade 6',5:'Middle School',6:'High School',7:'Seoyun 19 · The Exam Winter',8:'Seoyun 20 · Dad 47',9:'A Year Alone',10:'The Next Spring · Dad 48',11:'Late Summer That Year',12:'Late Autumn That Year',13:'Early Winter That Year',14:'December That Year',15:'The Next Spring, Kyoto · Dad 49',16:'Five Days in Kyoto',17:'After That'},
- 'ja': {1:'ソユン7歳・パパ34歳',2:'小学1〜3年生',3:'小学4〜5年生',4:'小学6年生',5:'中学生',6:'高校生',7:'ソユン19歳・受験の冬',8:'ソユン20歳・パパ47歳',9:'ひとりになった一年',10:'翌年の春・パパ48歳',11:'その年の晩夏',12:'その年の晩秋',13:'その年の初冬',14:'その年の十二月',15:'翌年の春、京都・パパ49歳',16:'京都の五日間',17:'それから'},
+ 'en': {1:'Seoyun 7 · Dad 34',2:'Grades 1–3',3:'Grade 3, Autumn',4:'Grades 4–5',5:'Grade 6',6:'Middle School',7:'High School',8:'Seoyun 19 · The Exam Winter',9:'Seoyun 20 · Dad 47',10:'A Year Alone',11:'The Next Spring · Dad 48',12:'That Summer',13:'Late Autumn That Year',14:'Early Winter That Year',15:'December That Year',16:'The Next Spring, Kyoto · Dad 49',17:'Five Days in Kyoto',18:'After That'},
+ 'ja': {1:'ソユン7歳・パパ34歳',2:'小学1〜3年生',3:'小学3年生の秋',4:'小学4〜5年生',5:'小学6年生',6:'中学生',7:'高校生',8:'ソユン19歳・受験の冬',9:'ソユン20歳・パパ47歳',10:'ひとりになった一年',11:'翌年の春・パパ48歳',12:'その年の夏',13:'その年の晩秋',14:'その年の初冬',15:'その年の十二月',16:'翌年の春、京都・パパ49歳',17:'京都の五日間',18:'それから'},
 }
 
 ENDS = {

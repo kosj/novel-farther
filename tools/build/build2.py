@@ -161,6 +161,8 @@ PLACE = {
   'car': 'car_back bus_home',
   'wind': 'lonely hill',
   'pojang': 'pojang',
+  'ward': 'hospital hosp_room',
+  'shop': 'book book_notice trio_call',
 }
 for p, ks in PLACE.items():
     for k in ks.split():
@@ -201,9 +203,9 @@ for k, n in dict(door='방문 닫히는 소리', slam='문이 쾅 닫히는 소�
                  dish='접시 내려놓는 소리', paper='종이 펼치는 소리', water='설거지하는 물소리', tape='포장 테이프 뜯는 소리', splash='물에 돌 떨어지는 소리', bus='버스 떠나는 소리', peel='과일 깎는 소리', wave='파도 한 번', velcro='보호대 찍찍이', buzz='휴대폰 진동').items():
     SFX[k] = {'name': n, 'file': 'audio/%s.mp3' % k}
 BGM = dict(C['BGM'])
-BGM['child'] = {'name': '작은 손', 'file': 'audio/child.mp3', 'use': '1~4장 어린 시절의 일상', 'p': 'playful and tender music box, ukulele and soft felt piano with light pizzicato strings, childhood memories of a single father raising a little daughter, warm, a little clumsy, gently funny, 90 bpm, instrumental, seamless loop, 90 seconds'}
-BGM['jisoo'] = {'name': '책방 쉼표', 'file': 'audio/jisoo.mp3', 'use': '10~15장 책방과 지수', 'p': 'intimate soft jazz trio with brushed drums, warm upright bass and gentle piano, a tiny cozy bookstore on a rainy evening with barley tea, quietly romantic, shy and hopeful, 78 bpm, instrumental, seamless loop, 90 seconds'}
-BGM['kyoto'] = {'name': '가모가와의 봄', 'file': 'audio/kyoto.mp3', 'use': '16~17장 교토, 엔딩 C', 'p': 'gentle koto and soft piano with light strings and a faint shakuhachi, spring evening by the Kamo river in Kyoto with falling cherry blossoms, nostalgic, tender reunion of a father and daughter, 72 bpm, instrumental, seamless loop, 90 seconds'}
+BGM['child'] = {'name': '작은 손', 'file': 'audio/child.mp3', 'use': '1~5장 어린 시절의 일상', 'p': 'playful and tender music box, ukulele and soft felt piano with light pizzicato strings, childhood memories of a single father raising a little daughter, warm, a little clumsy, gently funny, 90 bpm, instrumental, seamless loop, 90 seconds'}
+BGM['jisoo'] = {'name': '책방 쉼표', 'file': 'audio/jisoo.mp3', 'use': '11~16장 책방과 지수', 'p': 'intimate soft jazz trio with brushed drums, warm upright bass and gentle piano, a tiny cozy bookstore on a rainy evening with barley tea, quietly romantic, shy and hopeful, 78 bpm, instrumental, seamless loop, 90 seconds'}
+BGM['kyoto'] = {'name': '가모가와의 봄', 'file': 'audio/kyoto.mp3', 'use': '16~18장 교토, 엔딩 C', 'p': 'gentle koto and soft piano with light strings and a faint shakuhachi, spring evening by the Kamo river in Kyoto with falling cherry blossoms, nostalgic, tender reunion of a father and daughter, 72 bpm, instrumental, seamless loop, 90 seconds'}
 BGM['tender'] = {'name': '문 앞에서', 'file': 'audio/tender.mp3', 'use': '사춘기의 닫힌 문, 말을 고르는 장면', 'p': 'hesitant and tender, sparse warm electric piano with muted nylon guitar, a father outside a closed bedroom door, 70 bpm, instrumental (VARCO Sound)'}
 BGM['alone'] = {'name': '일 인분', 'file': 'audio/alone.mp3', 'use': '빈집과 거절, 혼자 남은 저녁', 'p': 'lonely quiet solo felt piano with a single soft cello line, a middle-aged man alone at night, 60 bpm, instrumental (VARCO Sound)'}
 BGM['comic'] = {'name': '랜선 세 가닥', 'file': 'audio/comic.mp3', 'use': '서툰 아빠의 소동', 'p': 'light slice-of-life pizzicato strings, clarinet, small ukulele, a clumsy dad in the morning, 104 bpm, instrumental (VARCO Sound)'}
@@ -230,6 +232,9 @@ CHAPTERS[7] = ['간사이행 7시 40분', '합격과 출국. 김밥 수업, 작�
 CHAPTERS[8] = ['빈집', '혼자 남은 일 년. 격주 토요일의 반찬통, 짧게 끝난 만남들, 비 오는 밤.']
 CHAPTERS[10] = ['자꾸 마주치는 사람', '응급실의 율무차, 할머니의 깁스, 바다 건너 새끼손가락 약속.']
 del CHAPTERS[11]
+# 2장이 다른 장의 두 배로 길어서 둘로 나눴습니다 (17장 → 18장)
+CHAPTERS[1] = ['아빠 (2인분)', '초등학교 1~3학년. 네 식구의 식탁, 토요일 출근, 랜선 머리 땋기, 숙제 종이의 두 칸, 여섯 식구의 계곡 여행과 작은엄마.']
+CHAPTERS.insert(2, ['꼴찌 아빠', '삼 학년 가을부터 겨울. 구두를 신고 뛴 운동회, 풍선 오십 개의 생일, 진눈깨비 내리던 독감의 밤.'])
 # 그림 파일: AVIF로 바꾼 장면(원래 JPG 경로로 적음)과, 일러스트 없이 3D로만 있는 장면
 IMGD = ROOT
 AVS = sorted('images/anim/' + f[:-5] + '.jpg' for f in os.listdir(IMGD + 'images/anim/') if f.endswith('.avif'))
@@ -253,8 +258,8 @@ data = '\n'.join([
  'const I18N = %s;' % J(I18N),
  '// 얼굴: 장 번호에 따라 나이별 표정 세트(images/anim/face_세트_표정.webp)를 고릅니다.',
  'const FACE = {',
- '  "정우": ch => ch<=4 ? "jw30" : "jw40",',
- '  "서윤": ch => ch<=2 ? "sy7" : ch===3 ? "sy10" : ch===4 ? "sy12" : ch===5 ? "sy15" : ch<=7 ? "sy18" : "sy20",',
+ '  "정우": ch => ch<=5 ? "jw30" : "jw40",',
+ '  "서윤": ch => ch<=3 ? "sy7" : ch===4 ? "sy10" : ch===5 ? "sy12" : ch===6 ? "sy15" : ch<=8 ? "sy18" : "sy20",',
  '  "지수": () => "jisoo", "어머니": () => "mom", "아버지": () => "dad", "박민호": () => "minho", "정민": () => "jm", "혜린": () => "hr",',
  '};',
 ])

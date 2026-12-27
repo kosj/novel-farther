@@ -145,7 +145,7 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 @keyframes punch{30%{transform:scale(1.045)}}
 @keyframes shake{20%{transform:translate(-5px,2px)}40%{transform:translate(4px,-2px)}60%{transform:translate(-3px,1px)}80%{transform:translate(2px,0)}}
 
-.loc{position:absolute;top:calc(14px + var(--safe-t));left:0;font-family:var(--display);font-size:clamp(22px,3.4vh,30px);line-height:1;color:var(--paper);background:rgba(16,22,43,.6);padding:8px 18px 6px 16px;border-left:5px solid var(--lamp);border-radius:0 4px 4px 0;transform:translateX(-110%);transition:transform .7s cubic-bezier(.2,.9,.2,1);pointer-events:none;max-width:70%}
+.loc{position:absolute;top:calc(14px + var(--safe-t));left:0;font-family:var(--display);font-size:clamp(22px,3.4vh,30px);line-height:1;color:var(--paper);background:rgba(16,22,43,.6);padding:8px 18px 6px 16px;border-left:5px solid var(--lamp);border-radius:0 4px 4px 0;transform:translateX(-110%);transition:transform .7s cubic-bezier(.2,.9,.2,1);pointer-events:none;max-width:min(70%,calc(100% - 190px))}
 .loc.show{transform:none}
 .gear{position:absolute;top:calc(12px + var(--safe-t));right:12px;width:46px;height:46px;border-radius:50%;border:2px solid rgba(241,243,246,.75);background:rgba(16,22,43,.5);color:var(--paper);display:grid;place-items:center;z-index:6;transition:transform .3s,background .2s}
 .gear:hover{transform:rotate(60deg);background:rgba(16,22,43,.75)}
@@ -276,6 +276,8 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .toast{position:absolute;left:50%;top:calc(70px + var(--safe-t));transform:translate(-50%,-10px);padding:8px 18px;border-radius:999px;background:rgba(16,22,43,.82);color:var(--paper);font-size:14px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:8}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .bmk{position:absolute;right:calc(26px + var(--safe-r));top:calc(62px + var(--safe-t));width:26px;height:39px;z-index:6;pointer-events:none;animation:bmk 2.1s ease-in-out forwards}
+.bmk.r svg{fill:#86b8ea}
+.bmk.o svg{fill:#fff}
 .bmk svg{width:100%;height:100%;fill:var(--lamp);stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
 @keyframes bmk{0%{transform:translateY(-34px);opacity:0}22%{transform:translateY(5px);opacity:1}32%{transform:none}78%{transform:none;opacity:1}100%{transform:translateY(-14px);opacity:0}}
 .text .yet,.book .yet{opacity:0}
@@ -319,8 +321,12 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .slot .c b{font-weight:600}.slot .c small{color:var(--ink-soft);font-size:12px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .clues{display:flex;flex-direction:column;gap:6px;font-size:14px}
 .clues div{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.clues i{display:inline-block;width:11px;height:16px;margin-left:3px;border:1.5px solid var(--ink);border-radius:2px 2px 0 0;clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%);background:var(--paper-2)}
+.clues i{display:inline-block;width:11px;height:16px;margin-left:4px;clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%);background:#c6cedd}
 .clues i.on{background:var(--lamp)}
+.clues i.on.r{background:#86b8ea}
+.way .tk{display:inline-block;width:9px;height:14px;margin-right:7px;vertical-align:-2px;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%);background:#a3aec4}
+.way .tk.h{background:var(--lamp)}
+.way .tk.r{background:#86b8ea}
 .waylist{display:flex;flex-direction:column;gap:6px}
 .waylist h3{font-family:var(--display);font-weight:400;font-size:23px;line-height:1.1;margin:10px 0 0}
 .way{text-align:left;border:2px solid var(--ink);border-radius:6px;background:var(--paper);padding:8px 12px;font-size:15px;line-height:1.45;display:flex;flex-direction:column;gap:1px}
@@ -351,6 +357,8 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .rollwin{position:absolute;left:0;right:0;top:calc(8% + min(360px,62vw)*.625 + 80px);bottom:calc(78px + var(--safe-b));overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
 .roll{position:absolute;left:0;right:0;top:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;animation:roll 42s linear 1.6s forwards}
 @keyframes roll{to{transform:translateY(calc(-100% - 60vh))}}
+@keyframes rollp{to{transform:translateY(calc(-100% - 24vh))}}
+@media (orientation:portrait){.roll{animation-name:rollp}}
 .roll h3{font-family:var(--display);font-weight:400;font-size:46px;margin:0;line-height:1}
 .roll .k{font-size:12px;letter-spacing:.3em;color:var(--lamp);margin-top:22px}
 .roll .v{font-size:17px}
@@ -415,6 +423,7 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 #gallery{background-image:radial-gradient(var(--paper-2) 1px,transparent 1.2px);background-size:18px 18px}
 h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margin:10px 0 0;text-wrap:balance}
 .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#logm .topbar,#slots .topbar,#ways .topbar{position:sticky;top:-18px;margin:-18px -18px 0;padding:18px 18px 10px;background:var(--paper);z-index:2}
 .note{font-size:14px;color:var(--ink-soft);margin:0}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
 .tile{padding:0;border:2.5px solid var(--ink);border-radius:4px;background:var(--paper);overflow:hidden;text-align:left;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
@@ -515,7 +524,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
   <div class="veil"></div>
   <div class="inner">
     <h1><span data-i="title">우리 아빠</span></h1>
-    <p class="tagline" data-i="tagline">사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.</p>
+    <p class="tagline" data-i="tagline">사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 18장, 고른 길에 따라 엔딩 넷.</p>
     <div class="menu">
       <button type="button" class="main" id="mContinue" hidden><span data-i="continue">이어하기</span><small id="mWhere"></small></button>
       <button type="button" class="main" id="mNew"><span data-i="newGame">처음부터</span><small id="mNewNote"></small></button>
@@ -713,6 +722,15 @@ const SIDES = {}; S.forEach((n,k)=>{ if(n && n.sx) SIDES[n.sx] = k; });
 const SIDEPIC = {A:"bg_book_ribbon", B:"bg_wed_call_chair", C:"bg_yard_nap", D:"bg_lonely"};
 let side = "", sideBack = false;
 const keep = () => { if(!side) store(SAVE, pack(st)); };
+/* 2장을 둘로 나누며(17장 → 18장) 3장부터 번호가 하나씩 밀렸습니다. 옛 기록의 장 번호를 한 번만 옮깁니다 */
+if(!load("uri-appa-ch18", 0)){
+  const up = o => Object.fromEntries(Object.entries(o||{}).map(([k,v])=>[Number(k)>2 ? Number(k)+1 : k, v]));
+  const m = Number(load(MAXK, 1)) || 1; if(m>2) store(MAXK, m+1);
+  const c = load(CHSK, null); if(c) store(CHSK, up(c));
+  const sl = load(SLOTS, null); if(sl) Object.values(sl).forEach(x=>{ if(x && x.ch>2 && x.ch<19) x.ch++; if(x && x.s && x.s.cs) x.s.cs = up(x.s.cs); }), store(SLOTS, sl);
+  const sv = load(SAVE, null); if(sv && sv.cs){ sv.cs = up(sv.cs); store(SAVE, sv); }
+  store("uri-appa-ch18", 1);
+}
 let maxCh = Number(load(MAXK, 1)) || 1;
 // 엔딩을 가르는 문턱: 대본의 ?go/?if 조건(h>=, r>=)에서 가장 큰 값을 읽습니다
 const NEED = {h:0, r:0};
@@ -739,7 +757,8 @@ const KEY = new Map();
   if(Array.isArray(n)){ KEY.set(n, hash(ch+"|"+n[0]+"|"+n[1])); return; }
   if(!n || typeof n!=="object") return;
   if(n.sx){ ch = "s"+n.sx; KEY.set(n, hash("sx|"+n.sx)); }
-  if(n.ch!==undefined){ ch = n.ch; KEY.set(n, hash("ch|"+n.t.replace(/^\S+\s+/, ""))); }
+  if(n.ch!==undefined){ ch = n.ch>2 ? n.ch-1 : n.ch;   // 열쇠는 장을 나누기 전 번호로 만들어, 읽은 기록이 그대로 이어집니다
+    KEY.set(n, hash("ch|"+n.t.replace(/^\S+\s+/, ""))); }
   if(n.c){ KEY.set(n, hash(ch+"|?|"+(n.q||"")+n.c.map(o=>o.t).join("|"))); n.c.forEach(o=>{ KEY.set(o, hash(ch+"|>|"+o.t)); walk(o.r, ch); }); }
   if(n.cnd){ KEY.set(n, hash(ch+"|if|"+JSON.stringify(n.a[0]||n.b[0]||""))); walk(n.a, ch); walk(n.b, ch); }
   if(n.iff) walk(n.iff, ch);
@@ -967,7 +986,7 @@ function setBgm(id){
   else bgmTo(t.file);
 }
 /* 장소 소리(파도, 매미, 강물, 사무실…): 같은 파일 두 개를 1.6초 겹쳐 이어서 이음매가 들리지 않게 돕니다 */
-const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46};
+const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46, ward:.36, shop:.44};
 let place = null, placeId = "";
 function placeTick(){
   const p = place; if(!p) return;
@@ -1164,7 +1183,7 @@ function applyStage(key){
   if(want!==curMusic){ curMusic = want; if(want==="-"){ clearTimeout(pendT); track = ""; bgmStop(2600); } else { if(o.music) lastSwitch = -1e9; setBgm(want); } }
   setPlace(o.tone==="dark" ? "" : (sa[2]||""));   // 음악이 멎은 동안에도 장소 소리는 남습니다
 }
-let curMusic = "";
+let curMusic = "", keysCh = 0;
 const bgVar = () => { const n = bgVarNode(); return n ? n.v : ""; };
 const bgSrc = (key, v) => { const b = BG[key]; return (v && (b.v||[]).includes(v)) ? PIC("images/anim/bg_"+key+"_"+v+".jpg") : b.img; };
 function setScene(node){
@@ -1176,7 +1195,9 @@ function setScene(node){
     const nd = cur();
     if(node.nl) $("loc").classList.remove("show"); else if(cardOn || (nd && (nd.ch || nd.sx))) pendingLoc = b.name; else showLoc(b.name);
     if(!seen.has(key)){ seen.add(key); store(SEEN, [...seen]); }
-    sfx((SCENE_AUDIO[key] || ["warm",""])[1]);
+    // 자판 소리는 장마다 처음 한 번만: 사무실에 들어갈 때마다 같은 소리가 나지 않게
+    const ent = (SCENE_AUDIO[key] || ["warm",""])[1], ch = (lookBack("ch")||{}).ch;
+    if(ent!=="keys" || keysCh!==ch){ sfx(ent); if(ent==="keys") keysCh = ch; }
   }
   applyStage(key);
   const inn = INDOOR.has(key) || (vn && INDOOR.has(key+"_"+vn.v)), fk = f+(inn ? "/in" : "");
@@ -1433,7 +1454,7 @@ function showBook(){
 function hideBook(){ $("book").hidden = true; }
 
 /* 장 카드 */
-const AGE = {1:"서윤 7세 · 아빠 34세",2:"초등학교 1~3학년",3:"초등학교 4~5학년",4:"초등학교 6학년",5:"중학교",6:"고등학교",7:"서윤 19세 · 수험의 겨울",8:"서윤 20세 · 아빠 47세",9:"혼자 남은 일 년",10:"이듬해 봄 · 아빠 48세",11:"그해 늦여름",12:"그해 늦가을",13:"그해 초겨울",14:"그해 십이월",15:"이듬해 봄, 교토 · 아빠 49세",16:"교토의 닷새",17:"그 뒤로"};
+const AGE = {1:"서윤 7세 · 아빠 34세",2:"초등학교 1~3학년",3:"초등학교 3학년 가을",4:"초등학교 4~5학년",5:"초등학교 6학년",6:"중학교",7:"고등학교",8:"서윤 19세 · 수험의 겨울",9:"서윤 20세 · 아빠 47세",10:"혼자 남은 일 년",11:"이듬해 봄 · 아빠 48세",12:"그해 여름",13:"그해 늦가을",14:"그해 초겨울",15:"그해 십이월",16:"이듬해 봄, 교토 · 아빠 49세",17:"교토의 닷새",18:"그 뒤로"};
 function showCard(node){
   cardOn = true; $("box").classList.add("hid"); hideFace(); hideBook(); setMood("");
   const m = node.sx ? [U("sideH"), node.t] : node.t.split(/\s{2,}/), c = $("chcard");
@@ -1482,7 +1503,7 @@ function showChoices(node){
       [...wrap.children].forEach(x=>{ if(x!==b) x.classList.add("gone"); });
       const ck = st.ck[st.ck.length-1]; if(ck && ck.i===st.i) ck.p = i;
       PICKED.add(KEY.get(o)); store(PICKK, [...PICKED]);
-      st.score = (st.score||0) + o.d; applyFlags(o.f); if(o.f) bookmark();
+      st.score = (st.score||0) + o.d; applyFlags(o.f); if(o.f) bookmark(o.f);
       setTimeout(()=>{ st.reply = o.r; st.rp = "c"+i; st.ri = 0; render(); }, reduce?0:450);
     };
     wrap.appendChild(b);
@@ -1491,9 +1512,10 @@ function showChoices(node){
   wrap.hidden = false;
 }
 function clearChoices(){ const c = $("choices"); c.innerHTML = ""; c.hidden = true; }
-// 뒤에서 되돌아오는 선택에는 책갈피가 꽂힙니다. 옳고 그름은 알려 주지 않습니다.
-function bookmark(){
-  const h = document.createElement("span"); h.className = "bmk"; h.innerHTML = '<svg viewBox="0 0 24 36" aria-hidden="true"><path d="M3 1h18v33l-9-8-9 8z"/></svg>'; h.setAttribute("role","status"); h.setAttribute("aria-label", U("bmk"));
+// 뒤에서 되돌아오는 선택에는 책갈피가 꽂힙니다. 노랑은 서윤에게, 파랑은 지수에게 남은 순간, 흰색은 뒤에서 다시 만나는 일입니다.
+const tint = f => (f||[]).some(q=>q[0]==="h") ? "h" : (f||[]).some(q=>q[0]==="r") ? "r" : "o";
+function bookmark(f){
+  const h = document.createElement("span"); h.className = "bmk "+tint(f); h.innerHTML = '<svg viewBox="0 0 24 36" aria-hidden="true"><path d="M3 1h18v33l-9-8-9 8z"/></svg>'; h.setAttribute("role","status"); h.setAttribute("aria-label", U("bmk"));
   $("game").appendChild(h); setTimeout(()=>h.remove(), 2200);
 }
 
@@ -1516,7 +1538,7 @@ function buildRoll(id){
     '<div class="k">'+esc(U("rollArt"))+'</div><div class="v">'+esc(U("rollArtV"))+'</div>' +
     '<div class="k">'+esc(U("rollSound"))+'</div><div class="v">'+esc(U("rollSoundV"))+'</div>' +
     (U("rollTrans") ? '<div class="k">'+esc(U("rollTrans"))+'</div><div class="v">'+esc(U("rollTransV"))+'</div>' : '') +
-    '<div class="k">'+esc(U("rollJourney"))+'</div><div class="v">'+esc(U("rollJourneyV", endsSeen.size, heart(), seen.size, Object.keys(BG).length))+'</div>' +
+    '<div class="k">'+esc(U("rollJourney"))+'</div><div class="v">'+esc(U("rollJourneyV", endsSeen.size, heart(), seen.size, Object.keys(BG).length))+'</div><div class="v">'+esc(U("clueH")+" "+(st.f.h||0)+" · "+U("clueR")+" "+(st.f.r||0))+'</div>' +
     (others.length ? '<div class="k">'+esc(U("notYet"))+'</div>' + others.map(k=>'<div class="hint">'+esc(ENDS[k].hint)+'</div>').join("") : '<div class="k">　</div><div class="v">'+esc(U("rollAll"))+'</div>') +
     '<div class="k">　</div><h3 style="font-size:36px">'+esc(U("rollThanks"))+'</h3><div class="v">'+esc(U("rollLast"))+'</div>';
 }
@@ -1603,14 +1625,14 @@ function useSlot(id){
 }
 /* 갈림길: 이번 이야기에서 지나온 선택 */
 function drawWays(){
-  const pip = (n, max) => { let s = ""; for(let k=0;k<max;k++) s += '<i class="'+(k<n?"on":"")+'"></i>'; return s; };
-  $("clues").innerHTML = endsSeen.size ? '<div><span>'+esc(U("clueH"))+'</span><span>'+pip(st.f.h||0, NEED.h)+'</span></div><div><span>'+esc(U("clueR"))+'</span><span>'+pip(st.f.r||0, NEED.r)+'</span></div>' : "";
+  const pip = (n, max, c) => { let s = ""; for(let k=0;k<max;k++) s += '<i class="'+(k<n?"on ":"")+c+'"></i>'; return s; };
+  $("clues").innerHTML = '<div><span>'+esc(U("clueH"))+'</span><span>'+pip(st.f.h||0, NEED.h, "")+'</span></div><div><span>'+esc(U("clueR"))+'</span><span>'+pip(st.f.r||0, NEED.r, "r")+'</span></div>';
   let ch = 0, out = "";
   st.ck.forEach((c,n)=>{ const nd = S[c.i]; if(!nd || !nd.c || c.p===null) return;
     let k = c.i; while(k>=0 && !(S[k] && S[k].ch)) k--; const h = S[k];
     if(h && h.ch!==ch){ ch = h.ch; out += '<h3>'+esc(h.t.replace(/\s{2,}/," · "))+'</h3>'; }
     const been = nd.c.filter(o=>PICKED.has(KEY.get(o))).length;
-    out += '<button type="button" class="way" data-w="'+n+'"><small>'+esc(nd.q || U("q"))+' · '+esc(U("wayN", been, nd.c.length))+'</small><span>'+esc((nd.c[c.p]||{}).t||"")+'</span></button>'; });
+    out += '<button type="button" class="way" data-w="'+n+'"><small>'+esc(nd.q || U("q"))+' · '+esc(U("wayN", been, nd.c.length))+'</small><span>'+((nd.c[c.p]||{}).f ? '<i class="tk '+tint(nd.c[c.p].f)+'"></i>' : '')+esc((nd.c[c.p]||{}).t||"")+'</span></button>'; });
   $("waylist").innerHTML = out || '<p class="note">'+esc(U("wayNone"))+'</p>';
 }
 function openWays(){ stopSkip(); clearTimeout(autoT); $("menu").hidden = true; drawWays(); $("ways").hidden = false; const l = $("ways").querySelector(".sheet"); l.scrollTop = l.scrollHeight; }

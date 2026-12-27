@@ -14,7 +14,7 @@ cooking_stare s77 j20|coupon j55|desk s32 j70|desk_postit s38 j72|desk_shock s30
 dorm j50 s23 k82|dorm_detective k80 s23 j53|dorm_kitchen j47|dorm_kitchen_together j38 s68|dorm_night_post s42|dorm_two s28 j66|dorm_two_kimbap2 s30 j70|dorm_wall s42 j76|entrance j42 s33
 ex_cafe j30 x83|ex_cafe_umbrellas j30 x80|ex_call j47|ex_window j33 s60 x73|ex_window_arm s48 j32|exhibition s28 j43 o80|flu s30 j65|flu_dawn j58 s33|framed s63 j22|freezer s30 j72|friend_visit j32 s65
 gate_lanyard j58 s40|grad_party j80 s43 m12 f24|grad_party_announce f40 m12 j83|grad_party_award j80 s42 m12 f25|graduation s34 j58|hairpin s70 j35|hand_sketch s66 j28|hangang e71 j30|hill k65 j28
-hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hosp_room_angry k32 j80|hosp_room_hand k38 j85|hospital k53 j35|hospital_bed m65 j30|hospital_mom j50 m20 k82
+hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hosp_room_angry k32 j80|hosp_room_hand k38 j85|hospital k53 j35|hospital_hall k12 j12|hospital_bed m65 j30|hospital_mom j50 m20 k82
 hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60|k1_question_hunt s32 j58|k1_question_pin s32 j58|k1_question_sad s32 j58
 kamo_night s50 j37|kamo_night_cry s55 j38|kamo_umbrella j35 k53|kamo_umbrella_apart j23 k66|kamo_umbrella_bridge s40|kamogawa j28 k66|kamogawa_hands k57 j34|kamogawa_leave s78 k33 j20|kansai s32 j70
 kansai_bento s25 j57 k83|kansai_bento_solo s30 j70|kansai_cry j70 s30|kansai_gate j36 k66|kansai_hug j49 s47|kansai_immigration j26 o80|kansai_sign s48|kimjang s24 m45 f68 j88|kimjang_hug f58 s45|kitchen j55
@@ -25,11 +25,11 @@ officekid_staff s60 t28 j66|paper_board s42|parents_leave m33 s26 f64 j84|parent
 plane_solo j37|pojang j40 k70|pojang_alone j63|pojang_pinky k66 j32|pojang_snow j38 k65|portfolio s36 j62|portfolio_cover o50|portfolio_log s38 j62|postit j50|proof o44|proof_lastpage o45
 proof_minho_book b27 j73|proof_minho_talk j70 b27|proof_pages o45|rain_eaves s71 j42|rain_eaves_sketch s71 j43|scarf s28 j55|school_gate j66 g22|school_office s38 j20 t82|server_down j45
 shirt_mirror j72|side_dishes h55 y73 j20|side_job j42|side_job_paper s28 j70|side_job_shelf s31 j68|signing j75 s12|signing_applause j55|signing_jisoo s58 k43 j30|signing_grandpa o35 j65|signing_sign s60 k20 j32
-songpyeon s57 j38|songpyeon_answer s60 j84 o18|songpyeon_prep j53 m27 f86|songpyeon_speech s50 j26 t86|sports j28 s80|sports_eve s32 j57|sports_finish j34 s40|sports_start j30|store j37 o85|street j38
+songpyeon s57 j38|songpyeon_answer s60 j84 o18|songpyeon_prep j53 m27 f86|songpyeon_speech s50 j26 t86|sports j28 s80|sports_eve s32 j57|sports_finish j34 s40|sports_start j30|store j37 o85|street j38|street_across k43
 street_vinyl j42|taxi_mom m30 j72|taxi_night j44|teen_fight s36 j72|trio_call j32 k53 s77|trio_call_close k55 j28 s77|umbrella_teen s58 j42|uniform s28 j78|vac_plan s44 j65|valley_trip s33 h22 y52 j85
 valley_trip_dam s23 j48|valley_trip_dusk s38 h22 j83|valley_trip_pebbles s60 j25|valley_trip_play y33 s32 j70|wed j42 s30 k58 m75|wed_bento_wed k60 s24 j35 m85|wed_call s47 k58 j37|wed_call_chair o50
 wed_call_letter k50 j27 m85|wed_face s36 k60|wed_frame s28 j66|wed_speech c13 j42 k55 m76 f90|yard s60 j43 m27 f67|yard_bye s30 m43 f75 j20|yard_bye_pouch s30 h72 y48|yard_dinner j83 f42 m18
-yard_hands s28 j68|yard_hw s40 m22 j77 f53|yard_hw_ears s42 m22 j80|yard_hw_whisper m25 j43 s85|yard_joy s62 m55 j22 f85|yard_nap j80 s27 f67|yard_sad s60 m27 j43 f68|yard_talk j47 m20 f70
+yard_hands s28 j68|yard_hw s40 m22 j77 f53|yard_hw_ears s42 m22 j80|yard_hw_sheet s34 j34|yard_hw_form s34 o64|yard_hw_form2 j32 s64 o64|yard_hw_whisper m25 j43 s85|yard_joy s62 m55 j22 f85|yard_nap j80 s27 f67|yard_sad s60 m27 j43 f68|yard_talk j47 m20 f70
 yard_talk_bankbook j45 f70 m20
 '''
 import re

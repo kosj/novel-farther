@@ -1,109 +1,78 @@
-1368|Chapter 10  One Umbrella
-1369|By the time I reached the bus stop, the rain had become a downpour.
-1370|There was no one under the shelter. No, there was one person. Outside it.
-1371|A woman was crouched on the sidewalk. The bottom of a cardboard box had burst, and dozens of books had spilled onto the wet paving stones.
-1372|She'd spread the hem of her cardigan over the books and was gathering them into her arms one by one, bare-handed. Rainwater dripped from her hair.
-1373|(She's going to catch a cold like that.)
-1374|My body moved before I could think. I ran over and tilted my umbrella over her and the books.
-1375|Huh…?
-1376|Pick up the books first. I'll hold this.
-1377|You're getting soaked!
-1378|Books are ruined when they get wet. I just dry off.
-1379|She looked up at me. Her round glasses were covered in raindrops. Behind them, her eyes blinked once.
-1380|…You're a strange one.
-1381|I hear that a lot.
-1382|We picked up the books in silence. Holding the umbrella in one hand, I picked up books with the other and stacked them in her arms.
-1383|They were all Japanese books. Thin, pretty books full of pictures.
-1384|The last one lay face down at the edge of a puddle. I picked it up and wiped off the rain with my sleeve.
-1385|The cover was still facing down. I handed it to her without turning it over.
-1386|…If I'd turned it over then, would everything have come untangled a little sooner?
-1387|Thank you. I just picked these up from customs today. I didn't know the box was this flimsy.
-1388|Do you run a bookstore?
-1389|A small one. I love illustrated essays, so I bring in Japanese ones little by little.
-1390|Then a bus came. Her bus. Not mine.
-1391|Her bus has come.
-1392|(Hand her the umbrella) “Take this. Your books will get wet.”
-1393|What? Then what about you?
-1394|I'll be home in no time once I'm on the bus.
-1395|A lie. My bus was twenty minutes away, and after getting off I had a ten-minute walk.
-1396|She took the umbrella, hesitated a long while, then got on the bus.
-1397|I'll definitely give it back! I'm at Comm—
-1398|The doors closed. The rest was drowned out by the rain.
-1399|(Hold the umbrella over her up to the bus door)
-1400|I held the umbrella over her until she got on the bus. Then, just before the doors closed, I folded it and pushed it inside.
-1401|Excuse me, your shoulder's soaked!
-1402|Use it when you get off. I'll be home in no time once I'm on the bus.
-1403|A lie. My bus was twenty minutes away, and after getting off I had a ten-minute walk.
-1404|Excuse me! I'll definitely give this back! I'm at Comm—
-1405|The doors closed. The rest was drowned out by the rain.
-1406|Where the bus had been, a slip of paper lay on the ground. A wet bookmark.
-1407|The stamp on it was half smudged. “Comm…” The rest was unreadable.
-1408|I picked it up and put it in my wallet. I don't know why. Next to Seoyun's sticky note.
-1409|Walking home, I thought: I got dumped today, got drenched, and my three-thousand-won umbrella had ridden off on someone else's bus.
-1410|(So why don't I feel that bad?)
-1411|The next day I caught a cold. I didn't tell Seoyun.
-1412|Three weeks passed. The bookmark dried and crinkled in my wallet.
-1413|I never thought of going to look. I couldn't have found it from smudged letters anyway, and above all, I had no reason to.
-1414|Boss, why do you keep staring out the window on rainy days?
-1415|I wasn't.
-1416|You're doing it right now.
-1417|That Sunday, Seoyun asked me a favor.
-1418|(text) Dad, can you send me some Korean picture books? I need them for an assignment. Pick them yourself. Don't order online.
-1419|(reply) I don't know the first thing about art, remember?
-1420|(text) That's why it's fun. I need ones picked with your eyes.
-1421|The big bookstore had so many books I couldn't tell where to start. I wandered for an hour and came out empty-handed.
-1422|On the way back, I took a wrong turn in an alley behind the office. A neighborhood I'd walked for ten years, and an alley I'd never seen.
-1423|At the end of the alley was a small sign. Handwritten on a wooden board.
-1424|“Comma Books.”
-1425|(Comm… a.)
-1426|I thought of the bookmark in my wallet. No way. How many bookstores are there in Seoul?
-1427|When I pushed the door, a bell rang. The smell of books, and a nutty smell. Barley tea.
-1428|Welcome— Oh?
-1429|She stood up from behind the counter. Round glasses, mustard cardigan. Not soaked, this time.
-1430|Umbrella Guy!
-1431|…Miss Books.
-1432|Having said it, we both laughed, embarrassed.
-1433|Was your shoulder all right? The doors closed with one whole side of you soaked. It bothered me the entire ride.
-1434|It dried. That same night.
-1435|Home in no time on the bus, you said. After my bus, nothing comes to that stop for twenty minutes. I looked it up.
-1436|…Twenty minutes is no time.
-1437|I waited three weeks. To give your umbrella back. I went to that bus stop every rainy day, but you never came.
-1438|I don't usually use that stop. I just walked there that one day.
-1439|So it was a one-day coincidence.
-1440|Today's a coincidence too. I took a wrong turn.
-1441|Do you know what you call a coincidence that happens twice?
-1442|A bug?
-1443|…You're a programmer.
-1444|Laughing, she brought a plastic umbrella out from a back shelf. Neatly dried, with a ribbon tied on the handle.
-1445|She holds out the neatly dried umbrella.
-1446|“Thank you. You even tied a ribbon on it.”
-1447|But I get to name it. Rental No. 1. There's no return date.
-1448|I took the umbrella. A three-thousand-won plastic umbrella looked like a gift.
-1449|“Keep it. You can lend it to customers on rainy days.”
-1450|Then I'll name this umbrella “Umbrella Guy.” Rental No. 1.
-1451|A three-thousand-won umbrella moving up in the world.
-1452|Have a cup of barley tea before you go. We serve this instead of water.
-1453|I took the cup and sipped. For a moment I thought of the porch at my parents' house.
-1454|…It tastes like my mother's barley tea.
-1455|That's the highest compliment.
-1456|I explained Seoyun's request. My daughter in Kyoto, picture books, “picked with Dad's eyes.”
-1457|Your daughter studies art in Kyoto?
-1458|Yes. Character design. A kid who drew nothing but my hands since she was seven.
-1459|Her hand paused on the shelf for a moment. Just a moment.
-1460|…Hands.
-1461|Yes. She drew them much bigger than they really are.
-1462|I see.
-1463|She looked like she was about to say something and swallowed it. But she soon turned and pulled out a few picture books.
-1464|Choose from these yourself. If I choose, it won't be “Dad's eyes.”
-1465|I stood for thirty minutes flipping through them. Then I stopped at one. A picture book about a grandmother brewing barley tea for her grandchild.
-1466|I'll take this one.
-1467|Why did you choose that one?
-1468|I don't know about the art. It just seems to have a smell. This book.
-1469|She looked at me quietly. The same eyes that had looked up at me at the bus stop.
-1470|I see why your daughter wanted to borrow her dad's eyes.
-1471|When I paid and was about to leave, she spoke.
-1472|I'm Yoon Jisoo. Not Miss Books. I'm past forty, a bit old for “Miss.”
-1473|Han Jeongwoo. And “guy”… is accurate.
-1474|Take a wrong turn again sometime, Jeongwoo.
-1475|Walking out of the alley, I realized: there was no way I could take a wrong turn in a neighborhood I'd walked for ten years.
-1476|Maybe my feet had read the bookmark in my wallet before I did.
+1306|Chapter 10  The Empty House
+1307|I had to learn to live alone again. For the first time since my twenties.
+1308|The rice cooker didn't know how to make one serving, and the washing machine was never even half full. Sundays were absurdly long.
+1309|Still, every Sunday I hung out the bedding. In the evening it smelled of sun.
+1310|On Sundays I didn't open the curtains. I couldn't think of a reason to.
+1311|Every Sunday night, photos arrived from Kyoto. The view from the dorm window, the river by the school, pencil shavings.
+1312|And always the same line. “Dad, did you eat?”
+1313|I started to take a photo of my convenience store dinner, thought better of it, boiled some ramen at least, and sent her that instead.
+1314|After about a month, Seoyun's texts changed a little.
+1315|(text) Dad, what do you do on weekends these days?
+1316|(reply) Sleep.
+1317|(text) That's it? Meet some people. I meant what I said at the airport.
+1318|I turned my phone face down. Meeting people. At forty-seven. How did that go again?
+1319|Saturday morning, the doorbell rang. Hyerin had the key, but she always rang first. When I opened the door, a tower of side-dish containers was standing there. Behind it was Hyerin, and behind her, Jeongmin with Hajun on his shoulders.
+1320|Jeongwoo, orders from Mother. Fridge inspection, coming through.
+1321|Hyerin opened the fridge and sighed. Two cans of beer, half a tub of kimchi, expired milk.
+1322|…The milk's gone bad again. I hear it was exactly like this before your mother moved in.
+1323|Hyung, Seoyun even texted me. She said to get her dad to meet some people.
+1324|Why is everyone like this? I'm forty-seven.
+1325|Exactly. You're only forty-seven.
+1326|From then on, Jeongmin's family came every other Saturday. Hajun loved going into Seoyun's room to look at his big sister's drawings. Footsteps sounded in the empty house again.
+1327|Boss, want to go on a blind date? She's a coworker of my cousin.
+1328|Minho. I'm forty-seven.
+1329|She's forty-three. Perfect.
+1330|And I have a daughter.
+1331|Is that a flaw? That's something to brag about.
+1332|A blind date. At forty-seven.
+1333|“Forget it. Who'd want someone like me?”
+1334|Boss. What do you think Seoyun would say if she heard that?
+1335|…I had nothing to say. Seoyun would definitely say, “Are you dumb?”
+1336|…I'll go once.
+1337|“…I'll go once.”
+1338|Oh! Finally! I'll pick your outfit. Not that hoodie.
+1339|What's wrong with it?
+1340|You'd show up with your company ID around your neck.
+1341|On the first blind date, I talked about my daughter for forty minutes. With the second woman, I had dinner three times, and then the replies stopped.
+1342|The third was someone I met at a client meeting. Her name was Eunjeong. We saw each other for three months.
+1343|The Han River in March. The wind off the water was still cold, but we often walked after work. She liked walking, and I liked what she liked.
+1344|For the first time I talked about Seoyun slowly, at length, and she listened to the end. So I hoped for more.
+1345|I could write a whole book about your daughter by now. So what about you, Jeongwoo?
+1346|Me?
+1347|What you like. Not your daughter, not your company. What you do when you're alone.
+1348|I opened my mouth to answer, and nothing came out. Kimbap, sports day, the backup folder. Everything that came to mind was Seoyun's.
+1349|What do I like?
+1350|“…I don't know. I've never thought about it.”
+1351|Then it's homework. Find just one thing by the next time we meet.
+1352|I never did that homework. Whenever I tried, Seoyun's Sunday photos came to mind first.
+1353|“I like what you like, Eunjeong.”
+1354|…That's not an answer.
+1355|She laughed. But there was a slight chill in it, like the wind off the river.
+1356|It was an evening when the first raindrops were tapping at the window. She was the one who'd asked to meet.
+1357|You're a really good person, Jeongwoo. You never broke a promise, and you remember everything I say.
+1358|But… you're too nice. It… doesn't make my heart flutter.
+1359|You're always one step back, making room for me. In three months I never once heard what you want.
+1360|I'm sorry. I guess I still want to feel that flutter.
+1361|“It doesn't make my heart flutter.”
+1362|“Thank you for being honest.”
+1363|I meant it. For three months she had been kind to me. It was just that I wasn't someone who made hearts flutter.
+1364|That “just” lodged in my chest like a nail.
+1365|“…Would it have been different if I'd done more?”
+1366|No. It's not that you did too little. It's just… how it is.
+1367|Just how it is. Not even something I could fix.
+1368|I stood up and held her coat for her. I didn't say I was sorry. It wasn't something to be sorry for.
+1369|I reached for the check first. It seemed like the only thing left I could do.
+1370|When I came out of the café, the rain was coming down harder. I had no umbrella. Seoyun had told me to pack two. I hadn't packed one.
+1371|(So being called nice can hurt this much.)
+1372|(Seoyun laughed when she said it too. That guys like me don't make your heart flutter.)
+1373|(Was it the same with my ex-wife? Did she go to someone else because I didn't make her heart flutter?)
+1374|The face reflected in the convenience store glass looked strange and old. Rain ran down my glasses.
+1375|To the man in the glass.
+1376|“…It's my fault. Because I'm not enough.”
+1377|I said that to the man in the glass. He didn't argue.
+1378|“Still, I have to go to work tomorrow.”
+1379|All I could do was keep doing tomorrow what I did today. That was the one thing I was good at.
+1380|I bought a plastic umbrella at the convenience store. Three thousand won. The same price as the hairpin fourteen years ago.
+1381|That night a photo came from Seoyun. Cherry blossoms along the Kamo River. “Dad, did you eat?”
+1382|I told her I had. It was a lie.
+1383|I opened the plastic umbrella and walked to the bus stop.
