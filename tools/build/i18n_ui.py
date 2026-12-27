@@ -126,7 +126,7 @@ UI = {
  'rollArt':    ['그림', 'Art', '絵'],
  'rollArtV':   ['생성형 AI VARCO(NC AI)로 생성', 'Generated with VARCO (NC AI), a generative AI tool', '生成AI VARCO（NC AI）で生成'],
  'rollSound':  ['소리', 'Sound', '音'],
- 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리와 병원·책방의 고요는 코드로 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain, hospital and bookstore ambience synthesized in code', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音と病院・本屋の静けさはコードで合成'],
+ 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리와 병원·책방·마당·빈집의 소리는 코드로 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain, hospital, bookstore, garden and empty-house ambience synthesized in code', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音と病院・本屋・庭・からっぽの家の音はコードで合成'],
  'rollTrans':  ['', 'Translation', '翻訳'],
  'rollTransV': ['', 'English translation by Claude', '日本語訳 Claude'],
  'rollJourney':['이번 여정', 'This Journey', '今回の旅'],
