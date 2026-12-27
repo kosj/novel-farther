@@ -115,12 +115,12 @@
 548|Mr. Han, this isn't songpyeon, it's a burst kimbap.
 549|That's our house style!
 550|No matter how I look at it, my songpyeon looks like a dumpling.
-551|(Shape one more ugly songpyeon and put it on Seoyun's plate)
-552|Seoyun picked it up, studied it for a long time, then placed it right in the middle of the plate where everyone could see.
-553|This one's the captain. Because it's the ugliest.
-554|(Ask the mothers how to shape them properly)
-555|The mothers took turns teaching me. Seoyun giggled beside me, watching me get scolded by the moms.
-556|Dad, you get scolded by Grandma and here too.
+551|(Ask the mothers how to shape them properly)
+552|The mothers took turns teaching me. Seoyun giggled beside me, watching me get scolded by the moms.
+553|Dad, you get scolded by Grandma and here too.
+554|(Shape one more ugly songpyeon and put it on Seoyun's plate)
+555|Seoyun picked it up, studied it for a long time, then placed it right in the middle of the plate where everyone could see.
+556|This one's the captain. Because it's the ugliest.
 557|Near the end of class, the teacher asked the kids how they felt about today. Seoyun raised her hand.
 558|In spring I was alone, but today I did it with my dad.
 559|Sometimes it's inconvenient not having a mom. Like when they tell you to bring an apron.
@@ -140,7 +140,7 @@
 573|He makes kimbap, ties my hair, comes in last at running, and makes codes. Does your dad do all that?
 574|…My dad comes in first at running.
 575|My dad comes in last but runs the longest. That's harder.
-576|That day I didn't burn the omelet. Even though my hands were shaking.
+576|My hand shook as I flipped the omelet. One side was already past saving.
 577|That evening, after her friend went home, Seoyun came and stood beside me as I washed the dishes.
 578|Dad, you heard earlier, right?
 579|Heard what?

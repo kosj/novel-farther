@@ -242,16 +242,16 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 @keyframes write{to{clip-path:inset(-25% -10% -25% -5%)}}
 
 /* 책 페이지 */
-.book{position:absolute;left:50%;top:44%;width:min(560px,86vw);transform:translate(-50%,-50%) rotate(-1.5deg);background:repeating-linear-gradient(#fbf8f1 0 35px,#ece4d4 35px 36px);border:1px solid #d6ccb8;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.5);padding:40px 30px 34px;z-index:4;animation:bookin .6s cubic-bezier(.2,.9,.3,1)}
-@media (max-aspect-ratio:4/5){.book{top:36%}}
-@media (max-aspect-ratio:4/5) and (max-height:700px){.book{top:47%}}
+.book{position:absolute;left:50%;bottom:calc(5vh + var(--safe-b));width:min(620px,86vw);transform:translate(-50%,0) rotate(-1.2deg);background:repeating-linear-gradient(#fbf8f1 0 35px,#ece4d4 35px 36px);border:1px solid #d6ccb8;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,.5);padding:40px 30px 34px;z-index:4;animation:bookin .6s cubic-bezier(.2,.9,.3,1)}
+@media (max-aspect-ratio:4/5){.book{bottom:calc(9vh + var(--safe-b))}}
+@media (max-aspect-ratio:4/5) and (max-height:700px){.book{bottom:calc(4vh + var(--safe-b))}}
 html[lang=ja] .book p{font-size:clamp(17px,2.4vh,22px)}
 html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .book .lab{position:absolute;top:10px;left:30px;font-size:12px;letter-spacing:.2em;color:#9a8b6c}
 .book p{margin:0;font-family:var(--display);font-size:clamp(25px,3.4vh,32px);line-height:36px;color:#2b2a35;white-space:pre-wrap}
 .book.turn{animation:turn .5s ease}
-@keyframes bookin{from{opacity:0;transform:translate(-50%,-30%) rotate(4deg)}}
-@keyframes turn{40%{transform:translate(-50%,-50%) rotate(-1.5deg) rotateY(70deg);opacity:.4}}
+@keyframes bookin{from{opacity:0;transform:translate(-50%,24%) rotate(3deg)}}
+@keyframes turn{40%{transform:translate(-50%,0) rotate(-1.2deg) rotateY(70deg);opacity:.4}}
 
 /* 효과 */
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:8}
@@ -261,7 +261,7 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .wipe.go{animation:wipe .9s ease-in-out}
 @keyframes wipe{to{transform:translateX(110%)}}
 #game.bare .gear,#game.bare .loc,#game.bare .badge{opacity:0;pointer-events:none}
-#game.bare .box{pointer-events:none}
+#game.bare .box{pointer-events:none;outline:none}
 #game.bare .box::before,#game.bare .box > .who,#game.bare .box > .text,#game.bare .box > .next,#game.bare .face .win,#game.bare .emote{opacity:0}
 #game.bare .box{transform:translate(-50%,30px)}
 
@@ -364,7 +364,7 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .pol{position:relative;margin:0;width:min(270px,64vw);background:#fbfaf5;padding:10px 10px 0;box-shadow:0 14px 30px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.25);transform:translateX(var(--x,0)) rotate(var(--r,0deg))}
 .pol::before{content:"";position:absolute;left:50%;top:-11px;width:86px;height:24px;transform:translateX(-50%) rotate(calc(var(--r,0deg) * -1.4));background:rgba(232,222,190,.78);box-shadow:0 1px 2px rgba(0,0,0,.18)}
 .pol img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#2a2622}
-.pol figcaption,.pol span{display:block;font-family:var(--display);color:#2b3350;font-size:20px;line-height:1.2;padding:10px 4px 16px;text-align:center}
+.pol figcaption,.pol span{display:block;text-shadow:none;font-family:var(--display);color:#2b3350;font-size:20px;line-height:1.2;padding:10px 4px 16px;text-align:center}
 .pol.last{width:min(320px,74vw)}
 html[lang=ja] .pol figcaption,html[lang=ja] .pol span{font-size:14px;font-weight:700;line-height:1.45}
 html[lang=en] .pol figcaption,html[lang=en] .pol span{font-size:21px}
@@ -377,6 +377,7 @@ html[lang=en] .pol figcaption,html[lang=en] .pol span{font-size:21px}
 .pol.off{cursor:default;opacity:.8}
 .endbtns{position:absolute;left:0;right:0;bottom:calc(18px + var(--safe-b));display:flex;justify-content:center;gap:8px;flex-wrap:wrap;opacity:0;animation:up .6s 3.2s forwards}
 .endbtns button{font-size:15px;padding:9px 16px;border:2px solid var(--paper);border-radius:999px;background:rgba(16,22,43,.6);color:var(--paper)}
+.endbtns button.hot{background:var(--lamp);color:var(--ink);border-color:var(--lamp)}
 .endbtns button:hover{background:var(--lamp);color:var(--ink);border-color:var(--lamp)}
 
 /* ---------- 모달: 메뉴, 지난 대사, 그림 보기 ---------- */
@@ -424,7 +425,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 .tile:disabled{cursor:default;color:var(--ink-soft)}
 .gh{font-family:var(--display);font-weight:400;font-size:30px;margin:18px 0 6px}
 .endgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.endtile{position:relative;border:2.5px solid var(--ink);border-radius:4px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
+.endtile{position:relative;color:inherit;text-decoration:none;border:2.5px solid var(--ink);border-radius:4px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
 .endtile img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .endtile .lock{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:44px;color:var(--ink-soft);background:repeating-linear-gradient(45deg,var(--paper-2) 0 8px,var(--paper) 8px 16px)}
 .endtile .cap{padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px}
@@ -492,7 +493,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
   .endbtns{bottom:calc(10px + var(--safe-b))}
   .montage img{width:min(72vw,118vh);top:48%}
   .toast{top:calc(12px + var(--safe-t))}
-  .book{top:42%;padding:28px 24px 22px}
+  .book{bottom:calc(3vh + var(--safe-b));padding:28px 24px 22px}
 }
 /* 주소창까지 보이는 작은 휴대폰 가로(667x320 안팎): 선택지 셋이 스크롤 없이 들어가게 */
 @media (orientation:landscape) and (max-height:360px){
@@ -514,7 +515,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
   <div class="veil"></div>
   <div class="inner">
     <h1><span data-i="title">우리 아빠</span></h1>
-    <p class="tagline" data-i="tagline">사랑받지 못한다고 믿었던 아빠와, 그 아빠를 세상에 그려 보인 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.</p>
+    <p class="tagline" data-i="tagline">사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.</p>
     <div class="menu">
       <button type="button" class="main" id="mContinue" hidden><span data-i="continue">이어하기</span><small id="mWhere"></small></button>
       <button type="button" class="main" id="mNew"><span data-i="newGame">처음부터</span><small id="mNewNote"></small></button>
@@ -570,6 +571,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
     <div class="polaroid"><img id="ePic" alt=""><span id="eName">우리 가족</span></div>
     <div class="rollwin"><div class="roll" id="roll"></div></div>
     <div class="endbtns">
+      <button type="button" id="eSide" class="hot"></button>
       <button type="button" id="eWays" data-i="ways">갈림길</button>
       <button type="button" id="eGal" data-i="gallery">갤러리</button>
       <button type="button" id="eNew" data-i="playAgain">처음부터 다시</button>
@@ -583,6 +585,9 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
   <h3 class="gh" data-i="endings">엔딩</h3>
   <p class="note" id="eCount"></p>
   <div class="endgrid" id="egrid"></div>
+  <h3 class="gh" id="sideTop" data-i="sideH">등을 본 사람들</h3>
+  <p class="note" data-i="sideNote">엔딩을 하나 볼 때마다, 그 길을 곁에서 지켜본 사람의 짧은 이야기가 열립니다.</p>
+  <div class="endgrid" id="sgrid"></div>
   <h3 class="gh" data-i="rollAlbum">앨범</h3>
   <p class="note" id="aCount"></p>
   <div class="agrid" id="agrid"></div>
@@ -598,19 +603,19 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 <div class="modal" id="menu" hidden>
   <div class="sheet" role="dialog" aria-labelledby="menuH">
     <h2 id="menuH" data-i="menuH">잠시 멈춤</h2>
-    <p class="where" data-game><span id="menuWhere"></span><span><span data-i="selfWorth">자존감</span> <span class="ticks" id="ticks"></span></span></p>
+    <p class="where" data-game><span id="menuWhere"></span><span data-main><span data-i="selfWorth">자존감</span> <span class="ticks" id="ticks"></span></span></p>
     <button type="button" class="resume" id="resume" data-game data-i="resume">이어서 보기</button>
     <div class="grid2" data-game>
-      <button type="button" class="tbtn" id="saveb"><span data-i="save">저장</span><small data-i="saveS">여섯 칸에 나누어 저장합니다</small></button>
-      <button type="button" class="tbtn" id="loadb"><span data-i="load">불러오기</span><small data-i="loadS">저장한 자리로 갑니다</small></button>
-      <button type="button" class="tbtn" id="waysb"><span data-i="ways">갈림길</span><small data-i="waysS">지나온 선택으로 돌아갑니다</small></button>
+      <button type="button" class="tbtn" id="saveb" data-main><span data-i="save">저장</span><small data-i="saveS">여섯 칸에 나누어 저장합니다</small></button>
+      <button type="button" class="tbtn" id="loadb" data-main><span data-i="load">불러오기</span><small data-i="loadS">저장한 자리로 갑니다</small></button>
+      <button type="button" class="tbtn" id="waysb" data-main><span data-i="ways">갈림길</span><small data-i="waysS">지나온 선택으로 돌아갑니다</small></button>
       <button type="button" class="tbtn" id="skipm"><span data-i="skip">읽은 대사 넘기기</span><small data-i="skipS">처음 보는 줄에서 멈춥니다</small></button>
       <button type="button" class="tbtn" id="auto" aria-pressed="false"><span data-i="auto">자동 넘김</span><small data-i="autoS">대사를 저절로 넘깁니다</small></button>
       <button type="button" class="tbtn" id="logbtn"><span data-i="log">지난 대사</span><small data-i="logS">지나온 대사 다시 읽기</small></button>
       <button type="button" class="tbtn" id="bareBtn"><span data-i="bare">그림만 보기</span><small data-i="bareS">대사창을 잠시 숨깁니다</small></button>
       <button type="button" class="tbtn" id="full"><span data-i="full">전체 화면</span><small data-i="fullS">화면을 가득 채웁니다</small></button>
     </div>
-    <label class="field" for="jump" data-game><span data-i="jump">장 이동</span><select id="jump"></select></label>
+    <label class="field" for="jump" data-game data-main><span data-i="jump">장 이동</span><select id="jump"></select></label>
     <div class="field"><span lang="ko">언어 · <span lang="en">Language</span> · <span lang="ja">言語</span></span><div class="seg" id="langSeg"><button type="button" class="pillbtn" data-l="ko" lang="ko">한국어</button><button type="button" class="pillbtn" data-l="en" lang="en">English</button><button type="button" class="pillbtn" data-l="ja" lang="ja">日本語</button></div></div>
     <div class="grid2">
       <button type="button" class="tbtn" id="snd" aria-pressed="true"><span>소리 켜짐</span><small id="sndNow" data-i="sndS">배경음과 효과음</small></button>
@@ -699,10 +704,15 @@ function applyFlags(fl){ st.f = st.f||{}; (fl||[]).forEach(([k,op,v])=>{ st.f[k]
 const ENDS = {
   A:{t:"우리 가족", img:"wed", fx:"petal", bgm:"spring", got:"고백했고, 딸에게도 끝까지 솔직했던 길.", hint:"사랑에도 딸에게도, 한 걸음씩 더 다가가 보세요."},
   B:{t:"두 사람의 봄", img:"wed_call", fx:"petal", bgm:"spring", got:"사랑에는 용기를 냈지만, 딸과는 괜찮은 사진만 주고받은 길.", hint:"용기는 냈는데, 누군가의 ‘괜찮아’ 뒤를 묻지 않았다면."},
-  C:{t:"우리 둘", img:"exhibition", fx:"motes", bgm:"kyoto", got:"끝내 말하지 못했지만, 딸에게만은 솔직했던 길.", hint:"강가에서 말을 삼켜도, 딸에게만은 솔직했다면."},
+  C:{t:"우리 둘", img:"exhibition", fx:"motes", bgm:"kyoto", got:"강가의 말은 닿지 못했지만, 딸에게만은 솔직했던 길.", hint:"강가에서 말을 삼켜도, 딸에게만은 솔직했다면."},
   D:{t:"착한 아저씨", img:"lonely", fx:"sleet", bgm:"rain", got:"누구에게도 다가가지 못하고, 누구에게도 털어놓지 못한 길.", hint:"우산이 늘 하나뿐인 사람의 겨울."},
 };
 let endsSeen = new Set(load(ENDK, []));
+/* 뒷이야기 '등을 본 사람들': 엔딩마다 하나씩 열리는 짧은 이야기(대본의 #side). 본편의 저장·점수·장 기록은 건드리지 않습니다 */
+const SIDES = {}; S.forEach((n,k)=>{ if(n && n.sx) SIDES[n.sx] = k; });
+const SIDEPIC = {A:"bg_book_ribbon", B:"bg_wed_call_chair", C:"bg_yard_nap", D:"bg_lonely"};
+let side = "", sideBack = false;
+const keep = () => { if(!side) store(SAVE, pack(st)); };
 let maxCh = Number(load(MAXK, 1)) || 1;
 // 엔딩을 가르는 문턱: 대본의 ?go/?if 조건(h>=, r>=)에서 가장 큰 값을 읽습니다
 const NEED = {h:0, r:0};
@@ -728,6 +738,7 @@ const KEY = new Map();
 (function walk(seq, ch){ seq.forEach(n=>{
   if(Array.isArray(n)){ KEY.set(n, hash(ch+"|"+n[0]+"|"+n[1])); return; }
   if(!n || typeof n!=="object") return;
+  if(n.sx){ ch = "s"+n.sx; KEY.set(n, hash("sx|"+n.sx)); }
   if(n.ch!==undefined){ ch = n.ch; KEY.set(n, hash("ch|"+n.t.replace(/^\S+\s+/, ""))); }
   if(n.c){ KEY.set(n, hash(ch+"|?|"+(n.q||"")+n.c.map(o=>o.t).join("|"))); n.c.forEach(o=>{ KEY.set(o, hash(ch+"|>|"+o.t)); walk(o.r, ch); }); }
   if(n.cnd){ KEY.set(n, hash(ch+"|if|"+JSON.stringify(n.a[0]||n.b[0]||""))); walk(n.a, ch); walk(n.b, ch); }
@@ -781,7 +792,7 @@ const REFS = [];
 (function walk(seq){ seq.forEach(n=>{
   if(Array.isArray(n)){ REFS.push([n,1,n[1]]); return; }
   if(!n || typeof n!=="object") return;
-  if(n.ch!==undefined && n.t!==undefined) REFS.push([n,"t",n.t]);
+  if((n.ch!==undefined || n.sx) && n.t!==undefined) REFS.push([n,"t",n.t]);
   if(n.c){ if(n.q!==undefined) REFS.push([n,"q",n.q]); n.c.forEach(o=>{ REFS.push([o,"t",o.t]); walk(o.r); }); }
   if(n.cnd){ walk(n.a); walk(n.b); }
   if(n.iff) walk(n.iff);
@@ -841,7 +852,7 @@ function setLang(l, redraw){
   if(view==="title") drawTitle();
   if(view==="gallery") drawGallery();
   if(view==="play"){
-    if(endOn){ const n = cur(), id = n && ENDS[n.end] ? n.end : "A"; $("eName").textContent = ENDS[id].t; $("ePic").alt = ENDS[id].t; $("roll").innerHTML = buildRoll(id); }
+    if(endOn){ const n = cur(), id = n && ENDS[n.end] ? n.end : "A"; $("eName").textContent = ENDS[id].t; $("ePic").alt = ENDS[id].t; sideBtn(id); $("roll").innerHTML = buildRoll(id); }
     else render();
   }
   if(!$("menu").hidden) drawMenu();
@@ -956,7 +967,7 @@ function setBgm(id){
   else bgmTo(t.file);
 }
 /* 장소 소리(파도, 매미, 강물, 사무실…): 같은 파일 두 개를 1.6초 겹쳐 이어서 이음매가 들리지 않게 돕니다 */
-const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42};
+const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46};
 let place = null, placeId = "";
 function placeTick(){
   const p = place; if(!p) return;
@@ -1126,16 +1137,19 @@ function showLoc(name){
 }
 // @=표정 / @+컷: 장면이 바뀐 뒤 가장 가까운 표식이 지금 그림을 정합니다.
 // @= 는 표정만 바뀐 그림(카메라 이어받음), @+ 는 같은 장면의 다른 컷(새 카메라).
-function bgVarNode(){ for(let k=st.i;k>=0;k--){ const n = S[k]; if(!n) continue; if(n.v!==undefined) return n; if(n.bg) return null; } return null; }
+function bgVarNode(){ if(S[st.i] && S[st.i].sx) return null; for(let k=st.i;k>=0;k--){ const n = S[k]; if(!n) continue; if(n.v!==undefined) return n; if(n.bg) return null; } return null; }
 /* 장면 지시(대본의 !! 줄). 다음 장면으로 바뀌거나 새 지시가 나올 때까지 이어지는 것:
    focus N(세로 화면 초점을 가로 N%에 고정, 그림이 바뀔 때까지) · tone dark(암전) memory(회상) light(되돌림) · quiet(음악이 멎음) · music 곡 · push(천천히 다가감)
    그 자리에서 한 번: hold 밀리초(그림만 보며 숨 고르기) · montage 장면,장면…(지난 장면이 흘러감) */
 function stage(){
   const o = {tone:"", music:"", push:false};
-  for(let k=st.i, tn=false, mu=false, pu=false; k>=0; k--){
+  if(S[st.i] && S[st.i].sx){ const m = S.slice(st.i, st.i+6).find(n=>n && n.sd==="music"); if(m) o.music = m.a; return o; }
+  for(let k=st.i, tn=false, mu=false, pu=false, past=false; k>=0; k--){
     const n = S[k]; if(!n) continue;
-    if(n.bg) break;
+    if(n.sx) break;
+    if(n.bg){ if(!side) break; past = true; continue; }   // 뒷이야기는 장면이 짧아 음악 지시만은 다음 장면까지 이어 갑니다
     if(!n.sd) continue;
+    if(past){ if(!mu && n.sd==="music"){ o.music = n.a; mu = true; } continue; }
     if(!tn && ["dark","memory","light"].includes(n.sd)){ o.tone = n.sd==="light" ? "" : n.sd; tn = true; }
     if(!mu && (n.sd==="quiet" || n.sd==="music")){ o.music = n.sd==="quiet" ? "-" : n.a; mu = true; }
     if(!pu && (n.sd==="push" || n.sd==="pull")){ o.push = n.sd==="push"; pu = true; }
@@ -1160,7 +1174,7 @@ function setScene(node){
   if(key!==curBg){
     curBg = key; curVar = src; showScene(src); setMood(""); $("burst").textContent = "";
     const nd = cur();
-    if(node.nl) $("loc").classList.remove("show"); else if(cardOn || (nd && nd.ch)) pendingLoc = b.name; else showLoc(b.name);
+    if(node.nl) $("loc").classList.remove("show"); else if(cardOn || (nd && (nd.ch || nd.sx))) pendingLoc = b.name; else showLoc(b.name);
     if(!seen.has(key)){ seen.add(key); store(SEEN, [...seen]); }
     sfx((SCENE_AUDIO[key] || ["warm",""])[1]);
   }
@@ -1172,6 +1186,7 @@ function setScene(node){
 
 /* 대사 */
 function bgNode(){
+  if(S[st.i] && S[st.i].sx) return S.find((n,k)=>k>st.i && n && n.bg);   // 뒷이야기 카드 뒤에는 첫 장면을 깝니다
   let k = st.i; while(k>=0 && !(S[k] && S[k].bg)) k--;
   if(st.obg && st.obg.at > k) return st.obg;
   st.obg = null; return S[Math.max(0,k)];
@@ -1196,18 +1211,19 @@ function render(){
   setScene(bgNode());
   ahead();
   const node = cur();
-  store(SAVE, pack(st));
+  keep();
   clearChoices(); clearTimeout(skipT); clearTimeout(beatT); beatOn = false; $("montage").hidden = true;
   if(node && node.sd) return node.sd==="hold" ? showBeat(node) : showMontage(node);
   known = wasRead(node) || !!(node && node.iff && node.iff.some(wasRead)); $("skipb").hidden = !(known || skip);
   if(skip && node && (node.c || node.end)) stopSkip("");
-  else if(skip && !known && !(node && node.ch)) stopSkip(U("skipEnd"));
+  else if(skip && !known && !(node && (node.ch || node.sx))) stopSkip(U("skipEnd"));
   markRead(node); keepHist();
   if(!(Array.isArray(node) && node[0]==="책")) hideBook();
   if(Array.isArray(node)) return say(node);
-  if(node.ch) return showCard(node);
+  if(node.ch || node.sx) return showCard(node);
   if(node.iff){ const l = proud() ? node.iff[0] : node.iff[1]; markRead(l); return say(l); }
   if(node.c) return showChoices(node);
+  if(node.end==="-"){ sideBack = true; $("box").classList.add("hid"); hideFace(); location.hash = "#gallery"; return; }
   if(node.end) return showEnding(node.end);
 }
 function say(n){
@@ -1420,34 +1436,40 @@ function hideBook(){ $("book").hidden = true; }
 const AGE = {1:"서윤 7세 · 아빠 34세",2:"초등학교 1~3학년",3:"초등학교 4~5학년",4:"초등학교 6학년",5:"중학교",6:"고등학교",7:"서윤 19세 · 수험의 겨울",8:"서윤 20세 · 아빠 47세",9:"혼자 남은 일 년",10:"이듬해 봄 · 아빠 48세",11:"그해 늦여름",12:"그해 늦가을",13:"그해 초겨울",14:"그해 십이월",15:"이듬해 봄, 교토 · 아빠 49세",16:"교토의 닷새",17:"그 뒤로"};
 function showCard(node){
   cardOn = true; $("box").classList.add("hid"); hideFace(); hideBook(); setMood("");
-  const m = node.t.split(/\s{2,}/), c = $("chcard");
-  $("cardNo").textContent = m[0].replace(/(\d+)/," $1 ").replace(/\s+/g," ").trim() + "  /  " + NCH;
+  const m = node.sx ? [U("sideH"), node.t] : node.t.split(/\s{2,}/), c = $("chcard");
+  $("cardNo").textContent = m[0].replace(/(\d+)/," $1 ").replace(/\s+/g," ").trim() + (node.sx ? "" : "  /  " + NCH);
   let n = 0;
   const words = L==="ja" ? [...(m[1]||"")] : (m[1]||"").split(" ");   // 일본어는 띄어쓰기가 없어 글자마다 줄을 바꿀 수 있게
   $("cardT").innerHTML = words.map(w=>'<span class="w">'+[...w].map(ch=>'<span style="animation-delay:'+(0.2+(n++)*(L==="en"?0.045:0.07)).toFixed(2)+'s">'+esc(ch)+'</span>').join("")+'</span>').join(L==="ja" ? "" : " ");
-  $("cardAge").textContent = ageOf(node.ch);
+  $("cardAge").textContent = node.sx ? U("side"+node.sx) : ageOf(node.ch);
+  if(node.ch){
   if(node.ch>maxCh){ maxCh = node.ch; store(MAXK, maxCh); }
   st.cs[node.ch] = {score:st.score||0, f:Object.assign({}, st.f)}; store(SAVE, pack(st));
   const chs = load(CHSK, {}); chs[node.ch] = st.cs[node.ch]; store(CHSK, chs);
   setTimeout(()=>preload(node.ch), 600);
-  c.classList.remove("out"); c.hidden = false;
-  remember("", node.t); once("ch"+node.ch, "chapter");
+  }
+  clearTimeout(cardOut); c.classList.remove("out"); c.hidden = false;
+  remember("", node.t); once("ch"+(node.ch || node.sx), "chapter");
   full = ""; typing = false; clearTimeout(autoT);
   if(skip) skipT = setTimeout(()=>{ if(skip) advance(); }, 700);
   else if(auto && !away) autoT = setTimeout(()=>{ if(auto && !away) advance(); }, 3200);
 }
+let cardOut = 0;
 function hideCard(){
   cardOn = false; const c = $("chcard"); c.classList.add("out");
-  setTimeout(()=>{ c.hidden = true; c.classList.remove("out"); }, reduce?0:480);
+  clearTimeout(cardOut); cardOut = setTimeout(()=>{ c.hidden = true; c.classList.remove("out"); }, reduce?0:480);
   if(pendingLoc){ showLoc(pendingLoc); pendingLoc = ""; }
 }
 
+/* 선택지 앞의 정우 얼굴: 그 장면에서 마지막으로 지은 표정을 조금 가라앉혀 이어받습니다 */
+const CALM = {l:"s", sur:"thk", pan:"emb", cry:"sad", ang:"ser"};
+function askFace(){ for(let k=st.i-1; k>=0; k--){ const n = S[k]; if(!n) continue; if(n.bg || n.ch) break; if(Array.isArray(n) && n[0]==="정우"){ const e = n[3]||"n"; return CALM[e] || e; } } return "n"; }
 /* 선택지 */
 function showChoices(node){
   const last = st.ck[st.ck.length-1];
-  if(!last || last.i!==st.i){ st.ck.push({i:st.i, k:KEY.get(node), score:st.score||0, f:Object.assign({}, st.f), obg:st.obg, p:null}); store(SAVE, pack(st)); }
+  if(!last || last.i!==st.i){ st.ck.push({i:st.i, k:KEY.get(node), score:st.score||0, f:Object.assign({}, st.f), obg:st.obg, p:null}); keep(); }
   const box = $("box"); box.className = "box hasface";
-  $("who").textContent = NAME("정우") + " · " + U("choice"); $("text").className = "text"; setFace("정우", "n");
+  $("who").textContent = NAME("정우") + " · " + U("choice"); $("text").className = "text"; setFace("정우", askFace());
   typeInto($("text"), node.q || U("q"));
   const wrap = $("choices"); wrap.innerHTML = ""; delete wrap.dataset.lock;
   node.c.forEach((o,i)=>{
@@ -1498,12 +1520,14 @@ function buildRoll(id){
     (others.length ? '<div class="k">'+esc(U("notYet"))+'</div>' + others.map(k=>'<div class="hint">'+esc(ENDS[k].hint)+'</div>').join("") : '<div class="k">　</div><div class="v">'+esc(U("rollAll"))+'</div>') +
     '<div class="k">　</div><h3 style="font-size:36px">'+esc(U("rollThanks"))+'</h3><div class="v">'+esc(U("rollLast"))+'</div>';
 }
+function sideBtn(id){ const b = $("eSide"), k = SIDES[id]; b.hidden = k===undefined; if(k!==undefined){ b.dataset.x = id; b.textContent = U("sideGo") + " · " + S[k].t; } }
 function showEnding(id){
   id = ENDS[id] ? id : "A"; const E = ENDS[id];
   endOn = true; stopSkip(); setPlace(""); clearTimeout(autoT); $("box").classList.add("hid"); hideFace(); hideBook(); ambStop(); setMood("");
   endsSeen.add(id); store(ENDK, [...endsSeen]);
   const img = IMG("images/bg_" + E.img + ".jpg");
   $("eBg").src = img; $("ePic").src = img; $("ePic").alt = E.t; $("eName").textContent = E.t; $("eTag").textContent = "ENDING " + id;
+  sideBtn(id);
   $("roll").innerHTML = buildRoll(id);
   const r = $("roll"); r.style.animation = "none"; r.classList.remove("paused"); void r.offsetWidth; r.style.animation = "";
   // 사진이 들어가 길어진 만큼 천천히: 초당 40px 안팎
@@ -1536,6 +1560,7 @@ function drawTitle(){
 function drawMenu(){
   const inGame = view==="play";
   document.querySelectorAll("#menu [data-game]").forEach(el=>el.hidden = !inGame);
+  document.querySelectorAll("#menu [data-main]").forEach(el=>el.hidden = !inGame || !!side);
   $("auto").setAttribute("aria-pressed", String(auto));
   $("snd").setAttribute("aria-pressed", String(conf.sound)); $("snd").firstChild.textContent = conf.sound ? U("sndOn") : U("sndOff");
   $("emoBtn").setAttribute("aria-pressed", String(conf.emo));
@@ -1543,7 +1568,7 @@ function drawMenu(){
   document.querySelectorAll("#speedSeg button").forEach(b=>b.setAttribute("aria-pressed", String(Number(b.dataset.s)===conf.speed)));
   $("volB").value = conf.volB; $("volS").value = conf.volS;
   if(inGame){
-    const c = lookBack("ch"); $("menuWhere").textContent = (c ? c.t.replace(/\s{2,}/," · ") : "") + (curBg ? " · " + BG[curBg].name : "");
+    const c = lookBack("ch"); $("menuWhere").textContent = (side ? U("sideH")+" · "+S[SIDES[side]].t : c ? c.t.replace(/\s{2,}/," · ") : "") + (curBg ? " · " + BG[curBg].name : "");
     let t = ""; for(let k=0;k<10;k++) t += '<i class="'+(k<heart()?"on":"")+'"></i>'; $("ticks").innerHTML = t;
     $("ticks").setAttribute("aria-label",U("selfWorth")+" "+heart()+" / 10");
     [...$("jump").options].forEach(o=>{ const n = Number(o.value); o.disabled = n>maxCh; if(!o.dataset.t) o.dataset.t = o.textContent; o.textContent = o.dataset.t + (n>maxCh ? U("locked") : ""); });
@@ -1600,6 +1625,9 @@ function drawGallery(){
   $("egrid").innerHTML = Object.keys(ENDS).map(k=>{ const E = ENDS[k], on = endsSeen.has(k);
     return (on ? '<button type="button" class="endtile tile" data-k="'+E.img+'">' : '<div class="endtile">') + (on ? '<img src="'+IMG("images/bg_"+E.img+".jpg")+'" alt="" loading="lazy">' : '<div class="lock">?</div>') +
       '<span class="lt">'+esc(U("endN", k))+'</span><span class="cap"><b>'+(on ? esc(E.t) : esc(U("notYet")))+'</b><small>'+esc(on ? E.got : E.hint)+'</small></span>' + (on ? '</button>' : '</div>'); }).join("");
+  $("sgrid").innerHTML = Object.keys(SIDES).map(k=>{ const on = endsSeen.has(k);
+    return (on ? '<a class="endtile tile" href="#side-'+k+'">' : '<div class="endtile">') + (on ? '<img src="'+PIC("images/anim/"+SIDEPIC[k]+".jpg")+'" alt="" loading="lazy">' : '<div class="lock">?</div>') +
+      '<span class="cap"><b>'+esc(on ? S[SIDES[k]].t : U("unseen2"))+'</b><small>'+esc(on ? U("side"+k) : U("sideLock", k))+'</small></span>' + (on ? '</a>' : '</div>'); }).join("");
   const ph = [...PHOTOS, ...Object.keys(ENDS).map(k=>"end"+k)], got = k => k.startsWith("end") ? endsSeen.has(k.slice(3)) : endsSeen.size>0;
   $("aCount").textContent = U("aCount", ph.filter(got).length, ph.length);
   $("agrid").innerHTML = ph.map((k,i) => got(k)
@@ -1688,6 +1716,7 @@ $("mNew").onclick = () => {
   st = fresh(); store(SAVE, pack(st)); location.hash = "#play";
 };
 $("mSet").onclick = openMenu;
+$("eSide").onclick = e => { location.hash = "#side-" + e.currentTarget.dataset.x; };
 $("eGal").onclick = () => { location.hash = "#gallery"; };
 $("eNew").onclick = () => { restart(); };
 $("eTitle").onclick = () => { location.hash = "#title"; };
@@ -1702,13 +1731,15 @@ $("agrid").addEventListener("click", e => { const b = e.target.closest("[data-p]
 function route(){
   const h = location.hash.slice(1);
   const was = view;
-  view = ["play","gallery"].includes(h) ? h : "title";
+  const sd = /^side-(\w)$/.exec(h); side = sd && SIDES[sd[1]]!==undefined && endsSeen.has(sd[1]) ? sd[1] : "";
+  view = side ? "play" : ["play","gallery"].includes(h) ? h : "title";
   $("title").hidden = view!=="title"; $("game").hidden = view!=="play"; $("gallery").hidden = view!=="gallery";
   $("menu").hidden = true; $("logm").hidden = true; $("viewer").hidden = true; $("slots").hidden = true; $("ways").hidden = true; clearTimeout(beatT); beatOn = false;
   clearTimeout(autoT); clearInterval(timer); typing = false;
   if(view==="play"){
     const s = load(SAVE, null);
-    if(s && typeof s.i==="number" && S[s.i]) st = unpack(s);
+    if(side){ st = fresh(); st.i = SIDES[side]; }
+    else if(s && typeof s.i==="number" && S[s.i]) st = unpack(s);
     hist = []; skip = false; curMusic = ""; badge(); sizeUp(); $("backb").disabled = true;
     curBg = ""; curVar = ""; curFx = ""; setMood(""); faceWho = ""; faceSrc = ""; cardOn = false; endOn = false; lastSfxKey = ""; setBare(false);
     $("chcard").hidden = true; $("ending").hidden = true; efx.stop();
@@ -1717,6 +1748,8 @@ function route(){
   if(view==="title"){ drawTitle(); requestAnimationFrame(()=>tfx.set("motes")); } else tfx.stop();
   if(view==="gallery") drawGallery();
   if(view!=="play" && was==="play") scrollTo(0,0);
+  if(view==="gallery" && sideBack) $("sideTop").scrollIntoView({block:"start"});
+  sideBack = false;
 }
 addEventListener("hashchange", route);
 
@@ -1729,6 +1762,7 @@ function preload(ch){
     if(Array.isArray(x)){ if(c>=ch && c<=ch+1 && FACE[x[0]]) list.push(IMG("images/face_"+FACE[x[0]](c)+"_"+(x[3]||"n")+".webp")); return; }
     if(!x) return;
     if(x.ch) c = x.ch;
+    if(x.sx) c = 99;
     if(x.bg && BG[x.bg]){ key = x.bg; if(c>=ch && c<=ch+1) list.push(BG[x.bg].img); }
     if(x.v && key && c>=ch && c<=ch+1) list.push(bgSrc(key, x.v));
     if(x.c) x.c.forEach(o=>o.r.forEach(one));
@@ -1748,7 +1782,7 @@ function start(saved){
     setTimeout(preload, 1200);
   });
 }
-window.claude?.hot?.snapshot?.(()=>st);
+window.claude?.hot?.snapshot?.(()=>side ? load(SAVE, {}) : st);
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 </script>
 </body>

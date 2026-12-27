@@ -3,9 +3,9 @@ import json
 
 UI = {
  'title':      ['우리 아빠', 'My Dad', 'うちのパパ'],
- 'tagline':    ['사랑받지 못한다고 믿었던 아빠와, 그 아빠를 세상에 그려 보인 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.',
-                'A father who believed he couldn’t be loved, and the daughter who drew him for the whole world to see. 17 chapters, four endings shaped by the paths you choose.',
-                '愛されないと信じていたパパと、そのパパを世界に描いてみせた娘の物語。全17章、選んだ道によってエンディングは四つ。'],
+ 'tagline':    ['사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.',
+                'A father who believes he can’t be loved, and the daughter who spent years watching his back. 17 chapters, four endings shaped by the paths you choose.',
+                '自分は愛されないと信じているパパと、その背中をずっと見つめてきた娘の物語。全17章、選んだ道によってエンディングは四つ。'],
  'continue':   ['이어하기', 'Continue', 'つづきから'],
  'newGame':    ['처음부터', 'New Game', 'はじめから'],
  'newNote':    ['한 번 더 누르면 저장을 지우고 시작', 'Tap again to erase your save and start over', 'もう一度押すとセーブを消してはじめから'],
@@ -107,6 +107,15 @@ UI = {
  'ph_endC':    ['우리 둘 · 가모가와, 어묵 두 컵', 'The Two of Us · Kamo River, two cups of fish cakes', 'わたしたちふたり・鴨川、おでん二つ'],
  'ph_endD':    ['책갈피 두 장 · 아직 늦지 않았을까', 'Two bookmarks · Is it too late?', 'しおり二枚・まだ間に合うだろうか'],
  'gCount':     ['이야기에서 본 장면이 여기에 모입니다. {0} / {1}', 'Scenes you’ve seen in the story gather here. {0} / {1}', '物語で見たシーンがここに集まります。{0} / {1}'],
+ 'sideH':      ['등을 본 사람들', 'The Ones Who Saw His Back', '背中を見ていた人たち'],
+ 'sideNote':   ['엔딩을 하나 볼 때마다, 그 길을 곁에서 지켜본 사람의 짧은 이야기가 열립니다.', 'Each ending opens a short story told by someone who was watching from close by.', 'エンディングをひとつ見るたびに、その道をそばで見ていた人の短い物語が開きます。'],
+ 'sideGo':     ['뒷이야기', 'After story', 'アフターストーリー'],
+ 'sideLock':   ['엔딩 {0}을 보면 열립니다', 'Opens after Ending {0}', 'エンディング{0}を見ると開きます'],
+ 'unseen2':    ['아직 듣지 못한 이야기', 'Not heard yet', 'まだ聞いていない話'],
+ 'sideA':      ['지수의 이야기', 'Jisoo’s story', 'ジスの話'],
+ 'sideB':      ['서윤의 이야기', 'Seoyun’s story', 'ソユンの話'],
+ 'sideC':      ['아버지의 이야기', 'Father’s story', '父の話'],
+ 'sideD':      ['정류장에서 만난 아이의 이야기', 'The story of the kid at the bus stop', 'バス停で会った子の話'],
  'endN':       ['엔딩 {0}', 'Ending {0}', 'エンディング {0}'],
  'notYet':     ['아직 걷지 않은 길', 'A path not yet taken', 'まだ歩いていない道'],
  'unseen':     ['아직 보지 못한 장면', 'Not seen yet', 'まだ見ていないシーン'],
@@ -115,7 +124,7 @@ UI = {
  'rollArt':    ['그림', 'Art', '絵'],
  'rollArtV':   ['생성형 AI VARCO(NC AI)로 생성', 'Generated with VARCO (NC AI), a generative AI tool', '生成AI VARCO（NC AI）で生成'],
  'rollSound':  ['소리', 'Sound', '音'],
- 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 세 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리는 브라우저에서 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · three tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain synthesized in the browser', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽3曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音はブラウザで合成'],
+ 'rollSoundV': ['음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리는 브라우저에서 합성', 'Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain synthesized in the browser', '音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音はブラウザで合成'],
  'rollTrans':  ['', 'Translation', '翻訳'],
  'rollTransV': ['', 'English translation by Claude', '日本語訳 Claude'],
  'rollJourney':['이번 여정', 'This Journey', '今回の旅'],
@@ -137,7 +146,7 @@ NAMES = {
  '지호 엄마': ['Jiho’s Mom', 'ジホのママ'], '친구': ['Friend', '友達'], '소개팅 상대': ['Blind Date', '紹介相手'],
  '지훈': ['Jihun', 'ジフン'], '지호': ['Jiho', 'ジホ'], '점원': ['Clerk', '店員'], '경비 아저씨': ['Security Guard', '警備員さん'],
  '빵집 할아버지': ['Old Baker', 'パン屋のおじいさん'], '단골 할아버지': ['Old Regular', '常連のおじいさん'],
- '아이': ['Child', '子ども'], '남자': ['Man', '男'], '할아버지': ['Old Man', 'おじいさん'],
+ '아이': ['Kid', 'あの子'], '남자': ['Man', '男'], '할아버지': ['Old Man', 'おじいさん'],
 }
 
 BGN = {
@@ -291,7 +300,7 @@ ENDS = {
        'got': ['The path where you found courage in love, but traded only okay-looking photos with your daughter.', '恋には勇気を出したけれど、娘とは大丈夫な写真だけをやりとりした道。'],
        'hint': ['What if you found courage, but never asked what lay behind someone’s “I’m fine”?', '勇気は出したのに、誰かの「大丈夫」の裏を聞かなかったら。']},
  'C': {'t': ['The Two of Us', 'わたしたちふたり'],
-       'got': ['The path where you never said it, but were honest with your daughter, at least.', '最後まで言えなかったけれど、娘にだけは正直だった道。'],
+       'got': ['The path where the words by the river never landed, but you were honest with your daughter, at least.', '川べりの言葉は届かなかったけれど、娘にだけは正直だった道。'],
        'hint': ['What if you swallowed your words by the river, but stayed honest with your daughter?', '川べりで言葉を飲みこんでも、娘にだけは正直だったら。']},
  'D': {'t': ['A Nice Guy', 'いい人のおじさん'],
        'got': ['The path where you couldn’t get close to anyone, or open up to anyone.', '誰にも近づけず、誰にも打ち明けられなかった道。'],
@@ -302,6 +311,7 @@ BGMN = {
  'rain': ['Rainy Kitchen', '雨の台所'], 'warm': ['Afternoon on the Porch', '縁側の午後'], 'farewell': ['Bound for Kansai', '関西行き'],
  'reveal': ['My Dad', 'うちのパパ'], 'spring': ['Spring Days', '春の日'], 'child': ['Little Hands', '小さな手'],
  'tender': ['Outside the Door', 'ドアの前で'], 'alone': ['Table for One', '一人前'], 'comic': ['Three Strands of LAN Cable', 'LANケーブル三本'],
+ 'river': ["A Hand’s Width", '手のひら一つ分'], 'morning': ['Breakfast for Two', '二人分の朝ごはん'],
  'jisoo': ['Comma Books', '本屋コンマ'], 'kyoto': ['Spring on the Kamo', '鴨川の春'],
 }
 

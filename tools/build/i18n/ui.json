@@ -10,6 +10,8 @@
    "tender": "Outside the Door",
    "alone": "Table for One",
    "comic": "Three Strands of LAN Cable",
+   "river": "A Hand’s Width",
+   "morning": "Breakfast for Two",
    "jisoo": "Comma Books",
    "kyoto": "Spring on the Kamo"
   },
@@ -23,6 +25,8 @@
    "tender": "ドアの前で",
    "alone": "一人前",
    "comic": "LANケーブル三本",
+   "river": "手のひら一つ分",
+   "morning": "二人分の朝ごはん",
    "jisoo": "本屋コンマ",
    "kyoto": "鴨川の春"
   }
@@ -30,7 +34,7 @@
  "UI": {
   "ko": {
    "title": "우리 아빠",
-   "tagline": "사랑받지 못한다고 믿었던 아빠와, 그 아빠를 세상에 그려 보인 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.",
+   "tagline": "사랑받지 못한다고 믿는 아빠와, 그 등을 오래 지켜본 딸의 이야기. 전 17장, 고른 길에 따라 엔딩 넷.",
    "continue": "이어하기",
    "newGame": "처음부터",
    "newNote": "한 번 더 누르면 저장을 지우고 시작",
@@ -130,6 +134,15 @@
    "ph_endC": "우리 둘 · 가모가와, 어묵 두 컵",
    "ph_endD": "책갈피 두 장 · 아직 늦지 않았을까",
    "gCount": "이야기에서 본 장면이 여기에 모입니다. {0} / {1}",
+   "sideH": "등을 본 사람들",
+   "sideNote": "엔딩을 하나 볼 때마다, 그 길을 곁에서 지켜본 사람의 짧은 이야기가 열립니다.",
+   "sideGo": "뒷이야기",
+   "sideLock": "엔딩 {0}을 보면 열립니다",
+   "unseen2": "아직 듣지 못한 이야기",
+   "sideA": "지수의 이야기",
+   "sideB": "서윤의 이야기",
+   "sideC": "아버지의 이야기",
+   "sideD": "정류장에서 만난 아이의 이야기",
    "endN": "엔딩 {0}",
    "notYet": "아직 걷지 않은 길",
    "unseen": "아직 보지 못한 장면",
@@ -138,7 +151,7 @@
    "rollArt": "그림",
    "rollArtV": "생성형 AI VARCO(NC AI)로 생성",
    "rollSound": "소리",
-   "rollSoundV": "음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 세 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리는 브라우저에서 합성",
+   "rollSoundV": "음악 여덟 곡과 효과음은 ElevenLabs와 함께 만들었습니다 (Created in collaboration with ElevenLabs) · 음악 다섯 곡과 장소 소리, 효과음은 VARCO Sound(NC AI)로 생성 · 빗소리는 브라우저에서 합성",
    "rollTrans": "",
    "rollTransV": "",
    "rollJourney": "이번 여정",
@@ -152,7 +165,7 @@
   },
   "en": {
    "title": "My Dad",
-   "tagline": "A father who believed he couldn’t be loved, and the daughter who drew him for the whole world to see. 17 chapters, four endings shaped by the paths you choose.",
+   "tagline": "A father who believes he can’t be loved, and the daughter who spent years watching his back. 17 chapters, four endings shaped by the paths you choose.",
    "continue": "Continue",
    "newGame": "New Game",
    "newNote": "Tap again to erase your save and start over",
@@ -252,6 +265,15 @@
    "ph_endC": "The Two of Us · Kamo River, two cups of fish cakes",
    "ph_endD": "Two bookmarks · Is it too late?",
    "gCount": "Scenes you’ve seen in the story gather here. {0} / {1}",
+   "sideH": "The Ones Who Saw His Back",
+   "sideNote": "Each ending opens a short story told by someone who was watching from close by.",
+   "sideGo": "After story",
+   "sideLock": "Opens after Ending {0}",
+   "unseen2": "Not heard yet",
+   "sideA": "Jisoo’s story",
+   "sideB": "Seoyun’s story",
+   "sideC": "Father’s story",
+   "sideD": "The story of the kid at the bus stop",
    "endN": "Ending {0}",
    "notYet": "A path not yet taken",
    "unseen": "Not seen yet",
@@ -260,7 +282,7 @@
    "rollArt": "Art",
    "rollArtV": "Generated with VARCO (NC AI), a generative AI tool",
    "rollSound": "Sound",
-   "rollSoundV": "Eight tracks and sound effects created in collaboration with ElevenLabs · three tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain synthesized in the browser",
+   "rollSoundV": "Eight tracks and sound effects created in collaboration with ElevenLabs · five tracks, place ambience and sound effects generated with VARCO Sound (NC AI) · rain synthesized in the browser",
    "rollTrans": "Translation",
    "rollTransV": "English translation by Claude",
    "rollJourney": "This Journey",
@@ -274,7 +296,7 @@
   },
   "ja": {
    "title": "うちのパパ",
-   "tagline": "愛されないと信じていたパパと、そのパパを世界に描いてみせた娘の物語。全17章、選んだ道によってエンディングは四つ。",
+   "tagline": "自分は愛されないと信じているパパと、その背中をずっと見つめてきた娘の物語。全17章、選んだ道によってエンディングは四つ。",
    "continue": "つづきから",
    "newGame": "はじめから",
    "newNote": "もう一度押すとセーブを消してはじめから",
@@ -374,6 +396,15 @@
    "ph_endC": "わたしたちふたり・鴨川、おでん二つ",
    "ph_endD": "しおり二枚・まだ間に合うだろうか",
    "gCount": "物語で見たシーンがここに集まります。{0} / {1}",
+   "sideH": "背中を見ていた人たち",
+   "sideNote": "エンディングをひとつ見るたびに、その道をそばで見ていた人の短い物語が開きます。",
+   "sideGo": "アフターストーリー",
+   "sideLock": "エンディング{0}を見ると開きます",
+   "unseen2": "まだ聞いていない話",
+   "sideA": "ジスの話",
+   "sideB": "ソユンの話",
+   "sideC": "父の話",
+   "sideD": "バス停で会った子の話",
    "endN": "エンディング {0}",
    "notYet": "まだ歩いていない道",
    "unseen": "まだ見ていないシーン",
@@ -382,7 +413,7 @@
    "rollArt": "絵",
    "rollArtV": "生成AI VARCO（NC AI）で生成",
    "rollSound": "音",
-   "rollSoundV": "音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽3曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音はブラウザで合成",
+   "rollSoundV": "音楽8曲と効果音は ElevenLabs と共に制作（Created in collaboration with ElevenLabs）・音楽5曲と環境音、効果音は VARCO Sound（NC AI）で生成・雨音はブラウザで合成",
    "rollTrans": "翻訳",
    "rollTransV": "日本語訳 Claude",
    "rollJourney": "今回の旅",
@@ -420,7 +451,7 @@
    "경비 아저씨": "Security Guard",
    "빵집 할아버지": "Old Baker",
    "단골 할아버지": "Old Regular",
-   "아이": "Child",
+   "아이": "Kid",
    "남자": "Man",
    "할아버지": "Old Man"
   },
@@ -448,7 +479,7 @@
    "경비 아저씨": "警備員さん",
    "빵집 할아버지": "パン屋のおじいさん",
    "단골 할아버지": "常連のおじいさん",
-   "아이": "子ども",
+   "아이": "あの子",
    "남자": "男",
    "할아버지": "おじいさん"
   }
@@ -783,7 +814,7 @@
    },
    "C": {
     "t": "The Two of Us",
-    "got": "The path where you never said it, but were honest with your daughter, at least.",
+    "got": "The path where the words by the river never landed, but you were honest with your daughter, at least.",
     "hint": "What if you swallowed your words by the river, but stayed honest with your daughter?"
    },
    "D": {
@@ -805,7 +836,7 @@
    },
    "C": {
     "t": "わたしたちふたり",
-    "got": "最後まで言えなかったけれど、娘にだけは正直だった道。",
+    "got": "川べりの言葉は届かなかったけれど、娘にだけは正直だった道。",
     "hint": "川べりで言葉を飲みこんでも、娘にだけは正直だったら。"
    },
    "D": {

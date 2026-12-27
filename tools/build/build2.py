@@ -143,6 +143,9 @@ SA.update(k1_box=['warm',''], k1_late=['warm','keys'], lan_braid=['child',''], p
 for k in 'door teen_fight framed yard_talk photos notice hand_sketch uniform umbrella_teen mom_call commute_call desk_postit homecome call'.split(): SA[k] = ['tender', SA.get(k, ['',''])[1]]
 for k in 'street cafe living ex_call ex_window book_window book_notice lonely hangang side_job taxi_night ex_cafe blind_date shirt_mirror'.split(): SA[k] = ['alone', SA.get(k, ['',''])[1]]
 for k in 'kitchen_hair lan_braid hiragana_office songpyeon_prep bday_search birthday side_dishes menu_board peephole scarf store officekid trio_call'.split(): SA[k] = ['comic', SA.get(k, ['',''])[1]]
+# 2026-12: 교토 두 장이 한 곡(158줄)이던 것과, 평범한 아침이 모두 warm이던 것을 나눴습니다
+SA['kamo_umbrella'] = ['river', '']
+for k in 'dorm_wall dorm_kitchen kitchen_teen kitchen_lesson postit car_back'.split(): SA[k] = ['morning', SA.get(k, ['',''])[1]]
 # 장소 소리(audio/amb_*.mp3): 장면마다 하나. 비 오는 장면은 브라우저가 합성한 빗소리만 씁니다
 PLACE = {
   'sea': 'beach chilsun_sea',
@@ -154,9 +157,10 @@ PLACE = {
   'airport': 'airport kansai',
   'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang aunt_kimbap songpyeon_prep friend_visit',
   'school': 'sports entrance songpyeon cooking school_gate gate_lanyard graduation',
-  'cafe': 'cafe ex_cafe signing exhibition blind_date pojang bestseller',
+  'cafe': 'cafe ex_cafe signing exhibition blind_date bestseller',
   'car': 'car_back bus_home',
   'wind': 'lonely hill',
+  'pojang': 'pojang',
 }
 for p, ks in PLACE.items():
     for k in ks.split():
@@ -203,8 +207,10 @@ BGM['kyoto'] = {'name': '가모가와의 봄', 'file': 'audio/kyoto.mp3', 'use':
 BGM['tender'] = {'name': '문 앞에서', 'file': 'audio/tender.mp3', 'use': '사춘기의 닫힌 문, 말을 고르는 장면', 'p': 'hesitant and tender, sparse warm electric piano with muted nylon guitar, a father outside a closed bedroom door, 70 bpm, instrumental (VARCO Sound)'}
 BGM['alone'] = {'name': '일 인분', 'file': 'audio/alone.mp3', 'use': '빈집과 거절, 혼자 남은 저녁', 'p': 'lonely quiet solo felt piano with a single soft cello line, a middle-aged man alone at night, 60 bpm, instrumental (VARCO Sound)'}
 BGM['comic'] = {'name': '랜선 세 가닥', 'file': 'audio/comic.mp3', 'use': '서툰 아빠의 소동', 'p': 'light slice-of-life pizzicato strings, clarinet, small ukulele, a clumsy dad in the morning, 104 bpm, instrumental (VARCO Sound)'}
+BGM['river'] = {'name': '한 뼘', 'file': 'audio/river.mp3', 'use': '가모가와 강변, 말할지 말지', 'p': 'intimate evening by a river, warm nylon guitar arpeggio and soft felt piano, a shy middle-aged man about to confess, gentle upright bass, 66 bpm, instrumental (VARCO Sound)'}
+BGM['morning'] = {'name': '이인분 아침', 'file': 'audio/morning.mp3', 'use': '서로 놀리는 아침 식탁', 'p': 'cozy everyday kitchen morning theme, soft acoustic guitar, light glockenspiel, mellow electric piano, father and teenage daughter teasing each other, 88 bpm, instrumental (VARCO Sound)'}
 # 곡마다 녹음 크기가 달라(-14 ~ -21 LUFS) 같은 크기로 들리게 맞추는 값
-for k, g in dict(rain=1, warm=.55, farewell=.6, reveal=.62, spring=.6, child=.9, jisoo=.78, kyoto=.7, tender=.9, alone=.8, comic=.92).items(): BGM[k]['g'] = g
+for k, g in dict(rain=1, warm=.55, farewell=.6, reveal=.62, spring=.6, child=.9, jisoo=.78, kyoto=.7, tender=.9, alone=.8, comic=.92, river=.76, morning=.74).items(): BGM[k]['g'] = g
 CAST = C['CAST'] + [['한정민·이혜린', '정우의 동생 부부', '동생 정민과 보건 선생님인 제수씨 혜린. 서윤이의 작은아빠, 작은엄마. 아빠가 해 줄 수 없는 일을 맡아 준다.'], ['은정', '빈집의 세 번째 만남', '석 달을 만난 사람. 정우에게 딸 말고 당신이 좋아하는 게 뭐냐고 처음 물었다.'], ['민경', '서윤의 엄마', '정우의 전처. 서윤의 책을 읽고 십사 년 만에 정우를 찾아와 사과한다.']]
 CHAPTERS = [list(c) for c in C['CHAPTERS']]
 CHAPTERS[1] = ['꼴찌 아빠', '초등학교 1~3학년. 입학식, 토요일 출근, 랜선 머리 땋기, 가족 신문, ‘아빠 (2인분)’, 운동회 꼴찌, 풍선 오십 개의 생일, 진눈깨비 내리던 독감의 밤.']

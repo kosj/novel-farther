@@ -10,6 +10,8 @@ def walk(seq):
         elif isinstance(n,dict):
             if 'ch' in n and 't' in n:
                 ch=n['ch']; out.append({'ch':ch,'who':'','k':'chapter','t':n['t']})
+            if 'sx' in n:   # 뒷이야기는 18장 파일에 모읍니다
+                ch=18; out.append({'ch':ch,'who':'','k':'side','t':n['t']})
             if 'c' in n:
                 if 'q' in n: out.append({'ch':ch,'who':'정우','k':'prompt','t':n['q']})
                 for o in n['c']:

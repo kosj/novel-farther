@@ -13,6 +13,7 @@
                          montage 장면[/컷],장면…(지난 장면이 흘러감). 선택지 응답과 ?if 안에서는 쓰지 않음
   ?  /  > 선택지 | 점수  /  (두 칸 들여쓴) 응답 줄
   ?? 높은 자존감 줄  /  ?: 낮은 자존감 줄
+  #side A 제목 … #end -   엔딩 A를 본 뒤 갤러리에서 열리는 뒷이야기 (저장·점수·장 기록을 건드리지 않음)
   #end
 표정 키: n 보통, s 미소, l 활짝, sad 슬픔, cry 눈물, sur 놀람, ang 화남, emb 부끄러움,
          wor 걱정, tsm 눈물 고인 미소, ser 진지, tir 지침, pout 삐침, smk 장난, thk 머뭇, pan 당황
@@ -86,6 +87,9 @@ for f in sorted(glob.glob('script/s[0-9][0-9].txt')):
         if raw.startswith('@+'):   # 같은 장면의 다른 컷 (@+hug → bg_장면_hug.jpg, @+ → 원래 그림). 새 카메라로 바뀌고, 일러스트 모드에서도 3D 컷이 나옴
             assert re.match(r'^@\+\w*$', raw.strip()), (f, ln, raw); S.append({'v': raw.strip()[2:], 'cut': 1}); continue
         if raw.startswith('@'): S.append(parse_bg(raw)); continue
+        if raw.startswith('#side '):   # 엔딩마다 열리는 뒷이야기 (#side A 제목 … #end -)
+            _, x, title = raw.split(' ', 2); assert x in 'ABCD', (f, ln, raw)
+            S.append({'sx': x, 't': title.strip()}); continue
         if raw.startswith('#ch '):
             _, n, title = raw.split(' ', 2); chn += 1
             S.append({'ch': chn, 't': '제%d장  %s' % (chn, title.strip())}); continue

@@ -82,12 +82,12 @@
 1003|Uncle loses his keys all the time.
 1004|They laughed at the same time. Hajun stirred in his sleep.
 1005|The two of them at the end of the breakwater.
-1006|(Pretend I didn't hear and finish my coffee)
-1007|I stayed until the paper cup was empty. The last sip was cold, and only sweet.
-1008|(Walk over and talk to them)
-1009|I got coffee. …What were you talking about?
-1010|Girl talk. Dad, just leave the coffee.
-1011|Jeongwoo, we were talking about keys. She says you made the cut.
+1006|(Walk over and talk to them)
+1007|I got coffee. …What were you talking about?
+1008|Girl talk. Dad, just leave the coffee.
+1009|Jeongwoo, we were talking about keys. She says you made the cut.
+1010|(Pretend I didn't hear and finish my coffee)
+1011|I stayed until the paper cup was empty. The last sip was cold, and only sweet.
 1012|That night, Jeongmin and I drank beer in the yard of the inn. It was the first time the two of us had drunk alone together since the night before his wedding.
 1013|Hyung. You didn't do it all by yourself. You know that, right?
 1014|I know. Mother and Father moved in with us for six years, and you two—
@@ -148,7 +148,7 @@
 1069|I knew. I was putting money in too.
 1070|The bankbook my parents are holding out.
 1071|“…I'll accept it. Thank you.”
-1072|You finally know how to lean.
+1072|Good. When someone gives you something, you just take it.
 1073|This time I bowed my head and accepted it.
 1074|“This is your retirement money. I can't take it.”
 1075|Our retirement is watching Seoyun draw. Take it.
