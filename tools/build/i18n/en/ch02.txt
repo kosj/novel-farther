@@ -1,263 +1,297 @@
-126|Chapter 2  Dead-Last Dad
-127|Seoyun started elementary school. Her backpack was bigger than her back.
-128|At the entrance ceremony, the other kids had their pictures taken holding their moms' hands. Seoyun held on to my wrist brace.
-129|Your hand gets sweaty in pictures. I like this better.
-130|Her small hand gripped the Velcro of the brace until her knuckles went white. My jaw ached from holding a smile.
-131|A step behind us, Father was taking a picture of it on his phone. When I saw it later, my face in the photo looked less lonely than I'd thought.
-132|My parents were there on weekdays, but on Saturdays they went down to weed the field at their country house. A pepper field that size was no place for a child who'd only just started school.
-133|So every Saturday, Seoyun came to work with me.
-134|Why does your office always have snacks?
-135|Without snacks, the guys here won't work.
-136|Seoyun set up camp on the floor beside my chair with everything she needed: a sketchbook, crayons, and a juice box.
-137|While I typed code, she drew. The monitor, the keyboard, the cold coffee, and my back.
-138|Dad, what are you writing on that black screen?
-139|Letters to the game. “Please move like this.”
-140|Does the game listen?
-141|No. It listens worse than you.
-142|I listen well.
-143|Just then my team lead walked by and stopped. I tensed up. There was no way he'd be happy I'd brought a kid.
-144|Mr. Han, is this a daycare now?
-145|The team lead is looking down at the sketchbook.
-146|“I'm sorry. I had no one to leave her with. My work won't suffer.”
-147|The team lead stared down at Seoyun's sketchbook for a long time.
-148|…Is this me? The belly's a bit big.
-149|It really is big.
-150|The office went quiet. Then the team lead was the first to burst out laughing.
-151|“This is my daughter. On Saturdays, she comes to work with me.”
-152|I surprised myself. It was the first time I'd said it without an excuse.
-153|…Bold. And who's in the drawing?
-154|You, mister. Your belly's a bit big.
-155|The office went quiet. Then the team lead was the first to burst out laughing.
-156|Kid, next week draw me handsome. Then you get a whole box of snacks.
-157|From that day, Seoyun was the studio's Saturday employee. She was paid in snacks.
-158|The designers handed down their old markers, and Seoyun learned the word “character” for the first time.
-159|Dad, is a character a fake person?
-160|Fake, but the kind of person people end up loving like they're real.
-161|Then I'll make one. A fake person people love.
-162|That day Seoyun wrote “Character No. 1” on the first page of her sketchbook and drew a man with glasses. There was a black band on his wrist.
-163|When a mom leaves a house, everything she used to do stays behind. I discovered those things one by one.
-164|The first discovery was hair.
-165|In the spring of second grade, Seoyun stood in front of the mirror for a long time.
-166|Dad, I want my hair done too. Jiho wears two braids every day.
-167|(Braids. …Structurally, how does that even work?)
-168|Mother's knuckles ached too much to fuss with hair for long. Even one hair tie in the morning, and she had to stop and rest her hands.
-169|Braiding hair. I've never done it.
-170|“Dad's hands can't do that. Want to go to a hair salon?”
-171|We can't go to the salon every day. …It's fine. I'll just leave it down.
-172|That “it's fine” again. That night, I tied three LAN cables to a table leg and practiced braiding.
-173|By two a.m., the LAN cables were in a perfect three-strand braid. The problem was that human hair is far slipperier than LAN cable.
-174|“Let's try. Dad will learn.”
-175|That night, after Seoyun fell asleep, I tied three LAN cables to a table leg and practiced braiding.
-176|By two a.m., the LAN cables were in a perfect three-strand braid. The problem was that human hair is far slipperier than LAN cable.
-177|The next morning, Seoyun sat on a kitchen chair and I stood behind her. Armed with a comb, hair ties, and grim resolve.
-178|Ow, Dad!
-179|Sorry. Again.
-180|Dad, it's crooked!
-181|That's… by design.
-182|Twenty minutes later, there was something on Seoyun's head you couldn't quite call pigtails. One side sat a hand's width higher than the other.
-183|Seoyun stared into the mirror for a long time. I held my breath.
-184|…One side's a bunny and one side's a puppy.
-185|Should I undo it?
-186|No. I'll go like this. It's the first one you ever tied.
-187|That day Seoyun went to school with lopsided hair. The yellow hairpin was clipped on the higher side.
-188|A month later the sides matched. Three months later I could do French braids. For a while my nickname at work was “the LAN Cable Hairdresser.”
-189|My second discovery was school supplies. Every day the notice book came home full of what looked like code. “Colored paper, glue, 2 yogurt bottles, a childhood photo of a parent.”
-190|Finding out at eleven at night that we needed yogurt bottles happened about twice a week.
-191|That day was no different. At the office on Saturday, Seoyun held out her notice book.
-192|Dad, I have to make an “Our Family Newspaper” by Monday. With photos and articles.
-193|I took my eyes off the monitor and sat on the floor next to Seoyun. I let the build run.
-194|What's the latest news at our house?
-195|Dad burned the rolled omelet.
-196|Let's leave that out.
-197|Dad practiced braiding with LAN cables.
-198|Not that one eith— no, wait, put that in. It's a scoop.
-199|We made the newspaper on the office floor. Seoyun named it: The Bunny and Puppy Daily.
-200|The front-page story: “Han Jeongwoo (35) Masters Braiding With LAN Cables… Daughter: ‘One Side's a Bunny.’” Instead of a photo, there was Seoyun's drawing.
-201|On Monday, The Bunny and Puppy Daily went up in the middle of the board at the back of the classroom. The homeroom teacher took a photo and sent it to me.
-202|A single photo from her homeroom teacher.
-203|(Make the photo my phone wallpaper)
-204|That photo stayed my phone wallpaper for the next four years. Someone asked about it at every meeting, and I explained every time.
-205|(Send the photo to my parents)
-206|(text) Why is it called Bunny and Puppy.
-207|(reply) Seoyun named it.
-208|(text) She's got more sense than you.
-209|Summer vacation of third grade, at the country house. Seoyun was lying on the porch, doing her vacation homework.
-210|The homework was “Introduce Your Family.”
-211|Grandma, does a family have to have a mom and a dad?
-212|Who said that?
-213|The homework paper has boxes like that. A dad box and a mom box.
-214|Mother looked at me. I couldn't find an answer.
-215|If the boxes are wrong, fix the boxes. Paper should fit people, not people fit paper.
-216|Seoyun thought for a long time, then drew a line through the mom box and wrote over it in big letters.
-217|“Dad (a double serving).”
-218|…What's a double serving?
-219|You do the work of two people. You make twice the kimbap too.
-220|I should have laughed, but my throat closed up. I turned away, pretending to drink barley tea.
-221|Honestly. You can't even let the child see you cry?
-222|I didn't cry.
-223|You did. Your ears turned red. When Dad cries, his ears go red first.
-224|On the last weekend of that summer, my younger brother Jeongmin and his wife came down to the country house. Jeongmin had gotten married the autumn before.
-225|Father said we should pitch a tent by the valley stream. It was the first family trip for the six of us. Father's timetable said “Watermelon into the water: 11:00.”
-226|Hyung, you're the first person I've ever seen wear dress shoes to a stream.
-227|I didn't know where my sandals were.
-228|Seoyun, come here. Let's put on sunscreen. Auntie will keep your face from burning.
-229|…Auntie, how are you so good at putting on sunscreen?
-230|Auntie's a school nurse. Rubbing on, sticking on, wrapping up, I'm good at all of it.
-231|Hyerin spread sunscreen carefully over the bridge of Seoyun's nose, then braided her wet hair into two plaits. Much faster than my braids, and much neater.
-232|Dad! Auntie braids them both the same on the first try!
-233|Dad learned on LAN cables.
-234|Jeongwoo, LAN cables are way too stiff. Next time, practice with yarn.
-235|All afternoon Jeongmin carried Seoyun on his shoulders, splashing in the water. Father grilled meat, and Mother cut watermelon in the shade. For the first time, I had nothing to do.
-236|Nothing to do. Strangely, it makes me anxious.
-237|(Lie down on the mat and close my eyes)
-238|The water, the cicadas, Seoyun laughing. I could hear all of it with my eyes closed. That was what made me feel safe.
-239|Would you look at that, he's actually napping. This place works wonders.
-240|(Look for something to do and pick up the meat tongs)
-241|Put that down. Your job today is to play.
-242|Hyung, that's a sickness. Put resting on your schedule too.
-243|I never thought the day would come when my little brother said that to me.
-244|Toward sunset, Hyerin and Seoyun sat side by side on a rock with their feet in the water. Between the sounds of the stream, I could hear them talking.
-245|Auntie. When you have a baby someday, will you be a mom?
-246|Mm-hm. I'll be that baby's mom.
-247|…Then am I just a niece now?
-248|Nope. For you, I'll always be Auntie. The mom spot belongs to Mom, and the auntie spot belongs to Auntie.
-249|And you know what? This spot's pretty great. No checking homework, just buying the good stuff.
-250|Then I like that spot.
-251|Seoyun leaned her head on Hyerin's shoulder. I watched from a distance, holding my wet shoes.
-252|Autumn of third grade. Sports day.
-253|The school notice read: “Parents' race: we hope many fathers will take part.”
-254|Dad, you're running, right? Jiho's dad came in first last year.
-255|(When was the last time I ran? Chasing buses doesn't count.)
-256|When did I last run?
-257|“Can Dad just cheer instead…”
-258|…Okay. It's fine.
-259|That “it's fine” again. There's nothing in the world I can stand hearing less.
-260|No. I'm running. Even if I come in last, I'm running.
-261|Really? Then I'll make a cheering sign!
-262|“Of course. Dad used to be quite the runner.”
-263|A lie. I couldn't run back then either.
-264|Really? Then I'll make a cheering sign!
-265|I stood at the starting line. The fathers on either side were retying their sneakers. I was in dress shoes.
-266|The starting gun.
-267|Ten meters in, I knew. This wasn't going to work. At thirty meters I was gasping, and at fifty my wrist brace came loose and flew off.
-268|The other fathers' backs grew smaller and smaller.
-269|Then Seoyun's voice cut across the field.
-270|Dad! It's okay to be last! Just don't fall!
-271|On her sign was a drawing of a man in glasses. Her arms got tired, the sign flipped over, and I saw the crayon letters on the back. “My Dad = Character No. 1.”
-272|I burst out laughing and couldn't run anymore. Laughing, panting, I finished dead last by a mile.
-273|At the finish line Seoyun ran up and threw her arms around my waist.
-274|You ran the longest. So you ran the most.
-275|That's… some strange math.
-276|It's my math.
-277|The next week, Seoyun drew “My Dad Running Dead Last” and won a prize in the school art contest.
-278|Holding the certificate, her homeroom teacher spoke to me quietly.
-279|Mr. Han, Seoyun doesn't say much, but her drawings have a lot to say.
-280|And everything they say is about you.
-281|Ten days after sports day came the autumn picnic.
-282|The night before, I went shopping and spread the seaweed sheets out on the table. Three years of rolling, and now only about three rolls in ten burst at the sides.
-283|At six in the morning, the doorbell rang. When I opened the door, Hyerin was standing there with a big shopping bag. She said she'd stopped by before work.
-284|Behind me, Mother slipped quietly back into her room. Her finger joints ached too much to hold a rolling mat for long, so she was the one who had called Hyerin the night before.
-285|Jeongwoo, it's picnic day, right? Orders from Mother. I'm making the kimbap today.
-286|You are? I'm pretty good at rolling now, you know.
-287|I know. You're a master of burst kimbap.
-288|Hyerin tied on an apron and pulled unfamiliar things out of her bag. Pink sausage, cheese slices, a flower-shaped cutter, a packet of black sesame seeds.
-289|The kimbap turned into flowers. Every slice bloomed with yellow petals, and some rolls became rabbit faces with quail-egg eyes. I quietly pushed my ten rolls behind the plate.
-290|Jeongwoo. Do you know what kids do first at lunchtime on picnic day?
-291|Eat, I'd guess.
-292|They look at each other's lunchboxes first. Whose mom packed what.
-293|The day after a picnic, there are always kids who come to me with stomachaches. Their stomachs are fine. They're the kids who couldn't bring themselves to open their lunchboxes.
-294|I stopped slicing the pickled radish. That had never occurred to me. I'd thought kimbap only had to taste good.
-295|Her words hit a sore spot.
-296|“…I didn't know any of that. Thank you for telling me.”
-297|Of course you didn't. That's what Auntie's for.
-298|“Seoyun doesn't care about stuff like that.”
-299|She pretends not to care. Especially in front of her dad.
-300|She was right. I had already heard far too many of Seoyun's “it's fine”s.
-301|I'm going to make every kid go “wow” when Seoyun opens that lid. Nobody's going to look at our Seoyun's lunch and see a kid without a mom. Not one bit.
-302|…Thank you, Hyerin.
-303|If you're grateful, wear sneakers to the stream next time.
-304|Just then, Seoyun stood in the kitchen doorway in her pajamas, rubbing her eyes.
-305|Wow… Auntie, are these flowers?
-306|They sure are. There are rabbits too. All for you.
-307|…What about Dad's kimbap?
-308|Seoyun found my ten rolls, pushed behind the plate, in no time.
-309|Dad's signature isn't in there.
-310|Today… Auntie's packing it for you.
-311|Oh, that? Auntie saved a spot for it.
-312|Hyerin tucked one piece of my burst kimbap into a corner among the flowers. Then she picked up a perfect one and pressed its side until it burst, on purpose.
-313|One signature from Dad, one from Auntie.
-314|Then this is our family's kimbap!
-315|Hyerin dashed off to work. Halfway into her shoes at the door, she came back and ran her hand over Seoyun's hair once before she left.
-316|That evening, this is the picnic story Seoyun told me.
-317|At lunchtime, on picnic mats under the ginkgo trees, the kids opened their lunchboxes all at once. She said the whole class crowded around hers.
-318|Everyone went wow! Jiho asked who made it.
-319|So… what did you say?
-320|My auntie and my dad. The flowers are Auntie's, and the burst one is Dad's.
-321|Everybody wanted the burst one most. But I didn't give it away. It's a signature.
-322|I laughed, then turned my face toward the window. That night, I texted Hyerin.
-323|(text) Hyerin, thank you for today. Seoyun says she got her “wow.”
-324|(reply) Thank goodness. Next picnic, I'll teach you how to roll the flowers. Tuition is boiled pork at kimjang.
-325|From then on, on every picnic day, two kinds of kimbap sat in our kitchen. Flower kimbap and burst kimbap. Seoyun never once said she'd take just one of them.
-326|The third discovery was birthdays.
-327|Seoyun's ninth birthday. She'd circled the date on the calendar but didn't say a word.
-328|That night, from under the blanket, came a barely audible voice.
-329|Dad… moms are the ones who throw birthday parties, right?
-330|Who said that?
-331|Jiho and Minseo both had their moms do it. At home. With balloons.
-332|That night I searched “how to throw a kids' birthday party.” Four million results. More daunting than bug hunting.
-333|Balloons, party hats, tteokbokki, cake. And “contact the other mothers in advance.”
-334|(The mothers. …That group chat. The group chat everyone's in but me.)
-335|The group chat everyone's in but me. Should I knock first?
-336|(Prepare everything on my own)
-337|I printed the invitations myself. The font looked like a company report.
-338|The next day after school, Jiho's mom came up waving the invitation.
-339|Seoyun's dad, you're not doing all this by yourself, are you? I'll bring the tteokbokki. And come join our group chat.
-340|And so I was invited into a group chat of twelve mothers and one father.
-341|(Gather my courage and call Jiho's mom)
-342|I found the number in the emergency contact list. My hands sweated while it rang. I was more nervous than at a job interview.
-343|Oh, Seoyun's dad! We were just about to call you. What can we help with?
-344|Ten minutes later, I'd been invited to the group chat. Twelve mothers and one father.
-345|Saturday. Fifty balloons I'd blown up all night rolled around the living room. My cheeks were numb.
-346|Eight kids came. Within thirty minutes the living room was a battlefield.
-347|All right, we're going on a treasure hunt. The clue's on this paper. Crack the code and you'll find the next spot.
-348|The kids went wild. The code was the times tables, and the final treasure was the ice cream in the fridge.
-349|I heard Jiho whisper to Seoyun.
-350|Your dad's awesome. My mom can't make codes.
-351|Instead of answering, Seoyun shrugged. But her shoulders stayed up there, higher than I'd ever seen them.
-352|After the kids left, Seoyun lay down in the pile of balloons.
-353|Dad, I guess it doesn't have to be a mom. Birthday parties.
-354|Right. It's whoever does it.
-355|Then I'll throw yours. I'll make codes too.
-356|Three months later, my birthday. There was a note on the table. “Code: 3×4 = ? Check that drawer.”
-357|We didn't have a twelfth drawer. After half an hour of searching, I found the present inside the fourth sock in the third drawer.
-358|A coupon drawn in crayon. “10 shoulder rubs. Valid until Dad becomes a grandpa.”
-359|That coupon still has seven left on it.
-360|That winter Seoyun caught the flu. Her fever climbed to thirty-nine degrees.
-361|Outside, something that was neither snow nor rain scraped down the window all night. Sleet.
-362|Of all weeks, it was one week before launch. A week I couldn't take off.
-363|That week my parents were down at the country house for kimjang, making the winter's kimchi. I insisted they stay there so they wouldn't catch the flu.
-364|I set up my laptop on the kitchen table, typing code with one hand and changing the wet cloth on her forehead with the other.
-365|Dad… you have to go to work.
-366|Work came home. See, it's right here.
-367|Will you get in trouble?
-368|Getting in trouble is Dad's job. The computer scolds me, and my boss scolds me.
-369|…I don't want you to get in trouble because of me.
-370|My feverish child is worrying about me.
-371|“Getting in trouble because of you doesn't hurt one bit.”
-372|Liar.
-373|It's true. The only time Dad hurts is when you're sick.
-374|Seoyun rested her burning forehead on the back of my hand. It felt like the fever was moving into my hand.
-375|“Grown-ups just get scolded a bit. That's life.”
-376|Then I won't grow up.
-377|You have to. You have to grow up to be someone who draws characters.
-378|…Then I'll be a grown-up who only gets scolded a little.
-379|At three a.m. the fever broke. Seoyun mumbled in her sleep.
-380|Dad, did you eat…?
-381|She was the sick one. Only then did I realize I'd skipped dinner.
-382|After that, it became our family's greeting. Instead of “Did you sleep well?” Instead of “I love you.”
-383|“Dad, did you eat?” “Did you, Seoyun?”
-384|That spring, the day she started fourth grade, Seoyun asked me for something for the first time. We were on the porch of the country house.
-385|Dad, I want to take art lessons. I really want to learn.
-386|I calculated the tuition. Tight. Very tight.
-387|Then go. Dad will handle it.
-388|“Dad will handle it.” I didn't know then how many years of weekends those words would take.
+137|Chapter 2  Dead-Last Dad
+138|The cherry blossoms came unusually early that spring, and Seoyun started elementary school. Her backpack was bigger than her back.
+139|At the entrance ceremony, the other kids had their pictures taken holding their moms' hands. Seoyun held on to my wrist brace.
+140|Your hand gets sweaty in pictures. I like this better.
+141|Her small hand gripped the Velcro of the brace until her knuckles went white. My jaw ached from holding a smile.
+142|A step behind us, Father was taking a picture of it on his phone. When I saw it later, my face in the photo looked less lonely than I'd thought.
+143|My parents were there on weekdays, but on Saturdays they went down to weed the field at their country house. A pepper field that size was no place for a child who'd only just started school.
+144|So every Saturday, Seoyun came to work with me.
+145|Why does your office always have snacks?
+146|Without snacks, the guys here won't work.
+147|Seoyun set up camp on the floor beside my chair with everything she needed: a sketchbook, crayons, and a juice box.
+148|While I typed code, she drew. The monitor, the keyboard, the cold coffee, and my back.
+149|Dad, what are you writing on that black screen?
+150|Letters to the game. “Please move like this.”
+151|Does the game listen?
+152|No. It listens worse than you.
+153|I listen well.
+154|Just then my team lead walked by and stopped. I tensed up. There was no way he'd be happy I'd brought a kid.
+155|Mr. Han, is this a daycare now?
+156|The team lead is looking down at the sketchbook.
+157|“I'm sorry. I had no one to leave her with. My work won't suffer.”
+158|The team lead stared down at Seoyun's sketchbook for a long time.
+159|…Is this me? The belly's a bit big.
+160|It really is big.
+161|The office went quiet. Then the team lead was the first to burst out laughing.
+162|“This is my daughter. On Saturdays, she comes to work with me.”
+163|I surprised myself. It was the first time I'd said it without an excuse.
+164|…Bold. And who's in the drawing?
+165|You, mister. Your belly's a bit big.
+166|The office went quiet. Then the team lead was the first to burst out laughing.
+167|Kid, next week draw me handsome. Then you get a whole box of snacks.
+168|From that day, Seoyun was the studio's Saturday employee. She was paid in snacks.
+169|The designers handed down their old markers, and Seoyun learned the word “character” for the first time.
+170|Dad, is a character a fake person?
+171|Fake, but the kind of person people end up loving like they're real.
+172|Then I'll make one. A fake person people love.
+173|That day Seoyun wrote “Character No. 1” on the first page of her sketchbook and drew a man with glasses. There was a black band on his wrist.
+174|When a mom leaves a house, everything she used to do stays behind. I discovered those things one by one.
+175|In the spring of second grade, Seoyun wouldn't budge from the mirror.
+176|Dad, I want my hair done too. Jiho wears two braids every day.
+177|(Braids. …Structurally, how does that even work?)
+178|Mother's knuckles ached too much to fuss with hair for long. Even one hair tie in the morning, and she had to stop and rest her hands.
+179|Braiding hair. I've never done it.
+180|“Dad's hands can't do that. Want to go to a hair salon?”
+181|…Then can I ask for princess hair?
+182|Saturday morning, the stylist on the second floor of the shopping arcade braided both sides in three minutes. Seoyun checked her hair in every glass door we passed.
+183|“Let's try. Dad will learn.”
+184|Learn it where?
+185|…The internet.
+186|The problem was Monday. The salon was closed on Mondays. Sunday night, I tied three LAN cables to a table leg and practiced braiding.
+187|That night, after Seoyun fell asleep, I tied three LAN cables to a table leg and practiced braiding.
+188|By two a.m., the LAN cables were in a perfect three-strand braid. The problem was that human hair is far slipperier than LAN cable.
+189|The next morning, Seoyun sat on a kitchen chair and I stood behind her. Armed with a comb, hair ties, and grim resolve.
+190|Ow, Dad!
+191|Sorry. Again.
+192|Dad, it's crooked!
+193|That's… by design.
+194|Twenty minutes later, there was something on Seoyun's head you couldn't quite call pigtails. One side sat a hand's width higher than the other.
+195|Seoyun turned the mirror one way, then the other. I held my breath.
+196|…One side's a bunny and one side's a puppy.
+197|Should I undo it?
+198|Let's go back to the salon on Saturday. They only need three minutes.
+199|She can only do them the same. She can't do a bunny and a puppy.
+200|There was a three-minute kind and a twenty-minute kind. Seoyun wore the twenty-minute kind to school.
+201|No. I'll go like this. It's the first one you ever tied.
+202|That day Seoyun went to school with lopsided hair. The yellow hairpin was clipped on the higher side.
+203|A month later the sides matched. Three months later I could do French braids. For a while my nickname at work was “the LAN Cable Hairdresser.”
+204|Then there were the school supplies. Every day the notice book came home full of what looked like code. “Colored paper, glue, 2 yogurt bottles, a childhood photo of a parent.”
+205|Finding out at eleven at night that we needed yogurt bottles happened about twice a week.
+206|That day was no different. At the office on Saturday, Seoyun held out her notice book.
+207|Dad, I have to make an “Our Family Newspaper” by Monday. With photos and articles.
+208|I took my eyes off the monitor and sat on the floor next to Seoyun. I let the build run.
+209|What's the latest news at our house?
+210|Dad burned the rolled omelet.
+211|Let's leave that out.
+212|Dad practiced braiding with LAN cables.
+213|Not that one eith— no, wait, put that in. It's a scoop.
+214|We made the newspaper on the office floor. Seoyun named it: The Bunny and Puppy Daily.
+215|The front-page story: “Han Jeongwoo (35) Masters Braiding With LAN Cables… Daughter: ‘One Side's a Bunny.’” Instead of a photo, there was Seoyun's drawing.
+216|On Monday, The Bunny and Puppy Daily went up in the middle of the board at the back of the classroom. The homeroom teacher took a photo and sent it to me.
+217|A single photo from her homeroom teacher.
+218|(Make the photo my phone wallpaper)
+219|That photo stayed my phone wallpaper for the next four years. Someone asked about it at every meeting, and I explained every time.
+220|(Send the photo to my parents)
+221|(text) Why is it called Bunny and Puppy.
+222|(reply) Seoyun named it.
+223|(text) She's got more sense than you.
+224|One rainy night that winter, there was a disappearance. The yellow hairpin was gone.
+225|You threw it away! You vacuumed it up!
+226|I didn't. I didn't even clean yesterday.
+227|That's worse! It got lost because you didn't clean!
+228|I looked for a counterargument and gave up. I emptied the vacuum's dust bin, moved the sofa, even opened the washing machine's lint trap. It took forty minutes.
+229|Seoyun directed the investigation, hugging her toy rabbit.
+230|The hairpin was behind that rabbit's ear. Seoyun had put it there herself the night before.
+231|…The rabbit stole it.
+232|The culprit, I'm told, is the rabbit.
+233|“Rabbit. You can't take other people's things.”
+234|The rabbit says it's sorry.
+235|Only the rabbit?
+236|Yes. Only the rabbit.
+237|When I went to bed, the rabbit was sitting on my pillow. There was a note tucked in its ear. “Me too. A little.”
+238|“Seoyun. Is there something you want to say to Dad?”
+239|No! Why are you always on the rabbit's side!
+240|I had never taken the rabbit's side. Seoyun pulled the blanket over her head and said she wasn't having dinner. After fifteen minutes, the blanket stirred.
+241|…I'll just have the rolled omelet.
+242|I never did get an apology. But the least burnt piece of omelet landed on my rice.
+243|Summer vacation of third grade, at the country house. Seoyun was lying on the porch, doing her vacation homework.
+244|The homework was “Introduce Your Family.”
+245|Grandma, does a family have to have a mom and a dad?
+246|Who said that?
+247|The homework paper has boxes like that. A dad box and a mom box.
+248|Mother looked at me. I couldn't find an answer.
+249|If the boxes are wrong, fix the boxes. Paper should fit people, not people fit paper.
+250|Seoyun chewed the end of her pencil, then drew a line through the mom box and wrote over it in big letters.
+251|“Dad (a double serving).”
+252|…What's a double serving?
+253|You do the work of two people. You make twice the kimbap too.
+254|I should have laughed, but my throat closed up. I turned away, pretending to drink barley tea.
+255|Honestly. You can't even let the child see you cry?
+256|I didn't cry.
+257|You did. Your ears turned red. When Dad cries, his ears go red first.
+258|On the last weekend of that summer, my younger brother Jeongmin and his wife came down to the country house. Jeongmin had gotten married the autumn before.
+259|Father said we should pitch a tent by the valley stream. It was the first family trip for the six of us. Father's timetable said “Watermelon into the water: 11:00.”
+260|Hyung, you're the first person I've ever seen wear dress shoes to a stream.
+261|I didn't know where my sandals were.
+262|Seoyun, come here. Let's put on sunscreen. Auntie will keep your face from burning.
+263|…Auntie, how are you so good at putting on sunscreen?
+264|Auntie's a school nurse. Rubbing on, sticking on, wrapping up, I'm good at all of it.
+265|Hyerin spread sunscreen carefully over the bridge of Seoyun's nose, then braided her wet hair into two plaits. Much faster than my braids, and much neater.
+266|Dad! Auntie braids them both the same on the first try!
+267|Dad learned on LAN cables.
+268|Jeongwoo, LAN cables are way too stiff. Next time, practice with yarn.
+269|All afternoon Jeongmin carried Seoyun on his shoulders, splashing in the water. Father grilled meat, and Mother cut watermelon in the shade. For the first time, I had nothing to do.
+270|Nothing to do. Strangely, it makes me anxious.
+271|(Lie down on the mat and close my eyes)
+272|Would you look at that, he's actually napping. This place works wonders.
+273|(Look for something to do and pick up the meat tongs)
+274|Put that down. Your job today is to play.
+275|Hyung, that's a sickness. Put resting on your schedule too.
+276|The water, the cicadas, Seoyun laughing. I could hear all of it with my eyes closed. That was what made me feel safe.
+277|I don't know how long it was. My stomach felt heavy. Seoyun was stacking wet pebbles on it, one at a time.
+278|Don't move. I'm up to twelve.
+279|…How many are you going for?
+280|Until you wake up.
+281|I pretended to sleep until she got to twenty.
+282|With the tongs taken away, I had nowhere to put my hands. Seoyun, watching me from the water, waved me over.
+283|Dad, then build a dam with me. This is work.
+284|Well, if it was work. I took off my dress shoes and hauled rocks. Everywhere we blocked it, the water leaked out the side.
+285|It's leaking here. We need to redo the design.
+286|No! The leaky part is the most fun!
+287|We kept fixing that leaky dam until the sun went low. The next day I couldn't straighten my back.
+288|Toward sunset, Hyerin and Seoyun sat side by side on a rock with their feet in the water. Between the sounds of the stream, I could hear them talking.
+289|Auntie. When you have a baby someday, will you be a mom?
+290|Mm-hm. I'll be that baby's mom.
+291|…Then am I just a niece now?
+292|Nope. For you, I'll always be Auntie. The mom spot belongs to Mom, and the auntie spot belongs to Auntie.
+293|And you know what? This spot's pretty great. No checking homework, just buying the good stuff.
+294|Then I like that spot.
+295|Seoyun leaned her head on Hyerin's shoulder. I watched from a distance, holding my wet shoes.
+296|Autumn of third grade. Sports day.
+297|The school notice read: “Parents' race: we hope many fathers will take part.”
+298|Dad, you're running, right? Jiho's dad came in first last year.
+299|(When was the last time I ran? Chasing buses doesn't count.)
+300|When did I last run?
+301|“Can Dad just cheer instead…”
+302|…Okay. It's fine.
+303|That “it's fine” again. There's nothing in the world I can stand hearing less.
+304|No. I'm running. Even if I come in last, I'm running.
+305|Really? Then I'll make a cheering sign!
+306|“Of course. Dad used to be quite the runner.”
+307|A lie. I couldn't run back then either.
+308|Really? Then I'll make a cheering sign!
+309|I stood at the starting line. The fathers on either side were retying their sneakers. I was in dress shoes.
+310|The starting gun.
+311|Ten meters in, I knew. This wasn't going to work. At thirty meters I was gasping, and at fifty my wrist brace came half undone and flapped like a flag.
+312|The other fathers' backs grew smaller and smaller.
+313|Then Seoyun's voice cut across the field.
+314|Dad! It's okay to be last! Just don't fall!
+315|On her sign was a drawing of a man in glasses. Her arms got tired, the sign flipped over, and I saw the crayon letters on the back. “My Dad = Character No. 1.”
+316|I burst out laughing and couldn't run anymore. Laughing, panting, I finished dead last by a mile. The teachers strung the finish tape up again just for me.
+317|At the finish line Seoyun ran up and threw her arms around my waist.
+318|You ran the longest. So you ran the most.
+319|But you said you were just going to cheer.
+320|I was cheering, and… my shoes took off without me.
+321|But you said you used to be a runner.
+322|“Used to” was… quite a while ago.
+323|The next week, Seoyun drew “My Dad Running Dead Last” and won a prize in the school art contest.
+324|Holding the certificate, her homeroom teacher spoke to me quietly.
+325|Mr. Han, Seoyun doesn't say much, but her drawings have a lot to say.
+326|And everything they say is about you.
+327|Ten days after sports day came the autumn picnic.
+328|The night before, I went shopping and spread the seaweed sheets out on the table. Three years of rolling, and now only about three rolls in ten burst at the sides.
+329|At six in the morning, the doorbell rang. When I opened the door, Hyerin was standing there with a big shopping bag. She said she'd stopped by before work.
+330|Behind me, Mother slipped quietly back into her room. Her finger joints ached too much to hold a rolling mat for long, so she was the one who had called Hyerin the night before.
+331|Jeongwoo, it's picnic day, right? Orders from Mother. I'm making the kimbap today.
+332|You are? I'm pretty good at rolling now, you know.
+333|I know. You're a master of burst kimbap.
+334|Hyerin tied on an apron and pulled unfamiliar things out of her bag. Pink sausage, cheese slices, a flower-shaped cutter, a packet of black sesame seeds.
+335|The kimbap turned into flowers. Every slice bloomed with yellow petals, and some rolls became rabbit faces with quail-egg eyes. I quietly pushed my ten rolls behind the plate.
+336|Jeongwoo. Do you know what kids do first at lunchtime on picnic day?
+337|Eat, I'd guess.
+338|They look at each other's lunchboxes first. Whose mom packed what.
+339|The day after a picnic, there are always kids who come to me with stomachaches. Their stomachs are fine. They're the kids who couldn't bring themselves to open their lunchboxes.
+340|I was slicing pickled radish, and my answer came late. It had never crossed my mind. I thought kimbap only had to taste good.
+341|Her words hit a sore spot.
+342|“…I didn't know any of that. Thank you for telling me.”
+343|Of course you didn't. That's what Auntie's for.
+344|“Seoyun doesn't care about stuff like that.”
+345|She pretends not to care. Especially in front of her dad.
+346|She was right. I had already heard far too many of Seoyun's “it's fine”s.
+347|I'm going to make every kid go “wow” when Seoyun opens that lid. Nobody's going to look at our Seoyun's lunch and see a kid without a mom. Not one bit.
+348|…Thank you, Hyerin.
+349|If you're grateful, wear sneakers to the stream next time.
+350|Just then, Seoyun stood in the kitchen doorway in her pajamas, rubbing her eyes.
+351|Wow… Auntie, are these flowers?
+352|They sure are. There are rabbits too. All for you.
+353|…What about Dad's kimbap?
+354|Seoyun found my ten rolls, pushed behind the plate, in no time.
+355|Dad's signature isn't in there.
+356|Today… Auntie's packing it for you.
+357|Oh, that? Auntie saved a spot for it.
+358|Hyerin tucked one piece of my burst kimbap into a corner among the flowers. Then she picked up a perfect one and pressed its side until it burst, on purpose.
+359|One signature from Dad, one from Auntie.
+360|Then this is our family's kimbap!
+361|Hyerin dashed off to work. Halfway into her shoes at the door, she came back and ran her hand over Seoyun's hair once before she left.
+362|That evening, this is the picnic story Seoyun told me.
+363|At lunchtime, on picnic mats under the ginkgo trees, the kids opened their lunchboxes all at once. She said the whole class crowded around hers.
+364|Everyone went wow! Jiho asked who made it.
+365|So… what did you say?
+366|My auntie and my dad. The flowers are Auntie's, and the burst one is Dad's.
+367|Everybody wanted the burst one most. But I didn't give it away. It's a signature.
+368|I laughed, then turned my face toward the window. That night, I texted Hyerin.
+369|(text) Hyerin, thank you for today. Seoyun says she got her “wow.”
+370|(reply) Thank goodness. Next picnic, I'll teach you how to roll the flowers. Tuition is boiled pork at kimjang.
+371|From then on, on every picnic day, two kinds of kimbap sat in our kitchen. Flower kimbap and burst kimbap. Seoyun never once said she'd take just one of them.
+372|Seoyun's ninth birthday was coming. She had circled it on the calendar, but she didn't say a word about it.
+373|That night, from under the blanket, came a barely audible voice.
+374|Dad… moms are the ones who throw birthday parties, right?
+375|Who said that?
+376|Jiho and Minseo both had their moms do it. At home. With balloons.
+377|That night I searched “how to throw a kids' birthday party.” Four million results. More daunting than bug hunting.
+378|Balloons, party hats, tteokbokki, cake. And “contact the other mothers in advance.”
+379|(The mothers. …That group chat. The group chat everyone's in but me.)
+380|The group chat everyone's in but me. Should I knock first?
+381|(Prepare everything on my own)
+382|I printed the invitations myself. The font looked like a company report.
+383|I sent eight of them to school with Seoyun. I didn't mention the group chat to anyone. I thought we could do without it.
+384|(Gather my courage and call Jiho's mom)
+385|I found the number in the emergency contact list. My hands sweated while it rang. I was more nervous than at a job interview.
+386|Oh, Seoyun's dad! We were just about to call you. What can we help with?
+387|Ten minutes later, I'd been invited to the group chat. Twelve mothers and one father.
+388|Saturday. Fifty balloons I'd blown up all night rolled around the living room. My cheeks were numb.
+389|Eight kids came. Within thirty minutes the living room was a battlefield.
+390|All right, we're going on a treasure hunt. The clue's on this paper. Crack the code and you'll find the next spot.
+391|The kids went wild. The code was the times tables, and the final treasure was the ice cream in the fridge.
+392|Jiho's mom had brought over a whole pot of tteokbokki. Every time a kid said it was good, I stood a little taller, as if I'd made it.
+393|I made the tteokbokki myself. The kids said it was good. Then they drank four bottles of water.
+394|I heard Jiho whisper to Seoyun.
+395|Your dad's awesome. My mom can't make codes.
+396|Instead of answering, Seoyun shrugged. But her shoulders stayed up there, higher than I'd ever seen them.
+397|After the kids left, Seoyun lay down in the pile of balloons.
+398|Dad, I guess it doesn't have to be a mom. Birthday parties.
+399|Right. It's whoever does it.
+400|Then I'll throw yours. I'll make codes too.
+401|Three months later, my birthday. There was a note on the table. “Code: 3×4 = ? Check that drawer.”
+402|We didn't have a twelfth drawer. After half an hour of searching, I found the present inside the fourth sock in the third drawer.
+403|A coupon drawn in crayon. “10 shoulder rubs. Valid until Dad becomes a grandpa.”
+404|That coupon still has seven left on it.
+405|That winter Seoyun caught the flu. Her fever climbed to thirty-nine degrees.
+406|Outside, something that was neither snow nor rain scraped down the window all night. Sleet.
+407|Of all weeks, it was one week before launch. A week I couldn't take off.
+408|That week my parents were down at the country house for kimjang, making the winter's kimchi. I insisted they stay there so they wouldn't catch the flu.
+409|I set up my laptop on the kitchen table, typing code with one hand and changing the wet cloth on her forehead with the other.
+410|Dad… you have to go to work.
+411|Work came home. See, it's right here.
+412|Will you get in trouble?
+413|Getting in trouble is Dad's job. The computer scolds me, and my boss scolds me.
+414|…I don't want you to get in trouble because of me.
+415|My feverish child is worrying about me.
+416|“Getting in trouble because of you doesn't hurt one bit.”
+417|Liar.
+418|It's true. The only time Dad hurts is when you're sick.
+419|Seoyun rested her burning forehead on the back of my hand. It felt like the fever was moving into my hand.
+420|“Grown-ups just get scolded a bit. That's life.”
+421|Then I won't grow up.
+422|You have to. You have to grow up to be someone who draws characters.
+423|…Then I'll be a grown-up who only gets scolded a little.
+424|At three a.m. the fever broke. Seoyun mumbled in her sleep.
+425|Dad, did you eat…?
+426|She was the sick one. Only then did I realize I'd skipped dinner.
+427|After that, it became our family's greeting. Instead of “Did you sleep well?” Instead of “I love you.”
+428|“Dad, did you eat?” “Did you, Seoyun?”
+429|That spring, the day she started fourth grade, Seoyun asked me for something for the first time. We were on the porch of the country house.
+430|Dad, I want to take art lessons. I really want to learn.
+431|I calculated the tuition. Tight. Very tight.
+432|Then go. Dad will handle it.
+433|“Dad will handle it.” I didn't know then how many years of weekends those words would take.

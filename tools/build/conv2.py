@@ -2,13 +2,14 @@
 
 문법
   @장면키 [~효과]        장면 전환 (효과: rain snow petal leaf motes firefly star confetti none)
+  @장면키 -              장소 이름을 띄우지 않고 전환 (같은 그림을 다른 때, 다른 일로 다시 쓸 때)
   @=표정                 같은 장면의 표정 바뀐 그림으로 (images/anim/bg_장면키_표정.jpg), @= 는 원래 그림
   @+컷                   같은 장면의 다른 컷으로 (images/anim/bg_장면키_컷.jpg, 새 카메라), @+ 는 원래 그림
   #ch 0 제목             장 시작 (번호는 자동)
   N: 내레이션            !sfx 를 끝에 붙이면 효과음
   인물: 대사             인물[표정]: 대사 로 표정을 직접 지정
   !! 지시 [값]           장면 지시. 다음 장면까지 이어지는 것: dark(암전) memory(회상) light(되돌림) quiet(음악 멎음)
-                         music 곡 · push(천천히 다가감) pull(물러남). 한 번: hold 밀리초(그림만 보며 숨 고르기)
+                         focus N(세로 화면 초점을 가로 N%에 고정) music 곡 · push(천천히 다가감) pull(물러남). 한 번: hold 밀리초(그림만 보며 숨 고르기)
                          montage 장면[/컷],장면…(지난 장면이 흘러감). 선택지 응답과 ?if 안에서는 쓰지 않음
   ?  /  > 선택지 | 점수  /  (두 칸 들여쓴) 응답 줄
   ?? 높은 자존감 줄  /  ?: 낮은 자존감 줄
@@ -47,9 +48,11 @@ def parse_cond(s):
     return terms
 def parse_bg(raw):
     parts = raw.strip()[1:].split(); node = {'bg': parts[0]}
-    if len(parts) > 1 and parts[1].startswith('~'): node['fx'] = parts[1][1:]
+    for x in parts[1:]:
+        if x == '-': node['nl'] = 1
+        else: assert x[0] == '~', raw; node['fx'] = x[1:]
     return node
-SDS = {'dark', 'memory', 'light', 'quiet', 'music', 'push', 'pull', 'hold', 'montage'}
+SDS = {'focus', 'dark', 'memory', 'light', 'quiet', 'music', 'push', 'pull', 'hold', 'montage'}
 cur = None; opt = None; iff = None; blk = None; chn = 0; labels = {}; gotos = []
 for f in sorted(glob.glob('script/s[0-9][0-9].txt')):
     for ln, raw in enumerate(open(f), 1):
@@ -61,7 +64,7 @@ for f in sorted(glob.glob('script/s[0-9][0-9].txt')):
             opt['r'].append(parse_line(raw)); stats['lines'] += 1; continue
         if raw.startswith('!!'):   # 장면 지시
             parts = raw[2:].split(); assert parts and parts[0] in SDS and blk is None, (f, ln, raw)
-            assert (len(parts) == 2) == (parts[0] in ('hold', 'music', 'montage')), (f, ln, raw)
+            assert (len(parts) == 2) == (parts[0] in ('hold', 'music', 'montage', 'focus')), (f, ln, raw)
             cur = None; opt = None; n = {'sd': parts[0]}
             if len(parts) == 2: n['a'] = parts[1]
             S.append(n); continue

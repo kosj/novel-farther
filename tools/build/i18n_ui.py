@@ -159,7 +159,7 @@ BGN = {
  'songpyeon': ['Songpyeon Class in Autumn', '秋のソンピョン教室'],
  'dishes': ['A Hug in Rubber Gloves', 'ゴム手袋のハグ'],
  'bike': ['Grandpa’s Bicycle', 'おじいちゃんの自転車'],
- 'beach': ['The East Sea at Sunset', '日暮れの東海'],
+ 'beach': ['The West Sea at Sunset', '日暮れの西の海'],
  'photos': ['The Album on the Wardrobe', 'たんすの上のアルバム'],
  'graduation': ['Elementary School Graduation', '小学校の卒業式'],
  'door': ['Outside the Closed Door', '閉じたドアの前'],
@@ -279,8 +279,8 @@ BGN = {
 }
 
 AGE = {
- 'en': {1:'Seoyun 7 · Dad 34',2:'Seoyun 8–9 · Grades 1–3',3:'Seoyun 10–11 · Grades 4–5',4:'Seoyun 12 · Grade 6',5:'Seoyun 13–15 · Middle School',6:'Seoyun 16–18 · High School',7:'Seoyun 19 · The Exam Winter',8:'Seoyun 20 · Dad 47',9:'A Year Alone',10:'The Next Spring · Dad 48',11:'Late Summer That Year',12:'Late Autumn That Year',13:'Early Winter That Year',14:'December That Year',15:'The Next Spring, Kyoto · Dad 49',16:'Five Days in Kyoto',17:'After That'},
- 'ja': {1:'ソユン7歳・パパ34歳',2:'ソユン8〜9歳・小学1〜3年生',3:'ソユン10〜11歳・4〜5年生',4:'ソユン12歳・6年生',5:'ソユン13〜15歳・中学生',6:'ソユン16〜18歳・高校生',7:'ソユン19歳・受験の冬',8:'ソユン20歳・パパ47歳',9:'ひとりになった一年',10:'翌年の春・パパ48歳',11:'その年の晩夏',12:'その年の晩秋',13:'その年の初冬',14:'その年の十二月',15:'翌年の春、京都・パパ49歳',16:'京都の五日間',17:'それから'},
+ 'en': {1:'Seoyun 7 · Dad 34',2:'Grades 1–3',3:'Grades 4–5',4:'Grade 6',5:'Middle School',6:'High School',7:'Seoyun 19 · The Exam Winter',8:'Seoyun 20 · Dad 47',9:'A Year Alone',10:'The Next Spring · Dad 48',11:'Late Summer That Year',12:'Late Autumn That Year',13:'Early Winter That Year',14:'December That Year',15:'The Next Spring, Kyoto · Dad 49',16:'Five Days in Kyoto',17:'After That'},
+ 'ja': {1:'ソユン7歳・パパ34歳',2:'小学1〜3年生',3:'小学4〜5年生',4:'小学6年生',5:'中学生',6:'高校生',7:'ソユン19歳・受験の冬',8:'ソユン20歳・パパ47歳',9:'ひとりになった一年',10:'翌年の春・パパ48歳',11:'その年の晩夏',12:'その年の晩秋',13:'その年の初冬',14:'その年の十二月',15:'翌年の春、京都・パパ49歳',16:'京都の五日間',17:'それから'},
 }
 
 ENDS = {

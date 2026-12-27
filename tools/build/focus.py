@@ -16,7 +16,7 @@ dorm j50 s23 k82|dorm_detective k80 s23 j53|dorm_kitchen j47|dorm_kitchen_togeth
 entrance j42 s33|ex_cafe j30 x83|ex_cafe_umbrellas j30 x80|ex_call j47|ex_window j33 s60 x73|ex_window_arm s48 j32|exhibition s28 j43 o80|flu s30 j65|flu_dawn j58 s33
 framed s63 j22|freezer s30 j72|friend_visit j32 s65|gate_lanyard j58 s40|grad_party j80 s43 m12 f24|grad_party_announce f40 m12 j83|grad_party_award j80 s42 m12 f25|graduation s34 j58
 hairpin s70 j35|hand_sketch s66 j28|hangang e71 j30|hill k65 j28|hill_ring k65 j30|hiragana_office j70 b35|homecome s30 j67|hosp_room k37 j76|hosp_room_angry k32 j80|hosp_room_hand k38 j85
-hospital k53 j35|hospital_bed m65 j30|hospital_mom j50 m20 k82|hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60
+hospital k53 j35|hospital_bed m65 j30|hospital_mom j50 m20 k82|hospital_worry k53 j32|k1_box o45|k1_late j70 t20|k1_lunch s62 j22|k1_night j63|k1_question s30 j58|k1_question_chair s40 j60|k1_question_hunt s32 j58|k1_question_pin s32 j58
 k1_question_sad s32 j58|kamo_night s50 j37|kamo_night_cry s55 j38|kamo_umbrella j35 k53|kamo_umbrella_bridge s40|kamogawa k60 j36|kamogawa_hands k57 j34|kamogawa_leave s78 k33 j20
 kansai s32 j70|kansai_bento s25 j57 k83|kansai_bento_solo s30 j70|kansai_cry j70 s30|kansai_gate j36 k66|kansai_immigration j26 o80|kimjang s24 m45 f68 j88|kimjang_hug f58 s45
 kitchen j55 s18|kitchen_hair s54 j40|kitchen_hair_mirror s54 j35|kitchen_lesson j33 s66|kitchen_lesson_burst s66 j34|kitchen_teen j28 s78|lan_braid j58|living j35|living_ramen j35

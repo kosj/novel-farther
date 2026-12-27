@@ -149,13 +149,13 @@ PLACE = {
   'river': 'valley_trip kamogawa kamo_night kamo_umbrella hangang',
   'summer': 'bike yard_hw',
   'night': 'yard_talk',
-  'street': 'store alley_run busstop street book_night taxi_night taxi_mom door night_phone',
-  'office': 'office officekid k1_late postit gate_lanyard server_down hiragana_office allnighter meeting_call desk_postit',
+  'street': 'store alley_run busstop street book_night taxi_night taxi_mom night_phone commute_call',
+  'office': 'office officekid k1_late postit server_down hiragana_office allnighter meeting_call',
   'airport': 'airport kansai',
-  'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang picnic_box aunt_kimbap songpyeon_prep',
-  'school': 'sports entrance songpyeon friend_visit cooking school_gate graduation',
-  'cafe': 'cafe ex_cafe signing exhibition blind_date pojang bestseller grad_party',
-  'car': 'car_back bus_home commute_call plane plane_solo',
+  'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang aunt_kimbap songpyeon_prep friend_visit',
+  'school': 'sports entrance songpyeon cooking school_gate gate_lanyard graduation',
+  'cafe': 'cafe ex_cafe signing exhibition blind_date pojang bestseller',
+  'car': 'car_back bus_home',
   'wind': 'lonely hill',
 }
 for p, ks in PLACE.items():
@@ -193,7 +193,8 @@ for lang in ('en', 'ja'):
     open(ROOT + 'i18n/%s.js' % lang, 'w', encoding='utf-8').write('(window.I18N_T = window.I18N_T || {}).%s = %s;\n' % (lang, J(arr)))
 SFX = dict(C['SFX'])
 for k, n in dict(door='방문 닫히는 소리', slam='문이 쾅 닫히는 소리', pencil='연필 소리', chop='도마 소리', umbrella='우산 펴는 소리', tea='보리차 따르는 소리',
-                 crumple='종이 구기는 소리', clap='박수', beat='심장 소리', pistol='출발 총소리', knock='노크 소리').items():
+                 crumple='종이 구기는 소리', clap='박수', beat='심장 소리', pistol='출발 총소리', knock='노크 소리',
+                 dish='접시 내려놓는 소리', paper='종이 펼치는 소리', water='설거지하는 물소리', tape='포장 테이프 뜯는 소리', splash='물에 돌 떨어지는 소리', bus='버스 떠나는 소리', peel='과일 깎는 소리', wave='파도 한 번', velcro='보호대 찍찍이', buzz='휴대폰 진동').items():
     SFX[k] = {'name': n, 'file': 'audio/%s.mp3' % k}
 BGM = dict(C['BGM'])
 BGM['child'] = {'name': '작은 손', 'file': 'audio/child.mp3', 'use': '1~4장 어린 시절의 일상', 'p': 'playful and tender music box, ukulele and soft felt piano with light pizzicato strings, childhood memories of a single father raising a little daughter, warm, a little clumsy, gently funny, 90 bpm, instrumental, seamless loop, 90 seconds'}
