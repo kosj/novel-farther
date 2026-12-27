@@ -27,7 +27,7 @@
 163|I surprised myself. It was the first time I'd said it without an excuse.
 164|…Bold. And who's in the drawing?
 165|You, mister. Your belly's a bit big.
-166|The office went quiet. Then the team lead was the first to burst out laughing.
+166|Someone at the next desk snorted. The team lead was second.
 167|Kid, next week draw me handsome. Then you get a whole box of snacks.
 168|From that day, Seoyun was the studio's Saturday employee. She was paid in snacks.
 169|The designers handed down their old markers, and Seoyun learned the word “character” for the first time.
@@ -77,83 +77,85 @@
 213|Not that one eith— no, wait, put that in. It's a scoop.
 214|We made the newspaper on the office floor. Seoyun named it: The Bunny and Puppy Daily.
 215|The front-page story: “Han Jeongwoo (35) Masters Braiding With LAN Cables… Daughter: ‘One Side's a Bunny.’” Instead of a photo, there was Seoyun's drawing.
-216|On Monday, The Bunny and Puppy Daily went up in the middle of the board at the back of the classroom. The homeroom teacher took a photo and sent it to me.
-217|A single photo from her homeroom teacher.
-218|(Send the photo to my parents)
-219|(text) Why is it called Bunny and Puppy.
-220|(reply) Seoyun named it.
-221|(text) She's got more sense than you.
-222|(Make the photo my phone wallpaper)
-223|That photo stayed my phone wallpaper for the next four years. Someone asked about it at every meeting, and I explained every time.
-224|One rainy night that winter, there was a disappearance. The yellow hairpin was gone.
-225|You threw it away! You vacuumed it up!
-226|I didn't. I didn't even clean yesterday.
-227|That's worse! It got lost because you didn't clean!
-228|I looked for a counterargument and gave up. I emptied the vacuum's dust bin, moved the sofa, even opened the washing machine's lint trap. It took forty minutes.
-229|Seoyun directed the investigation, hugging her toy rabbit.
-230|The hairpin was behind that rabbit's ear. Seoyun had put it there herself the night before.
-231|…The rabbit stole it.
-232|The culprit, I'm told, is the rabbit.
-233|“Rabbit. You can't take other people's things.”
-234|The rabbit says it's sorry.
-235|Only the rabbit?
-236|Yes. Only the rabbit.
-237|When I went to bed, the rabbit was sitting on my pillow. There was a note tucked in its ear. “Me too. A little.”
-238|“Seoyun. Is there something you want to say to Dad?”
-239|No! Why are you always on the rabbit's side!
-240|I had never taken the rabbit's side. Seoyun pulled the blanket over her head and said she wasn't having dinner. After fifteen minutes, the blanket stirred.
-241|…I'll just have the rolled omelet.
-242|I never did get an apology. But the least burnt piece of omelet landed on my rice.
-243|Summer vacation of third grade, at the country house. Seoyun was lying on the porch, doing her vacation homework.
-244|The homework was “Introduce Your Family.”
-245|Grandma, does a family have to have a mom and a dad?
-246|Who said that?
-247|The homework paper has boxes like that. A dad box and a mom box.
-248|Mother looked at me. I couldn't find an answer.
-249|If the boxes are wrong, fix the boxes. Paper should fit people, not people fit paper.
-250|Seoyun fiddled with the end of her crayon, then drew a line through the mom box and, right on top of it, drew a second dad. Then she gave it a name.
-251|“Dad (a double serving).”
-252|…What's a double serving?
-253|You do the work of two people. You make twice the kimbap too.
-254|I should have laughed, but my throat closed up. I turned away, pretending to drink barley tea.
-255|Honestly. You can't even let the child see you cry?
-256|I didn't cry.
-257|You did. Your ears turned red. When Dad cries, his ears go red first.
-258|On the last weekend of that summer, my younger brother Jeongmin and his wife came down to the country house. Jeongmin had gotten married the autumn before.
-259|Father said we should pitch a tent by the valley stream. It was the first family trip for the six of us. Father's timetable said “Watermelon into the water: 11:00.”
-260|Hyung, you're the first person I've ever seen wear dress shoes to a stream.
-261|I didn't know where my sandals were.
-262|Seoyun, come here. Let's put on sunscreen. Auntie will keep your face from burning.
-263|…Auntie, how are you so good at putting on sunscreen?
-264|Auntie's a school nurse. Rubbing on, sticking on, wrapping up, I'm good at all of it.
-265|Hyerin spread sunscreen carefully over the bridge of Seoyun's nose, then braided her wet hair into two plaits. Much faster than my braids, and much neater.
-266|Dad! Auntie braids them both the same on the first try!
-267|Dad learned on LAN cables.
-268|Jeongwoo, LAN cables are way too stiff. Next time, practice with yarn.
-269|All afternoon Jeongmin carried Seoyun on his shoulders, splashing in the water. Father grilled meat, and Mother cut watermelon in the shade. For the first time, I had nothing to do.
-270|Nothing to do. Strangely, it makes me anxious.
-271|(Lie down on the mat and close my eyes)
-272|Would you look at that, he's actually napping. This place works wonders.
-273|(Look for something to do and pick up the meat tongs)
-274|Put that down. Your job today is to play.
-275|Hyung, that's a sickness. Put resting on your schedule too.
-276|The water, the cicadas, Seoyun laughing. I could hear all of it with my eyes closed. That was what made me feel safe.
-277|I don't know how long it was. My stomach felt heavy. Seoyun was stacking wet pebbles on it, one at a time.
-278|Don't move. I'm up to twelve.
-279|…How many are you going for?
-280|Until you wake up.
-281|I pretended to sleep until she got to twenty.
-282|With the tongs taken away, I had nowhere to put my hands. Seoyun, watching me from the water, waved me over.
-283|Dad, then build a dam with me. This is work.
-284|Well, if it was work. I took off my dress shoes and hauled rocks. Everywhere we blocked it, the water leaked out the side.
-285|It's leaking here. We need to redo the design.
-286|No! The leaky part is the most fun!
-287|We kept fixing that leaky dam until the sun went low. The next day I couldn't straighten my back.
-288|Toward sunset, Hyerin and Seoyun sat side by side on a rock with their feet in the water. Between the sounds of the stream, I could hear them talking.
-289|Auntie. When you have a baby someday, will you be a mom?
-290|Mm-hm. I'll be that baby's mom.
-291|…Then am I just a niece now?
-292|Nope. For you, I'll always be Auntie. The mom spot belongs to Mom, and the auntie spot belongs to Auntie.
-293|And you know what? This spot's pretty great. No checking homework, just buying the good stuff.
-294|Then I like that spot.
-295|Seoyun leaned her head on Hyerin's shoulder. I watched from a distance, holding my wet shoes.
+216|In the drawing, three people were holding hands. I didn't ask who the third one was. Seoyun didn't say.
+217|While the glue dried, Seoyun pasted one more heart next to that person.
+218|On Monday, The Bunny and Puppy Daily went up in the middle of the board at the back of the classroom. The homeroom teacher took a photo and sent it to me.
+219|A single photo from her homeroom teacher.
+220|(Send the photo to my parents)
+221|(text) Why is it called Bunny and Puppy.
+222|(reply) Seoyun named it.
+223|(text) She's got more sense than you.
+224|(Make the photo my phone wallpaper)
+225|That photo stayed my phone wallpaper for the next four years. Someone asked about it at every meeting, and I explained every time.
+226|One rainy night that winter, there was a disappearance. The yellow hairpin was gone.
+227|You threw it away! You vacuumed it up!
+228|I didn't. I didn't even clean yesterday.
+229|That's worse! It got lost because you didn't clean!
+230|I looked for a counterargument and gave up. I emptied the vacuum's dust bin, moved the sofa, even opened the washing machine's lint trap. It took forty minutes.
+231|Seoyun directed the investigation, hugging her toy rabbit.
+232|The hairpin was behind that rabbit's ear. Seoyun had put it there herself the night before.
+233|…The rabbit stole it.
+234|The culprit, I'm told, is the rabbit.
+235|“Rabbit. You can't take other people's things.”
+236|The rabbit says it's sorry.
+237|Only the rabbit?
+238|Yes. Only the rabbit.
+239|When I went to bed, the rabbit was sitting on my pillow. There was a note tucked in its ear. “Me too. A little.”
+240|“Seoyun. Is there something you want to say to Dad?”
+241|No! Why are you always on the rabbit's side!
+242|I had never taken the rabbit's side. Seoyun pulled the blanket over her head and said she wasn't having dinner. After fifteen minutes, the blanket stirred.
+243|…I'll just have the rolled omelet.
+244|I never did get an apology. But the least burnt piece of omelet landed on my rice.
+245|Summer vacation of third grade, at the country house. Seoyun was lying on the porch, doing her vacation homework.
+246|The homework was “Introduce Your Family.”
+247|Grandma, does a family have to have a mom and a dad?
+248|Who said that?
+249|The homework paper has boxes like that. A dad box and a mom box.
+250|Mother looked at me. I couldn't find an answer.
+251|If the boxes are wrong, fix the boxes. Paper should fit people, not people fit paper.
+252|Seoyun fiddled with the end of her crayon, then drew a line through the mom box and, right on top of it, drew a second dad. Then she gave it a name.
+253|“Dad (a double serving).”
+254|…What's a double serving?
+255|You do the work of two people. You make twice the kimbap too.
+256|I should have laughed, but my throat closed up. I turned away, pretending to drink barley tea.
+257|Honestly. You can't even let the child see you cry?
+258|I didn't cry.
+259|You did. Your ears turned red. When Dad cries, his ears go red first.
+260|On the last weekend of that summer, my younger brother Jeongmin and his wife came down to the country house. Jeongmin had gotten married the autumn before.
+261|Father said we should pitch a tent by the valley stream. It was the first family trip for the six of us. Father's timetable said “Watermelon into the water: 11:00.”
+262|Hyung, you're the first person I've ever seen wear dress shoes to a stream.
+263|I didn't know where my sandals were.
+264|Seoyun, come here. Let's put on sunscreen. Auntie will keep your face from burning.
+265|…Auntie, how are you so good at putting on sunscreen?
+266|Auntie's a school nurse. Rubbing on, sticking on, wrapping up, I'm good at all of it.
+267|Hyerin spread sunscreen carefully over the bridge of Seoyun's nose, then braided her wet hair into two plaits. Much faster than my braids, and much neater.
+268|Dad! Auntie braids them both the same on the first try!
+269|Dad learned on LAN cables.
+270|Jeongwoo, LAN cables are way too stiff. Next time, practice with yarn.
+271|All afternoon Jeongmin carried Seoyun on his shoulders, splashing in the water. Father grilled meat, and Mother cut watermelon in the shade. For the first time, I had nothing to do.
+272|Nothing to do. Strangely, it makes me anxious.
+273|(Lie down on the mat and close my eyes)
+274|Would you look at that, he's actually napping. This place works wonders.
+275|(Look for something to do and pick up the meat tongs)
+276|Put that down. Your job today is to play.
+277|Hyung, that's a sickness. Put resting on your schedule too.
+278|The water, the cicadas, Seoyun laughing. I could hear all of it with my eyes closed. That was what made me feel safe.
+279|I don't know how long it was. My stomach felt heavy. Seoyun was stacking wet pebbles on it, one at a time.
+280|Don't move. I'm up to twelve.
+281|…How many are you going for?
+282|Until you wake up.
+283|I pretended to sleep until she got to twenty.
+284|With the tongs taken away, I had nowhere to put my hands. Seoyun, watching me from the water, waved me over.
+285|Dad, then build a dam with me. This is work.
+286|Well, if it was work. I took off my dress shoes and hauled rocks. Everywhere we blocked it, the water leaked out the side.
+287|It's leaking here. We need to redo the design.
+288|No! The leaky part is the most fun!
+289|We kept fixing that leaky dam until the sun went low. The next day I couldn't straighten my back.
+290|Toward sunset, Hyerin and Seoyun sat side by side on a rock with their feet in the water. Between the sounds of the stream, I could hear them talking.
+291|Auntie. When you have a baby someday, will you be a mom?
+292|Mm-hm. I'll be that baby's mom.
+293|…Then am I just a niece now?
+294|Nope. For you, I'll always be Auntie. The mom spot belongs to Mom, and the auntie spot belongs to Auntie.
+295|And you know what? This spot's pretty great. No checking homework, just buying the good stuff.
+296|Then I like that spot.
+297|Seoyun leaned her head on Hyerin's shoulder. I watched from a distance, holding my wet shoes.

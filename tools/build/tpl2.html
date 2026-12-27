@@ -218,7 +218,8 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 @media (max-aspect-ratio:4/5){:root{--tx:clamp(16px,2.15vh,19px)}}
 @media (max-aspect-ratio:4/5){.choices{bottom:calc(var(--bh,150px) + var(--fs) + 4px + var(--safe-b))}}
 .choices button{text-align:left;padding:14px 18px;border:2.5px solid var(--ink);border-radius:6px;background:rgba(241,243,246,.97);font-size:17px;line-height:1.5;box-shadow:0 8px 22px rgba(0,0,0,.35);animation:cin .45s cubic-bezier(.2,.9,.3,1.2) backwards;transition:background .2s,transform .2s,opacity .3s}
-.choices button:hover{background:var(--lamp);transform:translateX(6px)}
+/* 손가락으로 누른 뒤 노란 강조가 다음 선택지까지 남지 않게, 마우스가 있을 때만 */
+@media (hover:hover){.choices button:hover{background:var(--lamp);transform:translateX(6px)}}
 .choices button.picked{background:var(--lamp);transform:scale(1.03)}
 .choices button.gone{opacity:0;transform:translateX(-30px)}
 @keyframes cin{from{opacity:0;transform:translateY(18px)}}
@@ -283,7 +284,8 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 .text .yet,.book .yet{opacity:0}
 .choices button.been{border-style:dashed}
 .choices .mk{display:block;font-style:normal;font-size:12px;line-height:1.3;color:var(--ink-soft)}
-.choices button.picked .mk,.choices button:hover .mk{color:var(--ink)}
+.choices button.picked .mk{color:var(--ink)}
+@media (hover:hover){.choices button:hover .mk{color:var(--ink)}}
 /* 글자 크기 */
 #game[data-size="1"]{--tz:1.2;--lh:38px}
 #game[data-size="2"]{--tz:1.42;--lh:44px}
@@ -438,6 +440,13 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 .tile .lock{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:44px;color:var(--ink-soft);background:repeating-linear-gradient(45deg,var(--paper-2) 0 8px,var(--paper) 8px 16px)}
 .tile span{padding:6px 10px;font-size:13.5px}
 .tile:disabled{cursor:default;color:var(--ink-soft)}
+.gnav{position:sticky;top:0;z-index:3;display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:4px 0 0;background:var(--paper);scrollbar-width:none}
+.gnav::-webkit-scrollbar{display:none}
+.gnav button{flex:none;min-height:40px;padding:6px 14px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);font-size:14px}
+.gnav button:focus-visible{background:var(--lamp)}
+@media (hover:hover){.gnav button:hover{background:var(--lamp)}}
+#gallery .gh{scroll-margin-top:62px}
+@media (max-width:520px){.gal{grid-template-columns:repeat(3,1fr);gap:7px}.tile span{padding:4px 6px;font-size:12px}.tile .lock{font-size:28px}}
 .gh{font-family:var(--display);font-weight:400;font-size:30px;margin:18px 0 6px}
 .endgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
 .endtile{position:relative;color:inherit;text-decoration:none;border:2.5px solid var(--ink);border-radius:4px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
@@ -597,19 +606,20 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
 
 <main id="gallery" class="screen" hidden>
   <div class="topbar"><h2 data-i="gallery">갤러리</h2><a class="pillbtn" href="#title" data-i="toTitle">타이틀로</a></div>
-  <h3 class="gh" data-i="endings">엔딩</h3>
+  <nav class="gnav" id="gnav"><button type="button" data-to="gEnd" data-i="endings">엔딩</button><button type="button" data-to="sideTop" data-i="sideH">등을 본 사람들</button><button type="button" data-to="gAlb" data-i="rollAlbum">앨범</button><button type="button" data-to="gWay" data-i="ways">갈림길</button><button type="button" data-to="gScn" data-i="scenes">장면</button></nav>
+  <h3 class="gh" id="gEnd" data-i="endings">엔딩</h3>
   <p class="note" id="eCount"></p>
   <div class="endgrid" id="egrid"></div>
   <h3 class="gh" id="sideTop" data-i="sideH">등을 본 사람들</h3>
   <p class="note" data-i="sideNote">엔딩을 하나 볼 때마다, 그 길을 곁에서 지켜본 사람의 짧은 이야기가 열립니다.</p>
   <div class="endgrid" id="sgrid"></div>
-  <h3 class="gh" data-i="rollAlbum">앨범</h3>
+  <h3 class="gh" id="gAlb" data-i="rollAlbum">앨범</h3>
   <p class="note" id="aCount"></p>
   <div class="agrid" id="agrid"></div>
-  <h3 class="gh" data-i="ways">갈림길</h3>
+  <h3 class="gh" id="gWay" data-i="ways">갈림길</h3>
   <p class="note" id="wCount"></p>
   <div class="wmap" id="wmap"></div>
-  <h3 class="gh" data-i="scenes">장면</h3>
+  <h3 class="gh" id="gScn" data-i="scenes">장면</h3>
   <p class="note" id="gCount"></p>
   <div class="gal" id="grid"></div>
 </main>
@@ -621,7 +631,7 @@ h2{font-family:var(--display);font-weight:400;font-size:38px;line-height:1;margi
     <p class="where" data-game><span id="menuWhere"></span><span data-main><span data-i="selfWorth">자존감</span> <span class="ticks" id="ticks"></span><small class="tnote" data-i="heartNote">엔딩은 이 막대가 아니라 갈림길에 꽂힌 책갈피가 정합니다</small></span></p>
     <button type="button" class="resume" id="resume" data-game data-i="resume">이어서 보기</button>
     <div class="grid2" data-game>
-      <button type="button" class="tbtn" id="saveb" data-main><span data-i="save">저장</span><small data-i="saveS">여섯 칸에 나누어 저장합니다</small></button>
+      <button type="button" class="tbtn" id="saveb" data-main><span data-i="save">저장</span><small data-i="saveS">열두 칸에 나누어 저장합니다</small></button>
       <button type="button" class="tbtn" id="loadb" data-main><span data-i="load">불러오기</span><small data-i="loadS">저장한 자리로 갑니다</small></button>
       <button type="button" class="tbtn" id="waysb" data-main><span data-i="ways">갈림길</span><small data-i="waysS">지나온 선택으로 돌아갑니다</small></button>
       <button type="button" class="tbtn" id="skipm"><span data-i="skip">읽은 대사 넘기기</span><small data-i="skipS">처음 보는 줄에서 멈춥니다</small></button>
@@ -800,6 +810,7 @@ let seen = new Set(load(SEEN, []));
 let view = "title", timer = null, full = "", typing = false, typeEl = null;
 let curBg = "", curVar = "", curFx = "", layerOn = "la", locT = null, pendingLoc = "";
 let auto = false, autoT = null, armed = false, lastSfxKey = "", track = "", away = false;   // away: 페이지가 화면 밖(백그라운드)에 있음
+const HISTK = "uri-appa-hist";
 let skip = false, skipT = 0, known = false, hist = [], beatT = 0, beatOn = false;   // known: 지금 줄을 예전에 읽었는지, hist: 되돌아갈 줄들
 let faceWho = "", faceSrc = "", faceOn = "fa", cardOn = false, endOn = false, bare = false;
 
@@ -992,7 +1003,7 @@ function setBgm(id){
   else bgmTo(t.file);
 }
 /* 장소 소리(파도, 매미, 강물, 사무실…): 같은 파일 두 개를 1.6초 겹쳐 이어서 이음매가 들리지 않게 돕니다 */
-const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46, ward:.36, shop:.44};
+const PLACE_G = {sea:.5, summer:.34, night:.4, street:.36, office:.34, airport:.34, river:.42, kitchen:.36, school:.3, cafe:.36, car:.36, wind:.42, pojang:.46, ward:.36, shop:.44, garden:.4};
 let place = null, placeId = "";
 function placeTick(){
   const p = place; if(!p) return;
@@ -1319,7 +1330,13 @@ function keepHist(){
   if(h && h.i===st.i && h.rp===st.rp && h.ri===st.ri) return;
   hist.push({i:st.i, rp:st.rp, ri:st.ri, score:st.score, f:Object.assign({}, st.f), obg:st.obg, log:st.log.slice(), ck:st.ck.slice()});
   if(hist.length>300) hist.shift();
+  if(!side) store(HISTK, {i:st.i, rp:st.rp, ri:st.ri, n:st.log.length, h:hist.slice(-20).map(x=>[x.i,x.rp,x.ri,x.score,x.f,x.obg,x.log.length,x.ck.length])});
   $("backb").disabled = hist.length<2;
+}
+/* 새로 고친 뒤: 저장된 자리와 맞을 때만 마지막 스무 줄을 되살립니다 */
+function reviveHist(){
+  const o = load(HISTK, null); if(side || !o || !Array.isArray(o.h) || o.i!==st.i || (o.rp||"")!==(st.rp||"") || (o.ri||0)!==(st.ri||0) || o.n!==st.log.length) return [];
+  return o.h.filter(x=>S[x[0]]).map(x=>({i:x[0], rp:x[1], ri:x[2], score:x[3], f:x[4]||{}, obg:x[5], log:st.log.slice(0,x[6]), ck:st.ck.slice(0,x[7])}));
 }
 function goTo(h){
   stopSkip(); clearTimeout(timer); clearTimeout(autoT); typing = false; setBare(false);
@@ -1752,6 +1769,7 @@ $("mNew").onclick = () => {
 };
 $("mSet").onclick = openMenu;
 $("eSide").onclick = e => { location.hash = "#side-" + e.currentTarget.dataset.x; };
+$("gnav").onclick = e => { const b = e.target.closest("[data-to]"); if(b) $(b.dataset.to).scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"}); };
 $("eGal").onclick = () => { location.hash = "#gallery"; };
 $("eNew").onclick = () => { restart(); };
 $("eTitle").onclick = () => { location.hash = "#title"; };
@@ -1775,7 +1793,7 @@ function route(){
     const s = load(SAVE, null);
     if(side){ st = fresh(); st.i = SIDES[side]; }
     else if(s && typeof s.i==="number" && S[s.i]) st = unpack(s);
-    hist = []; skip = false; curMusic = ""; badge(); sizeUp(); $("backb").disabled = true;
+    hist = reviveHist(); skip = false; curMusic = ""; badge(); sizeUp(); $("backb").disabled = hist.length<2;
     curBg = ""; curVar = ""; curFx = ""; setMood(""); faceWho = ""; faceSrc = ""; cardOn = false; endOn = false; lastSfxKey = ""; setBare(false);
     $("chcard").hidden = true; $("ending").hidden = true; efx.stop();
     requestAnimationFrame(()=>{ render(); $("box").focus({preventScroll:true}); });

@@ -155,7 +155,7 @@ PLACE = {
   'street': 'store alley_run busstop street taxi_night taxi_mom night_phone commute_call',
   'office': 'office officekid k1_late postit server_down hiragana_office allnighter meeting_call',
   'airport': 'airport kansai',
-  'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen side_dishes kimjang aunt_kimbap songpyeon_prep friend_visit',
+  'kitchen': 'kitchen_hair k1_box lunchbox_night kitchen_teen kitchen_lesson dorm_kitchen aunt_kimbap songpyeon_prep friend_visit',
   'school': 'sports entrance songpyeon cooking school_gate gate_lanyard graduation',
   'cafe': 'cafe ex_cafe signing exhibition blind_date bestseller',
   'car': 'car_back bus_home',
@@ -163,6 +163,7 @@ PLACE = {
   'pojang': 'pojang',
   'ward': 'hospital hosp_room',
   'shop': 'book book_night book_notice trio_call',
+  'garden': 'yard yard_bye wed wed_call chuseok picnic_box campus kimjang',
 }
 for p, ks in PLACE.items():
     for k in ks.split():
