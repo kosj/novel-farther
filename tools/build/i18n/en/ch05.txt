@@ -1,10 +1,10 @@
 731|Chapter 5  The Closed Door
 732|Once she started middle school, Seoyun began closing her door.
-733|A hand-drawn sign went up on it. A drawing of a knocking hand, and beneath it, small: “Please.”
+733|A hand-drawn sign went up on it. A drawing of a knocking hand, and beneath it, small: “I mean it.”
 734|One semester was enough for the voice that used to call “Dad” to turn into “Yeah.” and “Never mind.”
 735|She stopped coming to work with me on Saturdays. The floor beside my chair felt empty.
 736|Hey, isn't Seoyun coming anymore? The design team girls keep asking.
-737|Minho Park, the new hire that year, had seen Seoyun's last Saturday exactly once.
+737|Park Minho, who'd joined that year, had met Seoyun exactly once: on her last Saturday at the office.
 738|Puberty. These days I see her door more often than her face.
 739|Aw, I didn't talk to my dad for three years at that age either. But I never missed a meal.
 740|Is that supposed to be comforting?
@@ -17,18 +17,18 @@
 747|No book, no job, no one had ever taught me about this moment.
 748|My child, behind the door. What do I do?
 749|(Run to the convenience store)
-750|The convenience store at midnight. Standing at the shelf, I was more serious than when reading a bug report.
+750|The convenience store at midnight. I studied that shelf harder than I'd ever studied a bug report.
 751|With wings, regular, medium, large. I didn't know the difference, so I grabbed one of every kind.
-752|The woman at the counter looked at the basket, looked at me once, and silently added a hand warmer.
+752|The woman at the counter looked at the basket, looked at me once, and silently added a heat pack.
 753|For your daughter? Keep her tummy warm. This one's on me.
 754|(Call Mother)
 755|What is it at this hour? …Oh my. Well, it's time.
-756|Go to the convenience store right now. You don't need to know the kinds, just buy them all. And a hand warmer.
+756|Go to the convenience store right now. You don't need to know the kinds, just buy them all. And a heat pack.
 757|And Jeongwoo. Don't make a fuss. It's something to celebrate.
 758|The convenience store at midnight. I grabbed one of every kind, just as Mother told me.
 759|I set the bag down in front of her door and knocked twice.
-760|I left it outside. I bought every kind, so use whichever fits. There's a hand warmer too.
-761|And Seoyun. They say this isn't being sick, it's growing up. Congratulations.
+760|I left it outside. I bought every kind, so use whichever fits. There's a heat pack too.
+761|And Seoyun. They say it's not being sick, it's growing up. Congratulations.
 762|After a long while, the door opened a hand's width. A hand came out and pulled the bag inside.
 763|…Dad.
 764|Yeah.
@@ -40,22 +40,22 @@
 770|In the morning the plate was always back outside the door, empty.
 771|That Friday, on my way to work, I called my sister-in-law. Hyerin is a school nurse. She'd moved to a middle school that year.
 772|Jeongwoo, you did great. Even the heat pack? I'm giving you points for that.
-773|What comes next... I don't know what I'm supposed to do. I heard there's underwear and things too.
-774|Next is my turn. This Saturday, lend Seoyun to me.
+773|What comes next… I don't know what I'm supposed to do. I heard there's underwear and things too.
+774|What comes next is my turn. This Saturday, let me borrow Seoyun.
 775|On Saturday, Hyerin took Seoyun to the department store. I was the driver and the bag carrier. And the man who waited two hours on a bench outside the underwear shop.
 776|Every so often their laughter leaked out of the shop. A sound I had never once heard from behind her closed door.
-777|Dad, don't look. You don't look in the shopping bag.
+777|Dad, don't look. No peeking in the bag.
 778|I'm not looking. Dad is looking at the ceiling right now.
 779|Jeongwoo, you must have memorized the ceiling pattern by now.
 780|In the car on the way back, the two of them whispered in the back seat. Hyerin handed her a flowered pouch. A few pads, a heat pack, painkillers, and a note.
 781|If it starts suddenly at school, go to the nurse's office. Even if it's not Auntie's school, every school nurse is on Auntie's side.
-782|...Auntie. It's kind of hard to ask Dad about stuff like this.
+782|…Auntie. It's kind of hard to ask Dad about stuff like this.
 783|Then ask Auntie. But make sure you say thank you to your dad. I saw the convenience store receipt from that night. He bought one of every kind.
-784|...I know. He even bought the large ones.
+784|…I know. He even bought the large ones.
 785|The back seat shows in the rearview mirror.
 786|(Pretend I didn't hear and turn up the radio)
 787|With the song turned up, the whispering in the back seat grew a little easier too.
-788|“If anyone should say thank you, it's me, to Hyerin.”
+788|“I'm the one who should be thanking Hyerin.”
 789|Then give me the big piece of boiled pork at kimjang this year.
 790|Dad, stay out of it. This is girl talk.
 791|That night, a note was stuck beside the plate of peaches I'd left at her door. “Gave the large ones to Auntie. Thanks.”
@@ -68,11 +68,11 @@
 798|Why'd you come? It's embarrassing.
 799|Seoyun's eyes passed over my company ID and my worn-out hoodie.
 800|“It's embarrassing.”
-801|“I came even if it's embarrassing. You need at least one person on your side.”
+801|“Embarrassing or not, I came. You need at least one person on your side.”
 802|Her shoulders trembled, just slightly. Still, she never looked at me.
 803|(Say nothing)
 804|I opened my mouth, then closed it. The other parent was in a suit.
-805|(Right. She has reason to be embarrassed. With a dad like this.)
+805|(Right. Who wouldn't be embarrassed, with a dad like me?)
 806|I left the ID hanging where it was and stood there. This was my good suit.
 807|I took off the ID and put it in my pocket. My neck felt bare.
 808|In the car home, Seoyun only looked out the window. The moment we got home, she exploded.
@@ -88,9 +88,9 @@
 818|Morning. The plate was empty, and on the back of the sticky note was a drawing.
 819|A drawing of an empty plate. And wobbly letters: “Ate. Sorry about yesterday.”
 820|I put that sticky note in my wallet. It's still there.
-821|Closing the door is part of growing up. There's a part she has to grow alone, inside that door.
+821|Closing the door is part of growing up. Some growing she has to do alone, on the other side of it.
 822|It's because I can't do a mom's share for her.
-823|You do your share. Plenty of kids with moms in this world don't get a mom's share either.
+823|You do your share. Even kids who have moms don't all get a mom's share.
 824|A parent's job is to keep watch outside the door. Opening it is the child's job.
 825|Father had never been the kind of man to say things like that. I looked at him, a little surprised.
 826|What. I stood outside your door too. You won't remember.
@@ -99,12 +99,12 @@
 829|I didn't do it well either. I just stood there.
 830|Standing there is the hardest part. Most people either break the door down or walk away.
 831|“You too, Father? …I didn't know.”
-832|You're not supposed to know. From inside the door, you can't see outside it.
+832|You weren't supposed to. From inside the door, you can't see who's outside it.
 833|That was as far as Father went. He opened his newspaper. He didn't fold it again that day.
 834|Autumn of ninth grade. There was an art exhibition at Seoyun's school festival.
 835|Seoyun just left the notice on the table and said nothing. I knew that silence was an invitation.
-836|And of all days, the server went down that day.
-837|The outage recovery finished at nine p.m. The festival ended at six.
+836|And that, of all days, was the day the server went down.
+837|We got it back up at nine p.m. The festival had ended at six.
 838|The face reflected in the convenience store window outside our building was the face of a man who'd broken a promise.
 839|The festival ended three hours ago.
 840|(Buy a cake and go home)
@@ -114,20 +114,20 @@
 844|The school gate was closed. The security guard came out with a flashlight.
 845|Han Seoyun's dad? Your daughter left this with me. Said you'd come, even if late.
 846|It was the exhibition pamphlet. Seoyun's work was circled. <The Plate Outside the Door>.
-847|That night I stood outside her closed door. Empty-handed instead of with a fruit plate.
-848|Seoyun. Dad didn't make it. I'm sorry. I won't make excuses.
+847|That night I stood outside her closed door. This time I had no plate of fruit, just empty hands.
+848|Seoyun. I didn't make it. I'm sorry. I won't make excuses.
 849|It was quiet for a long time. Then the door opened. For the first time in two years, all the way.
 850|I know. The server crashed. Uncle Minho texted me.
-851|And the security guard called. He said some man had been standing at the gate for ten minutes, and was he my dad.
+851|And the security guard called. He said some man had been standing at the gate for ten minutes, and was that my dad.
 852|I saw the cake too. You can still read the “Congrats on Passing.” What did I pass?
 853|…Being my daughter.
-854|There've been days you couldn't come, but never a day you didn't.
+854|There've been days you couldn't make it. Never a day you didn't try.
 855|Seoyun brought a framed picture from her desk. In it were a dark hallway, a closed door, and a plate of apples set in front of it.
 856|And a big hand setting down the plate. A black brace on the wrist.
 857|I won a prize. Silver. Gold went to a landscape, but mine's drawn better.
 858|…Even Dad can see that.
-859|You can't tell good art.
-860|I can tell this one. It's my hand.
+859|You don't know the first thing about art.
+860|I know this one. It's my hand.
 861|That Friday it rained. Seoyun hadn't taken an umbrella.
 862|I took a half day and stood at the school gate. I had only one umbrella. As always. I only ever thought of hers.
 863|Why do you always bring just one umbrella? What about you?

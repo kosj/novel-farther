@@ -5,13 +5,13 @@
 1867|Boss, this choice here. “Dad makes kimbap / Dad buys kimbap.” Which did you actually pick?
 1868|…I agonized over both. So we're putting in both. Whichever you pick, you end up taking out the seaweed at four in the morning.
 1869|Then the choice doesn't mean anything.
-1870|It does. The agonizing stays with you. People are remembered less for the result than for the time they spent hesitating.
+1870|It does. The hesitating stays with you. People are remembered less for what they chose than for how long they hesitated.
 1871|…You've gotten a lot more talkative lately, Boss.
 1872|In March, the CEO called me in.
-1873|Han, go to Kyoto for a bit. A meeting with the author, plus a signing to announce the game adaptation. The author insists we send her father.
+1873|Han, I need you in Kyoto. There's a meeting with the author, and a signing where we announce the game. The author insists we send her father.
 1874|I've never once been abroad.
 1875|You're going to see your daughter, what's scary about that? You have a passport, right?
-1876|I had a passport. One I'd made just in case when Seoyun left the country, without a single stamp in it.
+1876|I had one. I'd gotten it just in case, back when Seoyun got hers. There wasn't a single stamp in it.
 1877|On Thursday, I brought up the business trip at the bookstore.
 1878|I'm going to Kyoto next week. For five days.
 1879|Oh, how wonderful. You'll be seeing your daughter for the first time in two years, won't you?
@@ -24,35 +24,35 @@
 1886|Kansai Airport. At the first immigration check of my life, I froze when asked the purpose of my visit.
 1887|Uh… daughter. My daughter. Character… number one.
 1888|The officer smiled and stamped my passport. The first stamp in it.
-1889|When the arrival gates opened, someone with an art bag on her shoulder was standing there holding a sign.
-1890|A man in glasses, drawn in crayon. I didn't need to see the back to know what it said. “My Dad = Character No. 1.” It was the sign from Sports Day, eleven years ago.
+1889|When the arrivals doors slid open, someone was standing there holding a sign, an art bag on her shoulder.
+1890|A man in glasses, drawn in crayon. I didn't need to see the back to know what it said. “My Dad = Character No. 1.” It was the sign from sports day, eleven years ago.
 1891|Dad!
 1892|Seoyun came running. In two years her hair had grown a little longer, and the faded yellow hairpin was still in her bangs.
 1893|I dropped my bag and opened my arms. Seoyun crashed into them.
 1894|Dad, you've lost weight. Did you eat?
 1895|I had two in-flight meals. You?
-1896|I couldn't eat since this morning because you were coming.
+1896|Not since this morning. I was too excited you were coming.
 1897|Where's the itinerary?
 1898|Didn't make one.
 1899|Whoa. I have to draw this.
 1900|Where's the itinerary?
 1901|…Up to Plan D.
 1902|I knew it. Hand it over.
-1903|There in the middle of the airport, crying and then laughing, we traded an eleven-year-old greeting.
+1903|There in the middle of the airport, crying and then laughing, we said the same hello we'd been saying for eleven years.
 1904|Seoyun's dorm room was six tatami mats. One whole wall was drawings.
 1905|My hands, my back, my ears. And drawings I'd never seen. A man tilting his umbrella at a rainy bus stop.
 1906|This… when did you draw it?
-1907|Auntie Jisoo told me on a postcard. That you gave her your whole umbrella and left. I heard that and drew all night.
+1907|Auntie Jisoo told me on a postcard. That you gave her your only umbrella and left. I heard that and drew all night.
 1908|You two talk about things like that?
 1909|We're the author and her first reader, of course we do. We talk about you behind your back, too.
-1910|They say the two of them talk about me behind my back.
+1910|So the two of them talk about me behind my back.
 1911|“…What do you say about me?”
 1912|That you reply to texts in three seconds, but go four weeks without saying the things that actually matter.
 1913|…I fixed that.
 1914|I know. I heard about that too. The No Running Away Treaty.
 1915|“I'm glad you two get along.”
-1916|Dad, honestly, I was scared. That if someone came to be beside you, my place would get smaller.
-1917|But she doesn't touch my place. She's the kind of person who sets one more chair beside it.
+1916|Dad, honestly, I was scared. That if someone else came along, my place beside you would shrink.
+1917|But she left my place alone. She's the kind of person who sets one more chair beside it.
 1918|On the desk were a bamboo mat and seaweed for kimbap. Seoyun laughed, embarrassed.
 1919|I roll them here too. They still burst. My Japanese friends think that's the Korean style.
 1920|The next day, a bookstore in central Kyoto. A signing that doubled as the announcement of the game.
@@ -62,7 +62,7 @@
 1924|The young Japanese man in front of me glanced at me, then looked from the book cover to my wrist and back. And his eyes went wide.
 1925|I couldn't catch what he shouted. I only heard the word “otōsan,” and “kyarakutā ichiban.”
 1926|The whole line turned around. Applause broke out. Someone was crying. People held out their books and pointed at my hands.
-1927|(These people… know me. My kimbap, my last-place run, my plate.)
+1927|(These people… know me. My kimbap, my dead-last finish, my plates of fruit.)
 1928|The people in line are clapping.
 1929|(Bow clumsily)
 1930|I bowed ninety degrees. I didn't know any Japanese, so I spoke in Korean. “Thank you. For reading my daughter's book.”
@@ -71,7 +71,7 @@
 1933|My legs locked. I'd never been applauded, so I didn't even know how to stand.
 1934|Then an old man came up and wrapped my hand in both of his. Only then could I breathe.
 1935|Each time someone held out a hand, I took it, one at a time.
-1936|Each time someone held out a hand, I wiped my palm on my trousers first.
+1936|Each time someone held out a hand, I wiped my palm on my pants first.
 1937|The old man said one thing in halting Korean. He seemed to have practiced it.
 1938|Good… father.
 1939|In forty-nine years, no one had ever said that to me. Instead of answering, I just nodded.
@@ -98,27 +98,27 @@
 1960|Yep. Very sudden. You two sit here. That rock right there is the best spot.
 1961|Seoyun made a fist where only I could see it, and ran off. Her art bag bounced on her back.
 1962|We sat side by side on the rocks of the bank. About a hand's width apart. The water murmured.
-1963|Your daughter's good at directing.
+1963|Your daughter knows how to set a scene.
 1964|I don't know who she gets it from.
 1965|From you. Setting the stage without saying a word.
 1966|For a while we both just looked at the river. My hand and hers lay on the rock, a hand's width apart.
 1967|The book in my bag touched my knee. “Now it's your turn, Dad.”
 1968|A hand's width apart. Say it, or not?
-1969|“Jisoo. I'm not someone who gives people butterflies. But still…”
+1969|“Jisoo. I'm not someone who makes hearts flutter. Even so…”
 1970|Never mind the first part. Just tell me what comes after “even so.”
 1971|…Even so, I like you.
 1972|“Jisoo. I like you. I'm asking, not guessing. How do you feel about me?”
 1973|Having said it, I held my breath. The longest three seconds of my forty-nine years.
-1974|(Fail to say it in the end)
-1975|My mouth opened and closed. Three times. The sound of the river covered my turn.
+1974|(Can't get the words out)
+1975|My mouth opened and closed. Three times. The sound of the river swallowed my turn.
 1976|…The river's beautiful. It really is the best spot, like your daughter said.
 1977|Yes. …It is the best spot.
 1978|…Want to see the logs?
 1979|Yes.
-1980|I have butterflies right now. For a year now. Since the bus stop.
+1980|My heart's fluttering right now. It has been for a year. Since the bus stop.
 1981|So don't say you're not someone who makes hearts flutter. It's rude to mine.
 1982|She moved her hand. The hand's width was gone. On the back of my hand rested the hand that had carried books.
-1983|Let me ask too. I'm a person who has nothing but a bookstore. I've failed once, and I scare easily. Is that all right?
+1983|My turn to ask. All I have is a bookstore. I've failed once, and I scare easily. Is that all right?
 1984|That bookstore is how I breathe. And I've failed too. As for being scared… let's be scared together.
 1985|Then a drop of water fell on my forehead. Kyoto spring rain.
 1986|I dug through my bag. I'd packed two umbrellas. I was sure of it. Only then did I remember: they were standing side by side on the shoe cabinet in Seoyun's dorm.
@@ -135,7 +135,7 @@
 1997|Thank you, Jeongwoo. Truly.
 1998|But… I still don't really know you. You were always one step behind. At the bookstore, at the bus stop, in that alley.
 1999|That one step made me stand just as far away. So let's go a little slower. I'm not saying let's go backward.
-2000|Slowly. I retranslated that word in my head over and over. Did it mean no? Did it mean a mistake?
+2000|Slowly. I retranslated that word in my head over and over. Did it mean no? Did it mean there'd been a mistake?
 2001|Then a drop of water fell on my forehead. Kyoto spring rain. Jisoo took out Rental No. 1 and held it over my head.
 2002|I have to do what the author asked. She asked me to hold an umbrella over you.
 2003|We sat under one umbrella. The hand's width between us stayed. On the bridge across the river, someone slowly lowered a sketchbook.

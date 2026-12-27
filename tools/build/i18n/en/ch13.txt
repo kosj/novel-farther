@@ -1,7 +1,7 @@
 1625|Chapter 13  New Project
 1626|In the first week after the site opened, a hundred orders came in. Jisoo's handwritten recommendation cards were going around online.
-1627|In the second week, three hundred. Jisoo hurt her wrist wrapping, and borrowed one of my braces.
-1628|The “Closing” notice came off the window. A new one went up in its place. “We're staying open. Those who took a wrong turn are welcome.”
+1627|In the second week, three hundred. Jisoo hurt her wrist wrapping packages, and borrowed one of my braces.
+1628|The “Closing” notice came off the window. A new one went up in its place. “We're staying open. Wrong turns welcome.”
 1629|The landlord wants to renew the lease. He'll even lower the increase. He says more people have been coming to this alley lately.
 1630|That's great.
 1631|So what's your fee, Mr. Developer?
@@ -13,12 +13,12 @@
 1637|Friday afternoon, the CEO called everyone into the conference room. The team lead Seoyun once drew as a man with a big belly is the CEO now. He says he lost twenty kilos because of that drawing.
 1638|We've landed a big contract. We're turning an illustrated essay that sold three hundred thousand copies in Japan into a visual novel.
 1639|The author named our company personally. Said she wouldn't do it anywhere else.
-1640|Us? Why? We've never done a source that big.
-1641|That's… something you'll understand when you see the original, Han.
+1640|Us? Why? We've never worked with a title that big.
+1641|Well… you'll understand when you see the book, Han.
 1642|Everyone in the meeting room was looking at me and holding back smiles. The very same faces I'd been seeing for months.
 1643|Friday night. With everyone gone home, Minho brought the source materials to me in the empty office.
 1644|Boss. I think you should look at these materials yourself.
-1645|Minho avoids my eyes. A thin book was set on my desk. Face down.
+1645|Minho wouldn't meet my eyes. He set a thin book on my desk. Face down.
 1646|I turned the book over.
 1647|The cover. A drawing of a big hand holding a small one. A black brace on the wrist.
 1648|The same composition as the drawing that had been stuck beside my monitor for fourteen years. Only the lines were the lines of a twenty-year-old.
@@ -32,12 +32,12 @@
 1656|At sports day, Dad came in dead last. In dress shoes, smiling. I am the daughter of the man who ran the longest in the world.
 1657|In the spring of fourth grade, I lied that Mom was busy. In the fall, Dad came to school wearing Grandma's flowered apron. Among all the moms, his songpyeon were the ugliest. I haven't lied since that day.
 1658|In middle school, I closed my door. Every day, there was cut fruit outside it. That plate was the whole of my adolescence.
-1659|Every weekend Dad secretly took freelance jobs. To pay for my academy. I pretended not to know, and drew a hundred pictures of his back instead.
-1660|Dad backed up every one of my drawings. The file names were corny. I love that corny folder more than anything in the world.
+1659|Every weekend Dad secretly took freelance jobs. To pay for my art lessons. I pretended not to know, and drew his back a hundred times instead.
+1660|Dad backed up every one of my drawings. The file names were lame. I love that lame folder more than anything in the world.
 1661|I was on every page. Me running last, me setting down the plate, me asleep at the table, me waving at the airport.
 1662|Views of my back I had never once seen.
 1663|And the last episode. Drawn in Kyoto, a story I didn't know.
-1664|Dad once told me that someone like him might be a little boring. I laughed and said, no, they don't make your heart flutter.
+1664|Dad once told me that someone like him might be a little boring. I laughed and said, I know. They don't make your heart flutter.
 1665|Dad laughed along with me that day, and then washed the same cup twice. It didn't come back to me until I was in Kyoto.
 1666|I was wrong. Nothing in the world makes your heart flutter like someone who is there, in the same place, every day. I should have said so to his back that day, while he did the dishes.
 1667|On rainy days, Dad brings only one umbrella. He forgets about his own. So I wish someone would hold an umbrella over my dad.
@@ -50,7 +50,7 @@
 1674|Fixing our bugs without telling us. Buying dinner for the new kid. We just let you, for years.
 1675|My hands shake as I hold my daughter's book.
 1676|(Hold the book close)
-1677|For the first time in forty-eight years, I cried out loud.
+1677|For the first time in forty-eight years, I sobbed out loud.
 1678|Minho quietly pushed the whole box of tissues over, and turned off the meeting room lights.
 1679|“…Let's set the schedule first. It's my daughter's work; there can't be any bugs.”
 1680|I said that, but the text on the monitor blurred until I couldn't see a single line.
@@ -65,8 +65,8 @@
 1689|And slowly smiled. The face of someone who had waited a long time.
 1690|The time has finally come.
 1691|She took the thin book out from under the counter. The same cover. Only there was a water stain on the corner.
-1692|This is the book you wiped with your sleeve at the bus stop that day. I couldn't get the stain out. I didn't get it out.
-1693|Since when… did you know?
+1692|This is the book you wiped with your sleeve at the bus stop that day. I couldn't get the stain out. I didn't want to.
+1693|How long… have you known?
 1694|At the bus stop I didn't. I just thought you were a strange man. Getting soaked himself, holding an umbrella over books.
 1695|The second time, you told me. That your daughter studies art in Kyoto. That she'd drawn nothing but her dad's hands since she was seven.
 1696|That night I reread this book. A dad who brings only one umbrella. A dad whose ears go red first. It all matched.
@@ -120,7 +120,7 @@
 1744|Seoyun screamed on the screen. Someone banged on the wall from the next dorm room.
 1745|You and the woman I asked to hold an umbrella over you?! Even if I drew this, my editor would say it's too contrived!
 1746|I was the one who held the umbrella.
-1747|Of course you were. You're Dad. Oh, I really… Dad, can I cry?
-1748|Cry. I was crying until just now too.
+1747|Of course you were. You're Dad. Oh, man… Dad, can I cry?
+1748|Go ahead. I was crying until a minute ago too.
 1749|That night I rolled kimbap by myself. For the first time since Seoyun left. The sides burst again. I took a photo and sent it to her.
 1750|(text) Same as ever. That's why I love it.

@@ -18,13 +18,13 @@
 1420|My mother fell. They say she's fine. She's fine, but… I'm not.
 1421|Once I'd said it, my hands really were shaking. Jisoo got up without a word and went to the vending machine.
 1422|When she came back, she was holding two paper cups.
-1423|It's job's tears tea. They didn't have barley tea.
+1423|It's yulmu, another grain tea. They didn't have barley.
 1424|The warmth of the tea reaches my hands.
 1425|(Take it, and be honest) “Actually, I was scared.”
 1426|After my daughter left, it's just my parents, and someday they'll… That was the first time the thought hit me.
 1427|I lost my father three years ago. The corridor looked exactly like this.
 1428|There was no one beside me then. That's why I'm sitting here now. Because I know what it means to have someone beside you.
-1429|(Take it, and pretend you're fine) “Thank you. It's nothing.”
+1429|(Take it, and pretend I'm fine) “Thank you. It's nothing.”
 1430|People who are fine don't grip a paper cup that hard.
 1431|I looked down. The cup was crushed. Sheepishly, I loosened my grip.
 1432|I lost my father three years ago. The corridor looked exactly like this. So you don't have to pretend you're fine in front of me.
@@ -44,11 +44,11 @@
 1446|The two of them debated the origin of barley in the ER corridor for ten minutes. I stood between them holding the receipt.
 1447|In the taxi home, Mother looked out the window and said:
 1448|That young lady saw you shaking and went and got you tea. Didn't comfort you with words.
-1449|People like that are rare. She's your kind.
+1449|People like that are rare. She's cut from the same cloth as you.
 1450|The next week, I didn't take a wrong turn. I walked straight to the bookstore. In my hand was a bag of barley.
 1451|My mother asked me to give you this. It's the barley she uses.
 1452|Your mother? Oh my goodness. How's her wrist?
-1453|She put flower stickers on her cast. She told me to put some on too.
+1453|She put flower stickers on her cast. She wants me to put some on my brace too.
 1454|Jisoo opened the bag, smelled it, and closed her eyes.
 1455|This is really good barley. I should give something back.
 1456|She took a thin picture book from under the counter, hesitated, and put it back.
@@ -65,8 +65,8 @@
 1467|Bookstore. Barley tea. Grandma's cast. Explain.
 1468|I just dropped off some of Grandma's barley.
 1469|To who?
-1470|The bookstore owner's.
-1471|Is the owner a grandpa or an auntie?
+1470|The bookstore owner.
+1471|And is this owner an old man or a lady?
 1472|…Someone who wears glasses.
 1473|Dad, your ears are so red they're going off the screen.
 1474|I tilted the camera. It didn't help. Seoyun had been an expert on my ears for fourteen years.
@@ -78,7 +78,7 @@
 1480|Nothing. Dad, what's she like?
 1481|Seoyun asks about her.
 1482|“She doesn't comfort you with words. She goes and gets you tea instead.”
-1483|…So she's your kind.
+1483|…So she's cut from the same cloth as you.
 1484|Your grandmother said the same thing.
 1485|Grandma already met her! And you don't have a single photo. I'm the only one who hasn't seen her face. No fair!
 1486|“I don't know. She's just the bookstore owner.”

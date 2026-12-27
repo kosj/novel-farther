@@ -6,16 +6,16 @@
 1140|I almost dropped the mug. Cocoa splashed onto the back of my hand.
 1141|You got in? Really? Read it again. Are you sure you didn't misread the Japanese?
 1142|I read it three times. “Accepted” is in kanji, I can't get it wrong.
-1143|I tried to lift Seoyun up in a hug, heard something in my back, and stopped. Instead I messed up her hair like crazy.
+1143|I tried to sweep Seoyun up in my arms, but something popped in my back and I gave up. I messed up her hair instead.
 1144|Ah, my hair! …But Dad.
-1145|Maybe I shouldn't go. Grandpa's bankbook, that's their retirement. And leaving you here alone, too.
-1146|Who's going to ask whether you've eaten?
-1147|“Who's going to ask whether you've eaten?”
-1148|“Honestly, Dad's scared too. But go.”
+1145|Maybe I shouldn't go. That bankbook is Grandma and Grandpa's retirement. And I'd be leaving you all alone.
+1146|Who's going to ask if you've eaten?
+1147|“Who's going to ask if you've eaten?”
+1148|“Honestly, I'm scared too. But go.”
 1149|That's the first time I've heard you say you're scared.
 1150|I'm scared. Of this place going quiet, and of not being able to get to you when you're sick.
-1151|…Then I have to go even more. If you're putting up with being scared, I can't not go.
-1152|“Go. Don't worry about Dad.”
+1151|…Then now I really have to go. If you can be scared and still tell me to, I can't back out.
+1152|“Go. Don't worry about me.”
 1153|…You're always like that. Never saying anything about yourself.
 1154|Fine. I'll go. But later you have to listen to everything I have to say.
 1155|Then tell me your interview answer now. You said you'd tell me if you got in.
@@ -24,7 +24,7 @@
 1158|What is it?
 1159|Still a secret. When it's done, I'll show you first… no, I'll show you last.
 1160|What kind of order is that?
-1161|My order.
+1161|Mine.
 1162|A month and a half until she left. We made a to-do list. Being a programmer's daughter, Seoyun drew it up as a table.
 1163|Passport, visa, dorm application, currency exchange. And in the bottom row, a line Seoyun wrote in herself.
 1164|“Learn to roll kimbap.”
@@ -34,11 +34,11 @@
 1168|Sunday afternoon, we laid out seaweed, rice, and pickled radish on the table. The same table as four a.m. thirteen years ago.
 1169|Spread the rice thin. Get greedy and it bursts.
 1170|So you burst yours because you got greedy.
-1171|Dad's burst because I wanted to give you lots of filling. That's not greed, it's…
+1171|Mine burst because I wanted to give you lots of filling. That's not greed, it's…
 1172|Love. I know.
 1173|The first kimbap Seoyun rolled burst at the side, as if on cue. She held it up and laughed for a long time.
 1174|It's hereditary.
-1175|Burst kimbap, hereditary, she says.
+1175|Burst kimbap is hereditary, she says.
 1176|“I passed that down too. Sorry.”
 1177|Why sorry? I like it. It's a sign it's ours.
 1178|Let's make it the family motto. Burst or not, it tastes the same!
@@ -50,11 +50,11 @@
 1184|They say the water in Japan tastes different. Boil this barley tea. It'll taste like home.
 1185|Grandma, don't say things like that, I'm going to cry.
 1186|Cry. Cry it all out here and smile at the airport. Your dad will be the one crying there.
-1187|I won't cry.
-1188|You're crying. Your voice is already wet.
+1187|I'm not going to cry.
+1188|You are. Your voice is halfway there already.
 1189|In the evening, Jeongmin's family came. Hyerin handed Seoyun a flowered pouch. The same pattern as the one she got in middle school.
 1190|This time I packed medium instead of large. Painkillers, stomach medicine, bandages. And a note.
-1191|...Auntie, I'll read the note on the plane. If I read it here, I'll cry.
+1191|…Auntie, I'll read the note on the plane. If I read it here, I'll cry.
 1192|Hajun, your big sister's going to Japan. Say bye.
 1193|Four-year-old Hajun clung to Seoyun's leg and wouldn't let go for a long time.
 1194|Seoyun lay on the porch and drew one last picture. The same spot, the same pose, as thirteen years ago.
@@ -63,22 +63,22 @@
 1197|The departure hall at Incheon Airport. Her art bag was bigger than her suitcase.
 1198|There was a new hairpin in Seoyun's bangs. The same yellow, which I'd bought last night at the same stationery shop.
 1199|Dad, go on some dates while I'm gone. I mean it.
-1200|Don't worry about Dad. Just make sure you eat properly.
-1201|I'm going to be someone who draws characters. Characters that make people's hearts warm.
-1202|I've already decided my first model. It's a secret, though.
+1200|Don't worry about me. Just make sure you eat properly.
+1201|I'm going to be someone who draws characters. The kind that make people feel warm inside.
+1202|I've already picked my first model. It's a secret, though.
 1203|Character No. 1?
 1204|Seoyun's eyes went wide. She hadn't expected me to remember the sports day sign.
 1205|…You remember.
 1206|Dad backs up everything important.
 1207|The boarding announcement sounded. Seoyun hugged me hard, once. Her hairpin pressed into my shoulder.
-1208|Dad, pack two umbrellas. Not mine anymore. Yours.
-1209|And shout it again this time. That I'm riding all by myself. I don't fall over anymore.
+1208|Dad, pack two umbrellas from now on. So there's always one for you.
+1209|And shout it this time too. That I'm riding by myself. I won't fall now.
 1210|And don't tell me this time, either. When you let go.
 1211|Seoyun went in without looking back once.
 1212|Seoyun! You're going all by yourself!
 1213|Everyone in the departure hall turned to look. Seoyun didn't. She just threw one arm up in the air.
 1214|I didn't tell her. I just waved until I was out of breath. Far off at the end, Seoyun's arm went up once and came down.
-1215|When I lowered my hand, the palm was still open. Like Father's on the farm road, seven years before.
+1215|When I lowered my hand, the palm was still open. Like Father's on the paddy road, seven years before.
 1216|When I got home, there was a note on the table.
 1217|“Your kimbap was the best in the world. Burst ones included.”
 1218|The apartment we'd shared was too quiet for one. I'd never realized how loud the fridge was.

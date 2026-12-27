@@ -1,23 +1,23 @@
 0|Chapter 1  Kimbap with Burst Sides
 1|Eleven at night. On the laptop on the kitchen table, the build due tomorrow morning was spitting out its third error.
-2|Three months since I stamped the divorce papers. What's left is me, a thirty-four-year-old game programmer, and Seoyun, who is seven.
+2|Three months since I'd signed the divorce papers. That left me, a thirty-four-year-old game programmer, and Seoyun, who was seven.
 3|Yesterday's dishes in the sink. Three days of clothes in the laundry basket.
-4|In the fridge: expired milk, and the stickers Seoyun had stuck on the door.
+4|The fridge held nothing but expired milk, and the stickers Seoyun had stuck on its door.
 5|(It's fine. I can do this. Everyone gets by like this.)
 6|Dad.
 7|I turned around. Seoyun was standing in the doorway in her pajamas, clutching her toy rabbit by the ear.
 8|Why aren't you asleep? Bad dream?
 9|No. I have a question.
-10|Dad, is Mom never coming back?
+10|Dad, isn't Mom coming back?
 11|(Here it is. The question I've been putting off for three months.)
-12|Is Mom never coming back? What do I tell her?
+12|“Isn't Mom coming back?” What do I tell her?
 13|“…Mom went somewhere far away for work.”
 14|Far away? On an airplane?
 15|…Yeah. Kind of far.
 16|You're not going, right?
 17|I'm not going. That part's true.
 18|“That part.” I'd actually said it. Seoyun looked at me for a long moment, then nodded without asking anything more.
-19|“No. Mom lives in a different home now. But she's still your mom. That won't change.”
+19|“No. Mom lives in another house now. But she's still your mom. That won't change.”
 20|…Then what about you? Are you going somewhere too?
 21|I'm not going anywhere. Not ever.
 22|Seoyun looked at me for a long time, then nodded once.
@@ -27,24 +27,24 @@
 26|Yeah. The computer is scolding me.
 27|Bad computer.
 28|For the first time in three months, I laughed.
-29|Dad, tomorrow's the field trip… can you make me kimbap?
+29|Dad, tomorrow's the school picnic… can you make me kimbap?
 30|(Kimbap. I've never rolled one in my life. And the build is due tomorrow morning.)
 31|The other kids' moms make theirs. But I have you.
 32|I've never rolled a single kimbap.
 33|“Can we just buy some? Dad's not very good at this.”
 34|…Okay. It's fine.
-35|I bought kimbap at a convenience store. I was about to move it into her lunchbox when my hand stopped. Inside the lid was a name tag in crayon: “Kimbap my dad made.”
+35|I bought some at the convenience store and was moving it into her lunchbox when I stopped. Inside the lid was a crayon label: “Kimbap my dad made.”
 36|Four in the morning. Beside the store-bought kimbap sat seven rolls with burst sides. Only the eighth finally held its shape.
 37|“I'll make you the best kimbap ever.”
 38|I put Seoyun to bed and ran to the convenience store. Seaweed, pickled radish, ham. The cashier smiled at my one a.m. shopping basket.
-39|Four in the morning. Seven rolls of kimbap with burst sides piled up. Only on the eighth did one finally hold its shape.
-40|I ate the burst ones and packed the good roll into her lunch box. I closed the lid, then opened it again and tucked one burst piece into the corner.
-41|(There should be some proof that Dad made it.)
+39|Four in the morning. Seven rolls with burst sides were piled up on the table. Only the eighth finally held its shape.
+40|I ate the burst ones and packed the good roll into her lunchbox. I closed the lid, then opened it again and tucked one burst piece into the corner.
+41|(She'll need some proof that Dad made it.)
 42|I was ten minutes late to work that day, and the build didn't go up until lunch.
 43|My team lead sighed, but strangely, I had no regrets.
-44|That evening Seoyun ran in, shaking her empty lunch box.
+44|That evening Seoyun ran in, shaking her empty lunchbox.
 45|Your kimbap was the biggest! Everyone wanted a bite.
-46|But one of them was burst.
+46|But one of them was burst open.
 47|That's… Dad's signature.
 48|And one tasted like a store. I gave that one to the kid next to me.
 49|…Busted.
@@ -53,17 +53,17 @@
 52|On weekends we went to my parents' house. There were days I simply couldn't manage alone.
 53|You're skin and bones. Are you even eating?
 54|I am. Seven rolls of kimbap at a time.
-55|That's not food, that's failure.
-56|We'll watch the girl. Get some sleep. Try to carry it all alone and your back goes first.
-57|I'm sorry. A grown man, still holding out his hand.
-58|A parent's hands are there to be held out to.
-59|A grown man holding out his hand again.
+55|That's not a meal. That's seven mistakes.
+56|We'll watch Seoyun. Get some sleep. Try to carry it all alone and your back goes first.
+57|I'm sorry. A grown man, still coming to you with his hand out.
+58|That's what a parent's hands are for.
+59|A grown man with his hand out again.
 60|“Thank you. I'll lean on you for a while.”
 61|Good. That's what I wanted to hear.
-62|Leaning on people is a skill too. You learned it too late.
-63|“I'll stand on my own soon.”
+62|Leaning on people is a skill too. You're awfully late learning it.
+63|“I'll be back on my own feet soon.”
 64|You can take your time standing on your own. Just don't fall.
-65|Who did he get that stubbornness from.
+65|I wonder where he gets that stubborn streak.
 66|The barley tea Mother brought out was nutty even after it cooled. Ever since I was a boy, the water in this house was always barley tea.
 67|I lay down on the porch floor, and when I opened my eyes the sun was low. The first dreamless sleep in three months.
 68|Seoyun was tiptoeing around so she wouldn't wake you.
@@ -88,26 +88,26 @@
 87|…Just a little sad. Drawing makes it okay.
 88|Then draw lots. I'll buy you all the paper you want.
 89|After dinner, Father folded his newspaper in half. When Father folded his newspaper, it meant he had something to say.
-90|Jeongwoo. We're coming up to Seoul.
+90|Jeongwoo. We're moving up to Seoul.
 91|What?
 92|Once Seoyun starts school, it'll only get busier. Someone has to brush her hair in the morning and open the door when she gets home.
 93|But what about this house? Your fields, Father?
 94|I'll come down on weekends and weed them. Are the peppers worth more than my granddaughter?
-95|All your friends are here. Because of me, you'd be cramped in a little room in Seoul...
+95|All your friends are here. Because of me, you'd be cramped in a little room in Seoul…
 96|Seoul has senior centers too. And your little room gets more sun than our bedroom here.
 97|My parents say they'll move up to Seoul.
-98|“No. I'll figure something out myself.”
+98|“No. I'll manage somehow.”
 99|“Somehow” isn't a plan. Isn't making plans your job?
 100|Don't flatter yourself. We're not coming for you. We're coming for Seoyun.
 101|In the end, I lost. It was a fight I could never have won.
-102|“...Thank you. I'll clear out the little room.”
+102|“…Thank you. I'll clear out the little room.”
 103|Good. We won't bring much.
 104|Except your mother's two crocks.
 105|Seoyun, who had been drawing at the end of the porch, came running with a crayon still in her hand.
 106|Grandma, you're coming to our house? For real? Every day?
-107|Every day. But you can't leave any of Grandma's side dishes.
+107|Every day. But you can't leave any of Grandma's cooking on your plate.
 108|If they're better than Dad's kimbap, I won't leave any!
-109|(...That's an easy condition to meet.)
+109|(…That's a low bar.)
 110|On the way back, Seoyun stopped in front of a stationery shop. There was a yellow hairpin in the window. The one in her hair had lost two petals.
 111|Mom bought me this one. It's the same as that.
 112|I went in without a word and bought the hairpin. Three thousand won.
@@ -115,7 +115,7 @@
 114|You bought this one, so it's yours. Yours, but on my head.
 115|For the next thirteen years, every time that hairpin faded, I would buy the same one again.
 116|And the drawing of the hands she made that day would hang beside my monitor and pull all-nighters with me for fourteen years.
-117|Ten days before the entrance ceremony, my parents came up with a small moving truck. They really didn't bring much. Except the two crocks.
+117|On a Saturday ten days before Seoyun started school, my parents came up with a small moving truck. They really hadn't brought much. Except the two crocks.
 118|Two sets of bedding were laid out in the little room, and Mother's spice jars lined up in the kitchen cupboard. For the first time, there was no expired milk in our fridge.
 119|I'll take Seoyun to school. We leave at eight twenty. Your mother handles the way home.
 120|Grandpa, you made a timetable before I even started school?
@@ -123,4 +123,4 @@
 122|And you, Jeongwoo, be home before eight. If you can't, call. We eat together.
 123|…Yes.
 124|That night the four of us squeezed around a table so small our elbows kept bumping. Nobody moved over.
-125|At thirty-four, I had a home to say “I'm back” to again. When I opened the front door, it smelled of doenjang stew.
+125|At thirty-four, I had a home where I could say “I'm home” again. When I opened the front door, it smelled of doenjang stew.

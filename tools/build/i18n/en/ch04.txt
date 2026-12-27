@@ -3,7 +3,7 @@
 550|Seoyun set that summer's goals herself. In red at the top of her vacation plan.
 551|“Ride a bike. Go to the sea. Ask Dad about his dream.”
 552|What's the third one?
-553|It's homework. “Interview a parent about their childhood dream.” But I'm asking that at the sea. For the mood.
+553|It's homework. “Interview a parent about their childhood dream.” But I'm saving that one for the sea. To set the mood.
 554|The first one was already a problem. I couldn't ride a bike. Thirty-nine years old.
 555|If you can't ride, who's going to teach me?
 556|The answer was in the yard of the country house. Father's thirty-year-old bicycle, and Father.
@@ -16,18 +16,18 @@
 563|She fell ten times. Three spots of red antiseptic on her knees. On the eleventh try she bit her lip hard and got back on.
 564|Don't let go! You can't let go!
 565|I told you I won't.
-566|But I saw it. Father's hand leaving the seat. Standing still there with his palm open.
+566|But I saw it. Father's hand came off the seat, and he just stood there, not moving, his palm open.
 567|Seoyun was riding on her own. Wobbly, but not falling. A dragonfly flew along beside her.
 568|Father's hand has left the seat.
 569|(Shout) “Seoyun, you're riding by yourself!”
-570|Seoyun looked back. Seeing no one behind the seat, she screamed and crashed into the paddy ridge.
+570|Seoyun looked back. Seeing no one behind the seat, she screamed and crashed into the bank of a rice paddy.
 571|Why'd you tell her? They ride best when they don't know.
-572|Seoyun jumped up from the grass and shouted. Her face wasn't angry.
+572|Seoyun jumped up from the grass and shouted. She didn't look angry at all.
 573|I rode! I rode by myself! Grandpa, you liar!
 574|(Keep quiet and run along with her)
 575|I didn't say anything. I just ran after her until I was out of breath.
 576|At the end of the road, Seoyun stopped on her own. Only then did she look back and see her grandpa standing far away.
-577|…Since when did you let go?
+577|…When did you let go?
 578|A while ago.
 579|I rode! I rode by myself! Grandpa, you liar!
 580|Seoyun ran to her grandpa and clung to him. Father stood there stiffly, but for a long time he couldn't close his open palm.
@@ -40,21 +40,21 @@
 587|That night, after Seoyun fell asleep, I secretly got on the bicycle in the yard. At thirty-nine.
 588|I fell three times. On the fourth, the pedals turned. I circled the yard once and looked up to see Seoyun sitting on the porch with her sketchbook.
 589|I saw everything. I drew it. It's called “Dad Rode Too.”
-590|…Since when were you watching?
-591|A while ago.
+590|…How long were you watching?
+591|A while.
 592|August. Our first trip with just the two of us. My first vacation in five years, too.
 593|I prepared like a programmer. An itinerary in a spreadsheet, a minute-by-minute schedule, emergency contacts, backup plans B and C.
 594|Dad, why are you planning a trip like a launch schedule?
 595|Reduce the variables and nothing goes wrong.
 596|The variables blew up on day one. The moment we reached the East Sea it poured. Plan B was an indoor aquarium, closed that day, and Plan C didn't exist. I'd only written that it did.
-597|Under the eaves of the guesthouse, we watched the sea in the rain. My spreadsheet was getting soaked in my pocket.
+597|Under the eaves of the guesthouse, we watched the sea in the rain. The itinerary in my pocket was getting soaked.
 598|Sorry. Dad should've checked the weather…
 599|Dad, look. The sea's a different color when it rains.
 600|Seoyun took out her sketchbook. Gray, navy, the nameless colors in between. She drew for an hour.
 601|Postcards are full of the sea on sunny days. This is one only we saw.
 602|The soaked itinerary is in my pocket.
 603|(Crumple up the soaked itinerary)
-604|I took the spreadsheet out of my pocket and threw it in the trash. Strangely, my shoulders felt lighter.
+604|I took the itinerary out of my pocket and threw it in the trash. Strangely, my shoulders felt lighter.
 605|Oh, Dad threw away his plan. I have to draw this.
 606|“Tomorrow will definitely be sunny. I'll make a Plan D.”
 607|Dad. No plans. Let's just stay. Here.
@@ -63,7 +63,7 @@
 610|I rolled up my pants and put my feet in the water. Seoyun picked up a stick and started drawing something in the wet sand.
 611|When I looked back a while later, a hand as big as a house was drawn on the sand. There was a band on the wrist.
 612|Dad's hand again?
-613|Yeah. But this time I drew it the biggest. So you can see it from a plane.
+613|Yeah. But this is the biggest one yet. So you can see it from a plane.
 614|The waves began erasing it from the fingertips. The pinky, the ring finger. Seoyun watched quietly.
 615|What a shame. It's all getting erased.
 616|It's fine. You took a picture.
@@ -75,11 +75,11 @@
 622|My childhood dream. Should I tell her the truth?
 623|“To make my own game. Not a company game, one I wanted to make.”
 624|What kind of game?
-625|Not a fighting game… just a story about someone staying beside someone. They said that kind doesn't sell, so I gave up.
+625|Not a fighting game… just a story about someone staying by someone's side. They said that kind doesn't sell, so I gave it up.
 626|“Hmm. I don't really remember.”
 627|Liar. You looked at the sea just now. This is homework, so you have to answer for real.
-628|…To make my own game. Not fighting. A story about someone staying beside someone. They said that kind doesn't sell, so I gave up.
-629|There was something I'd been making alone in college. A little every weekend. That folder was last modified the year Seoyun was born.
+628|…To make my own game. Not fighting. A story about someone staying by someone's side. They said that kind doesn't sell, so I gave it up.
+629|There was something I'd been making on my own since college. A little every weekend. That folder was last modified the year Seoyun was born.
 630|When did you give up?
 631|Um… around when you were born.
 632|I regretted it the moment I said it. The playfulness drained from Seoyun's face.
@@ -93,17 +93,17 @@
 640|“…Because I ran out of time. That's the truth.”
 641|I could have laughed it off. But she was far too good at spotting my lies.
 642|…Sorry.
-643|There's nothing to be sorry about. Dad has never once regretted spending that time on you. That's the truth too.
+643|There's nothing to be sorry about. I've never once regretted spending that time on you. That's the truth too.
 644|Seoyun sat on the sand hugging her knees. The waves had reached the palm of the drawn hand.
 645|Dad, then let's do this.
-646|Later I'll draw the pictures. You make a game out of them. A story about someone staying beside someone.
-647|You draw, and Dad makes it?
-648|Yeah. Then your dream didn't get put away. It just waited until I grew up.
+646|Later I'll draw the pictures. You make a game out of them. A story about someone staying by someone's side.
+647|You draw, and I build it?
+648|Yeah. Then you didn't give up on your dream. It's just waiting for me to grow up.
 649|A twelve-year-old's promise. I laughed and hooked pinkies with her. I didn't think we'd be able to keep it.
 650|Interview over. The homework title is “Dad's Dream Is on Standby.”
 651|On the express bus home, Seoyun fell asleep leaning on my shoulder. She held a seashell in her hand.
 652|That seashell is on my monitor stand now. Under the drawing of the hands.
-653|In autumn, while we were spring-cleaning, Seoyun took a box down from the top of the wardrobe.
+653|That autumn, in the middle of a big cleanup, Seoyun took a box down from the top of the wardrobe.
 654|The box I'd put up there and pretended to forget. Wedding photos, first-birthday photos. Photos with three people in them.
 655|Seoyun sat on the living room floor flipping through them one by one. I froze with the rag in my hand.
 656|Dad, is this Mom?
@@ -114,10 +114,10 @@
 661|She asks why I hid them.
 662|“I didn't hide them. I put them away.”
 663|On top of the wardrobe? Where you can't reach even with a chair?
-664|I had nothing to say. At twelve, excuses like that didn't work anymore.
+664|I had nothing to say. She was twelve now. Excuses like that didn't work anymore.
 665|…You're right, I hid them. Because it was hard for me to look.
 666|“Yeah. And I was afraid it'd hurt you to see them.”
-667|It doesn't hurt. I was curious. Where half my face came from.
+667|I'm not upset. I was just curious where half my face came from.
 668|Water dripped from the rag in my hand. The only person in the room who was upset was me.
 669|Can I have just one? To keep in my room.
 670|Seoyun picked a first-birthday photo. A baby in hanbok holding a pencil, two young people laughing on either side.
@@ -131,7 +131,7 @@
 678|February. Elementary school graduation.
 679|At the back of the auditorium, parents stood with bouquets. Moms and dads, in pairs. I held two bouquets. A double serving.
 680|Seoyun received awards for six years of perfect attendance and for art. Coming down from the stage, she saw me, saw the two bouquets, and mouthed: “Dummy.”
-681|After the ceremony, her homeroom teacher came over. The teacher from the third-grade sports day, her sixth-grade homeroom teacher again.
+681|After the ceremony, her homeroom teacher came over. The same teacher from that third-grade sports day had ended up with her again in sixth.
 682|Mr. Han, you've worked so hard these six years. You're the only parent who never once missed signing the notice book.
 683|I signed, but I forgot the supplies a lot.
 684|You always sent plenty of yogurt bottles. The other kids borrowed them from Seoyun.
@@ -148,23 +148,23 @@
 695|(Accept the certificate with both hands) “Thank you. I'll keep bursting them with all my heart.”
 696|That was my entire acceptance speech. If I said more, I'd cry.
 697|Look at you, getting a prize. Are you crying or laughing?
-698|Well received. He deserves it.
+698|Good, you took it. You've earned it.
 699|I framed the certificate and set it on my desk at work. The drawing of the hands, the seashell, the Double Serving Award. The area around my monitor was slowly becoming a museum.
 700|After the table was cleared, Father folded his newspaper in half again.
-701|Jeongwoo. From spring, we'll stay here.
-702|...You're moving back down? Why, all of a sudden?
+701|Jeongwoo. Come spring, we're staying here.
+702|…You're moving back down? Why, all of a sudden?
 703|All of a sudden? It's been six years. Seoyun's starting middle school. She's at the age where she'd be embarrassed to have Grandma waiting at the school gate.
-704|And you. Try it with just the two of you now. If we keep holding on, you and the girl will both keep looking back.
-705|I remembered Father's hand letting go of the saddle on the paddy road. This time, I was the one on the saddle.
+704|And you. Try it with just the two of you now. If we keep holding on, you and Seoyun will both keep looking back.
+705|I remembered Father's hand letting go of the seat on the paddy road. This time, I was the one on the bike.
 706|After six years, my parents are letting go.
-707|“...All right. I'll come down every weekend.”
+707|“…All right. I'll come down every weekend.”
 708|Don't come every week. Let the two of us have some peace and quiet.
-709|...Heh heh.
+709|…Heh heh.
 710|“I can't do it on my own yet.”
 711|If we thought you couldn't, we'd never have gone up in the first place. We're going back because you can.
 712|I couldn't tell if it was praise or a scolding. Father's words were usually both.
 713|Grandma, then who's going to wake me up in the morning?
-714|Your dad. He watched and learned for six years. If he can't do it, tell on him to Grandma.
+714|Your dad. He's watched and learned for six years. If he can't manage, you tell Grandma on him.
 715|On the last Sunday of February, the moving truck came again. Just like when they came up, there wasn't much. Except the two crocks.
 716|With the little room empty, the house felt a hand's width bigger. That night I couldn't bring myself to close its door.
 717|Grandpa, leave the timetable. Dad's timetables are always wrong.
@@ -173,10 +173,10 @@
 720|Why Hyerin?
 721|I packed it all and sent it over. There's a share for you in their fridge.
 722|Seoyun waved until the truck turned out of the alley. I stood beside her, my palm open.
-723|Before March, we went to get her school uniform fitted. Seoyun came out of the fitting room looking like someone I'd never met. The skirt reached her knees; her shoulders had grown broad.
+723|Before March, we went to get her school uniform. Seoyun came out of the fitting room looking like someone I'd never met. The skirt reached her knees, and her shoulders had filled out.
 724|It suits you. Just one picture…
 725|Ugh, don't. It's embarrassing.
-726|I'd never heard that before. Seoyun dodging my camera.
+726|That was new. Seoyun had never dodged my camera before.
 727|While I paid, Seoyun waited outside the shop. Three steps away from me.
 728|On the way home those three steps didn't shrink. Suddenly I thought of Father standing on the paddy road with his palm open.
 729|(He said it's knowing when to let go. …Is this it? Already?)

@@ -3,24 +3,24 @@
 2178|As I'd promised Jisoo, I reported every all-nighter. Then a thermos of barley tea would be delivered from the bookstore. The delivery man was Minho.
 2179|Boss, am I a courier now? Pay me a fee.
 2180|I'll put your name in big letters in the end credits.
-2181|I still stopped by the bookstore on Thursdays. The barley tea tasted the same. Only the words I'd left on that stone by the Kamo River stayed sunk at the bottom of the cup.
+2181|I still stopped by the bookstore on Thursdays. The barley tea tasted the same. But the words I'd left on that rock by the Kamo River stayed sunk at the bottom of my cup.
 2182|Boss, since you got back from Kyoto, you look strange every Thursday. Did something happen?
 2183|Nothing happened. …That's the problem.
 2184|The last thing left was the ending. The original ends in Kyoto, but the game had to show what came after.
 2185|How many endings should we do? The original has one, but in a game it's more fun if it branches depending on what you choose.
 2186|How should the endings branch?
-2187|“Let's add them. But whichever path you take, someone who was loved was loved.”
+2187|“Let's branch it. But whichever path you take, he was loved. That part doesn't change.”
 2188|Then what changes from ending to ending?
-2189|How early you notice it. And who you tell. That's all.
+2189|How soon he notices. And who he tells. That's all.
 2190|“…There was a time I thought my life was a bad ending.”
 2191|And now?
-2192|It wasn't an ending at all. Just a long Act Three.
+2192|It wasn't an ending at all. Just a long Chapter 3.
 2193|The game came out in the fall. In the end credits, my name went up next to “Programming,” and my daughter's next to “Original Work,” side by side.
 2194|Comma Books went under “Barley Tea Sponsor,” and Park Minho under “Delivery.” Minho took a screenshot and made it his profile picture.
 2195|Comma Books went under “Barley Tea Sponsor,” and Park Minho under “Investigation Committee.” Minho took a screenshot and made it his profile picture.
 2196|Chuseok. I brought Jisoo to my parents' house for the first time.
 2197|Mother had the table set on the porch and was waiting. On her wrist she still wore the brace I'd lent her.
-2198|So the barley tea girl's here. Did you use up that barley?
+2198|So our barley tea lady's here. Used up that barley yet?
 2199|Yes. So I tried roasting it myself like you do, but I can't get that taste at all.
 2200|Your flame's too high. Come here. I'll show you.
 2201|Mother took the faded flowered apron from the wardrobe and tied it on Jisoo. The same apron I'd worn to school in the fall of Seoyun's fourth grade.
@@ -30,7 +30,7 @@
 2205|The two of them disappeared into the kitchen. Only Father and I were left on the porch.
 2206|Is she the one who brought you tea when you were shaking?
 2207|Yes.
-2208|Good. Then that's good.
+2208|All right, then. That'll do.
 2209|That was the whole of Father's evaluation. Then he went into his room and came out holding something.
 2210|The four hands Seoyun drew lying on the porch floor before she left. Taken down from the wall.
 2211|We'll need one more hand drawn in here. Have Seoyun do it when she comes.
@@ -38,7 +38,7 @@
 2213|“…Father, I haven't even proposed yet.”
 2214|Then do it. What are you dawdling for? I proposed to your mother three months after we met.
 2215|(from the kitchen) Without a ring! Don't copy that part!
-2216|“Yes. Save the space for the drawing.”
+2216|“I will. Save a spot for that hand.”
 2217|Now you finally sound like a man.
 2218|(from the kitchen) Make sure you get a ring! Your father didn't even do that!
 2219|The smell of roasting barley came from the kitchen. Jisoo's and Mother's laughter mingled.
@@ -48,13 +48,13 @@
 2223|The hand around the ring box was sweating.
 2224|Minho's note in my pocket.
 2225|(Recite the memorized lines)
-2226|Jisoo, you are my life's, um, spring day's… spring day's…
+2226|Jisoo, you are, um, the spring of my life… the spring… of…
 2227|Jeongwoo. That's Minho's handwriting, isn't it? Not the memorized stuff. Just say it.
 2228|(Throw away the memorized lines and speak honestly)
 2229|I crammed the note back into my pocket.
 2230|My voice shook. I let it shake.
 2231|My voice cracked. I took a sip of water and started again from the beginning.
-2232|Jisoo. I can't say fancy words. Instead, I'll be in the same place every day.
+2232|Jisoo. I'm no good with fancy words. But I'll be there, in the same place, every day.
 2233|On rainy days I'll tilt the umbrella, and on all-nighters I'll report in.
 2234|Please marry me.
 2235|For a long while Jisoo didn't answer. The sunset was reflected in her glasses.
@@ -64,15 +64,15 @@
 2239|I laughed, then cried, then dropped the ring, then spent ten minutes searching for it in the silver grass.
 2240|That was the fanciest proposal in the world. Yes.
 2241|Spring. A small outdoor wedding.
-2242|There weren't many guests. Jeongmin's family of three, the Studio Moonlight crew, the bookstore regulars, the old gentleman who had collapsed outside the shop, and Seoyun's teacher from Sports Day.
+2242|There weren't many guests. Jeongmin's family of three, the Studio Moonlight crew, the bookstore regulars, the old gentleman who had collapsed outside the shop, and Seoyun's teacher from sports day.
 2243|There was no officiant. Instead the CEO gave a speech. The same man who'd asked fifteen years ago, “Is this a daycare now?”
 2244|Han brought his daughter to work every Saturday. “This is my daughter,” he'd say. I made a show of disapproving. The truth is, I envied him.
 2245|Han brought his daughter to work every Saturday. “I'm sorry,” he'd say. I was the one who should have been sorry. It's taken me fifteen years to say so.
-2246|Now I know. If I'd known that little girl would become our company's best source author, I'd have given her two boxes of snacks at a time.
+2246|If I'd known that little kid would grow up to be the best author we've ever worked with, I'd have given her two boxes of snacks at a time.
 2247|Laughter broke out. Mother took out her handkerchief, and Father looked up at the sky.
 2248|My son is finally smiling a little.
 2249|Stand up straight. Now you've got someone to carry things with.
-2250|Then someone with an art bag on her shoulder comes running in through the entrance.
+2250|Just then, someone with an art bag on her shoulder came running in through the entrance.
 2251|Dad! I almost didn't make it! I was drawing a congratulations picture on the plane!
 2252|Out of breath, Seoyun held out a frame. A drawing of five overlapping hands.
 2253|Two wrinkled hands, a hand with a wrist brace, a hand smudged with charcoal. And the hand that carried books.
@@ -85,51 +85,51 @@
 2260|Your ears are red. I'm drawing that face in the book.
 2261|Seoyun stood in front of Jisoo. They looked at each other for a moment, then smiled at the same time.
 2262|What should I call you now?
-2263|Whatever's comfortable. I'm your No. 1 fan. You don't have to call me Mom. Just someone who set out one more chair is fine.
-2264|…Then I'll decide slowly. Our family's a little slow by nature. We take after Dad.
-2265|Seoyun took a lunch box out of her bag. When she opened the lid, it was full of kimbap. Every piece with burst sides.
-2266|Celebration food. Made by the family motto. Burst or not, it tastes the same.
+2263|Whatever's comfortable. I'm your No. 1 fan. It doesn't have to be Mom. I'm happy being the person who set out one more chair.
+2264|…Then I'll take my time deciding. Our family's always been a little slow. We take after Dad.
+2265|Seoyun took a lunchbox out of her bag. When she opened the lid, it was full of kimbap. Every piece had burst at the side.
+2266|Wedding food. Made by the family motto. Burst or not, it tastes the same.
 2267|Jisoo picked one up, ate it, and her eyes went wide.
 2268|These… burst exactly like Jeongwoo's. They taste the same too.
-2269|It's genetic. Oh, and I decided the title for Volume 2. <Our Family>. And you have to make the sequel to the game too, Dad.
+2269|It's hereditary. Oh, and I picked the title for Volume 2. <Our Family>. And you have to make the sequel to the game too, Dad.
 2270|The photographer called out, “The groom has the biggest smile of all!” I smiled even bigger.
 2271|Before the photographer could even tell me to smile, I was already smiling.
 2272|In the photo my ears are red. Seoyun is pointing at them. The three umbrellas I'd tucked under a chair stayed there all day. No one opened them.
 2273|Spring. A small outdoor wedding.
-2274|There weren't many guests. Jeongmin's family of three, the Studio Moonlight crew, the bookstore regulars, the old gentleman who had collapsed outside the shop, and Seoyun's teacher from Sports Day.
+2274|There weren't many guests. Jeongmin's family of three, the Studio Moonlight crew, the bookstore regulars, the old gentleman who had collapsed outside the shop, and Seoyun's teacher from sports day.
 2275|The CEO gave a speech. The same man who'd asked fifteen years ago, “Is this a daycare now?” Laughter broke out, and Mother took out her handkerchief.
 2276|One seat in the front row was empty. On the chair lay a yellow hairpin.
-2277|Seoyun couldn't come. A text had come two days before. “My deadline blew up. Sorry, Dad. I'll watch on video. I'm fine!”
+2277|Seoyun couldn't come. A text had come two days before. “My deadline's a disaster. Sorry, Dad. I'll watch on video. I'm fine!”
 2278|I'm fine. No one could stand hearing those words less than I could, and still, this time, I didn't ask. She must be busy, I thought.
 2279|As the ceremony was ending, Jisoo held up her phone. Seoyun was on the screen. White walls, hanging pictures, and badly swollen eyes.
-2280|Dad! Auntie! Congratulations on your wedding! Is it okay if I… cry right now? It's a wedding.
+2280|Dad! Auntie Jisoo! Congratulations! Is it okay if I… cry right now? It's a wedding.
 2281|Seoyun, where are you? That's not your dorm, is it?
-2282|Instead of answering, Seoyun turned the screen. Large paintings hanging on the walls. The banner at the entrance was in Japanese, but I could read the numbers. Today's date.
+2282|Instead of answering, Seoyun turned the screen. Big drawings on the walls. The banner at the entrance was in Japanese, but I could read the numbers. Today's date.
 2283|It's my show. My first solo show. Today's the opening. …It was the same day.
 2284|Why didn't you tell me?
 2285|If I'd told you, you'd have postponed the wedding. You really would have.
-2286|She was probably right. Seoyun knew me too well.
-2287|I wrote you a letter. Auntie, please read it. I can't read it right now.
+2286|I would have. Seoyun knew me too well.
+2287|I wrote you a letter, Dad. Auntie Jisoo, read it for me? I can't right now.
 2288|Jisoo took out an envelope. Seoyun had mailed it ahead of time. Jisoo's voice spread low across the garden.
 2289|Dad. I always sent you only okay-looking photos. You did the same. We cared about each other so much that we lied to each other.
 2290|When the show fell through three times, when I cried all night over visa papers, all I sent was “Did you eat?” And you answered, “I ate.” Neither of us had.
-2291|So I'm glad you have Auntie now. Now there's someone you can tell when you're not okay.
-2292|Next time I'll tell you too. I'll send the not-okay photos too. Congratulations on your wedding. I love you. Your double-serving daughter, Seoyun.
+2291|So I'm glad you have Auntie Jisoo now. Now there's someone you can tell when you're not okay.
+2292|Next time I'll tell you too. I'll send the not-okay photos too. Congratulations on your wedding. I love you. From the daughter of a double serving, Seoyun.
 2293|The guests fell silent. Mother handed me her handkerchief. Father looked up at the sky.
 2294|My daughter on the screen is crying.
 2295|“Seoyun. There were lots of times I wasn't okay either. I'll tell you from now on.”
 2296|…Really? It's a promise.
 2297|A pinky touched the screen. Across the sea, on the glass, once again.
 2298|“I'll come next week. To see your show. The two of us.”
-2299|Really? Auntie too?
+2299|Really? Auntie Jisoo too?
 2300|Looks like we've just decided on our honeymoon. Kyoto.
 2301|The photographer called out that it was his first group photo with a phone in it.
 2302|In the photo, on the screen, Seoyun is laughing and crying. Next to her, I've gone and shut my eyes. Jisoo is holding up a phone instead of an umbrella.
 2303|Clearing away the chairs, I picked up the yellow hairpin from the front row and put it in my shirt pocket. That night I bought two tickets to Kyoto.
 2304|That winter was long.
 2305|On Thursdays I'd go as far as the bookstore, see the barley tea steam rising behind the window, and turn back. In the end, I translated the “slowly” I'd heard by the Kamo River as “no.”
-2306|On Thursdays I'd go as far as the bookstore, see the barley tea steam rising behind the window, and turn back. The words I couldn't say by the Kamo River held my ankles.
-2307|Jisoo sent two texts. “Busy these days?” and “I roasted fresh barley.” I replied, “Lots of work at the office.” A conversation I'd seen somewhere before.
+2306|On Thursdays I'd go as far as the bookstore, see the barley tea steam rising behind the window, and turn back. The words I never said by the Kamo River stopped me every time.
+2307|Jisoo sent two texts. “Busy these days?” and “I roasted fresh barley.” I replied, “Work's been busy.” A conversation I'd seen somewhere before.
 2308|From Seoyun, photos came every Sunday. The river, a window, pencil shavings. “Dad, did you eat?”
 2309|I sent back that photo of ramen boiled in a pot. Same pot, same angle.
 2310|We sent each other only our most okay-looking photos. And we each pretended to believe them.
@@ -150,33 +150,33 @@
 2325|I walked home. The nice guy got wet again today. No one held an umbrella over him. Because he never asked anyone to.
 2326|Taking off my wet shoes at the door, I noticed the two bookmarks in my wallet. The smudged one and the unsmudged one.
 2327|A crayon coupon came out from behind them. “Shoulder rub. Valid until Dad becomes a grandpa.” There were still seven left.
-2328|(…Is it not too late yet?)
+2328|(…Maybe it's not too late?)
 2329|I stood the two bookmarks side by side on the shoe cabinet. So I'd see them in the morning, on my way out.
 2330|The next spring I went to Kyoto again. Alone this time, and this time I never once let go of my two umbrellas.
 2331|Seoyun's first solo show. In the middle of a white wall hung one enormous drawing.
 2332|A big hand with a wrist brace, holding a small hand. The same composition she'd drawn on the porch at seven. Only this time it filled an entire wall.
-2333|The title card was in Korean and Japanese side by side. <The Same Hands, Sixteen Years>.
-2334|Dad, what do you think? Be honest this time. And skip the part about not knowing how to look at art.
-2335|In front of the painting of the big hand.
+2333|The title card was in Korean and Japanese side by side. <The Same Hand, Sixteen Years>.
+2334|Dad, what do you think? Be honest this time. And skip the part about not knowing the first thing about art.
+2335|In front of the drawing of the big hand.
 2336|“…It's big. Was my hand ever this big?”
-2337|It is. Mine fits inside it completely. Even now.
+2337|It is big. Mine fits all the way inside. Even now.
 2338|“Honestly, I don't know. But I can't take my eyes off it.”
 2339|That's the best review there is. My professor said exactly the same thing.
-2340|Visitors stood in front of the painting a long time. A few recognized my wrist and bowed. By now I'd gotten a little used to bowing ninety degrees.
+2340|Visitors stood in front of the drawing a long time. A few recognized my wrist and bowed. By now I'd gotten a little used to bowing ninety degrees.
 2341|Out of the gallery, onto the bank of the Kamo River. Seoyun bought fish cakes from the convenience store. We sat side by side on that rock.
 2342|Dad. Can I talk about Auntie Jisoo?
 2343|Go ahead.
 2344|When she said let's go slowly—are you still translating that as “no”?
 2345|Why couldn't you say it that day? I saw everything from the bridge. Your mouth opened and closed three times.
-2346|I could have pretended I was fine. But we were people who'd agreed to send the not-okay photos too now.
-2347|I was scared. When something good comes, I guess I still think it must be a mistake. That habit doesn't get cured with one pinky.
+2346|I could have pretended I was fine. But by now we'd agreed to send each other the not-okay photos too.
+2347|I was scared. When something good comes, I guess I still think it must be a mistake. It takes more than one pinky promise to fix a habit like that.
 2348|…Yeah. I know. Because you're Dad.
 2349|And now? Are you lonely?
 2350|Sometimes. I won't say I'm fine. Sometimes I'm lonely. But on Thursdays I still go to the bookstore. I drink the barley tea, too.
-2351|If that's how it is… then it's still being serialized. Not finished.
+2351|Then it's… still an ongoing series. Not a finished one.
 2352|Seoyun hugged her knees and looked at the river. Across it, the lanterns came on one by one.
 2353|Dad, I've decided the title for Volume 2. <The Two of Us>. You and me. Right now, that's the most accurate title.
-2354|But I don't know about Volume 3. That's up to how you write it.
+2354|But who knows about Volume 3. That one's up to you to write.
 2355|That night in the dorm's shared kitchen, we rolled kimbap. Both burst. Naturally.
 2356|Dad, how many shoulder coupons do you have left?
 2357|Seven.

@@ -5,7 +5,7 @@
 1225|On Sundays I didn't open the curtains. I couldn't think of a reason to.
 1226|Every Sunday night, photos arrived from Kyoto. The view from the dorm window, the river by the school, pencil shavings.
 1227|And always the same line. “Dad, did you eat?”
-1228|I started to take a photo of a convenience store bento, stopped, and boiled a pot of ramen at least, and sent a photo of that.
+1228|I started to take a photo of my convenience store dinner, thought better of it, boiled some ramen at least, and sent her that instead.
 1229|After about a month, Seoyun's texts changed a little.
 1230|(text) Dad, what do you do on weekends these days?
 1231|(reply) Sleep.
@@ -14,7 +14,7 @@
 1234|Saturday morning, the doorbell rang. When I opened the door, a tower of side-dish containers was standing there. Behind it was Hyerin, and behind her, Jeongmin with Hajun on his shoulders.
 1235|Jeongwoo, orders from Mother. Fridge inspection, coming through.
 1236|Hyerin opened the fridge and sighed. Two cans of beer, half a tub of kimchi, expired milk.
-1237|...The milk's gone bad again. You've gone back twelve years.
+1237|…The milk's gone bad again. You're right back where you were twelve years ago.
 1238|Hyung, Seoyun even texted me. She said to get her dad to meet some people.
 1239|Why is everyone like this? I'm forty-seven.
 1240|Exactly. You're only forty-seven.
@@ -33,7 +33,7 @@
 1253|Oh! Finally! I'll pick your outfit. Not that hoodie.
 1254|What's wrong with it?
 1255|You'd show up with your company ID around your neck.
-1256|On the first blind date, I talked about my daughter for forty minutes. The second one, we had dinner three times and then the replies stopped.
+1256|On the first blind date, I talked about my daughter for forty minutes. With the second woman, I had dinner three times, and then the replies stopped.
 1257|The third was someone I met at a client meeting. Her name was Eunjeong. We saw each other for three months.
 1258|The Han River in March. The wind off the water was still cold, but we often walked after work. She liked walking, and I liked what she liked.
 1259|For the first time I talked about Seoyun slowly, at length, and she listened to the end. So I hoped for more.
@@ -47,11 +47,11 @@
 1267|I never did that homework. Whenever I tried, Seoyun's Sunday photos came to mind first.
 1268|“I like what you like, Eunjeong.”
 1269|…That's not an answer.
-1270|She laughed. But it was a slightly cool laugh, like the wind off the river.
-1271|On an evening with rain in the forecast, she asked to meet first.
+1270|She laughed. But there was a slight chill in it, like the wind off the river.
+1271|One evening, with rain in the forecast, she was the one who asked to meet.
 1272|You're a really good person, Jeongwoo. You never broke a promise, and you remember everything I say.
 1273|But… you're too nice. It… doesn't make my heart flutter.
-1274|You're always standing one step back, on my side. In three months I never once heard what you want.
+1274|You're always one step back, making room for me. In three months I never once heard what you want.
 1275|I'm sorry. I guess I still want to feel that flutter.
 1276|“It doesn't make my heart flutter.”
 1277|“Thank you for being honest.”
@@ -59,12 +59,12 @@
 1279|That “just” lodged in my chest like a nail.
 1280|“…Would it have been different if I'd done more?”
 1281|No. It's not that you did too little. It's just… how it is.
-1282|Just how it is. A reason that couldn't even be fixed.
+1282|Just how it is. Not even something I could fix.
 1283|I stood up and held her coat for her. I didn't say I was sorry. It wasn't something to be sorry for.
 1284|I reached for the check first. It seemed like the only thing left I could do.
 1285|When I left the café, it started to rain. I had no umbrella. Seoyun had told me to pack two, and I hadn't packed even one.
 1286|(So being called nice can hurt this much.)
-1287|(Seoyun laughed when she said it too. That they don't make your heart flutter.)
+1287|(Seoyun laughed when she said it too. That guys like me don't make your heart flutter.)
 1288|(Was it the same with my ex-wife? Did she go to someone else because I didn't make her heart flutter?)
 1289|The face reflected in the convenience store glass looked strange and old. Rain ran down my glasses.
 1290|To the man in the glass.

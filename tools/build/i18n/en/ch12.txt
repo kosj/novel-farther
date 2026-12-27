@@ -2,7 +2,7 @@
 1498|Autumn came. Now I stopped by the bookstore every Thursday after work. On purpose, going straight there.
 1499|Seoyun interrogated me over video call for three days. Name, age, the shape of her glasses, even how strong the barley tea was.
 1500|(text) Dad, be good to her. And wait just a little. Something good is coming soon.
-1501|(reply) What is?
+1501|(reply) Like what?
 1502|(text) Secret. I'm on deadline!
 1503|Boss, you looked at my branch last night before you left, didn't you? The bug I couldn't catch for three days was fixed.
 1504|I saw it in passing. It was nothing.
@@ -11,7 +11,7 @@
 1507|(They've all got the wrong idea about something. They'll be disappointed when they find out what kind of person I am.)
 1508|Still, that Thursday, I made a decision. I would ask her to have dinner somewhere other than the bookstore.
 1509|I put on the shirt Minho had picked out again. I booked a restaurant. I even went ahead and memorized the menu.
-1510|At the mouth of the alley, my steps stopped. Through the bookstore window, I could see two people.
+1510|At the mouth of the alley, I stopped. Through the bookstore window, I could see two people.
 1511|Jisoo, and a man I'd never seen. A tailored suit, a watch on his wrist, an imported car parked by the door.
 1512|The man was holding Jisoo's hand and saying something. Jisoo's head was bowed.
 1513|Voices leaked through the gap in the door.
@@ -28,7 +28,7 @@
 1524|Someone you know?
 1525|…He's a regular.
 1526|A regular. It wasn't wrong. I picked up the nearest book and set it on the counter.
-1527|Please, go on with your talk. I'll just buy this and go.
+1527|Please, don't let me interrupt. I'll just buy this and go.
 1528|I was all the way out of the alley before I looked at the book in my hand. <Lighthouses of the World>. I called the restaurant and canceled the reservation.
 1529|(Turn away)
 1530|I quietly turned away. I called the restaurant to cancel. They said there was no fee.
@@ -37,7 +37,7 @@
 1533|Rental No. 1 still stood propped by the front door. The umbrella with no return date.
 1534|On rainy Thursdays I wondered whose hands Rental No. 1 was in now.
 1535|Two texts came from Jisoo. “Busy these days?” and “I roasted fresh barley.”
-1536|All I replied was “Lots of work at the office.” It wasn't a lie. I'd made lots of work on purpose.
+1536|All I replied was “Work's been busy.” It wasn't a lie. I'd made sure of that.
 1537|(text) Dad, you didn't pick these books, did you?
 1538|(reply) How did you know?
 1539|(text) They don't smell. The ones you pick have a kind of smell. Did something happen?
@@ -58,20 +58,20 @@
 1554|“Due to a rent increase, we will close at the end of next month. Thank you for everything. — Comma Books”
 1555|My breath stopped. I heard that man's words from that day again. “Close this shop.”
 1556|(So she's closing it. To start over with him.)
-1557|(...No. This is the person who saw my hands shaking in the ER hallway and went to get me a cup of tea.)
+1557|(…No. This is the person who saw my hands shaking in the ER and went and got me tea.)
 1558|Inside the window, Jisoo was putting price tags on books alone. Half-price stickers. Her shoulders looked small.
 1559|Never fix a bug on a guess. I'd been telling my juniors that for ten years.
 1560|The closing notice.
-1561|(First, do what you can)
+1561|(First, do what I can)
 1562|I'm not good with words. I wasn't confident I could go in and comfort her.
 1563|But there was one thing I knew how to do.
 1564|(Go in and ask)
-1565|The bell rang. Jisoo looked up. Her face started to be glad, and stopped.
+1565|The bell rang. Jisoo looked up. She almost looked glad to see me, then stopped herself.
 1566|Um… is it the rent? Is that the problem?
 1567|Four weeks, and that's what you came to ask?
 1568|I'm fine. I'll handle it.
 1569|I'm fine. I'll handle it. That had been my answer all my life. No one knew better than I did what it meant.
-1570|If the rent was the problem, then sales were the problem. The problem was that customers couldn't find a shop deep in an alley. That was a problem I could solve.
+1570|If the rent was the problem, sales were the problem. And sales were bad because nobody could find a shop at the end of an alley. That was a problem I could solve.
 1571|From that night, I stayed at the office after work.
 1572|An online ordering site for Comma Books. Carrying over the handwritten recommendation cards Jisoo used to write, just as they were, so anyone anywhere in the country could order.
 1573|Office work by day, the site by night. It felt like going back to my freelancing days five years ago. Except I was five years older.
@@ -92,12 +92,12 @@
 1588|Minho called me. He said two of our bookstore's bookmarks came out of your wallet. Even the crumpled one.
 1589|And he showed me this too.
 1590|Jisoo held out her phone. On the screen was the site I'd built. “Comma Books — It's all right to take a wrong turn.”
-1591|For four weeks all I got was one line, “Work's been busy.” And you collapsed making this?
+1591|“Work's been busy.” That's all I got from you for four weeks. And then you collapse making this?
 1592|Jeongwoo, what is wrong with you… Why do you do things like this without saying anything?
 1593|It was an angry voice. But tears kept falling from her eyes.
 1594|And what was that, that day? “I'll just buy this and go.” That hurt more than anything he said.
 1595|You said I was a regular…
-1596|Then what should I have said! You'd never told me anything. What was I supposed to call you, first, in front of him!
+1596|Then what should I have said! You'd never told me anything! What was I supposed to call you, in front of him?
 1597|“Why do you do things like this without saying anything?”
 1598|“I'm not good with words. This is all I know how to do.”
 1599|Then why didn't you come for four weeks? That's not about being bad with words.
@@ -110,18 +110,18 @@
 1606|Do you know what he meant by starting over? Close the bookstore and come work as a bookkeeper at his company.
 1607|I sent him away and ran to the end of the alley. You were already gone.
 1608|I shook off his hand. And then I looked out the door… and there was nobody in the alley.
-1609|That was the Thursday you were supposed to come. I'd roasted fresh barley tea that day.
+1609|That was the Thursday you were supposed to come. I'd roasted fresh barley that day.
 1610|I'm sorry. I… have a habit of getting ready to be rejected first.
 1611|When something good happens, I think it must be some mistake. If I step back before the mistake gets corrected, it hurts less.
 1612|And did it hurt less?
 1613|…No. It hurt more.
 1614|Jisoo looked at me for a long time, then laid her hand over the IV tape on the back of my hand. My bare wrist, its brace taken off, felt empty.
 1615|I have conditions.
-1616|I will.
+1616|All right.
 1617|No running away. When you're curious about something, ask instead of guessing. And no all-nighters.
 1618|The third one's a bit hard, given my job…
-1619|Then when you pull an all-nighter, report it.
-1620|...Yes.
+1619|Then when you pull one, report it to me.
+1620|…Yes.
 1621|Let's go slowly. I've been burned once too, so I can't go fast. But let's not go backward.
 1622|Outside the window, it was getting light. Without letting go of my hand, Jisoo began to doze in her chair.
 1623|I looked down at that hand. The hand that carried books, the hand that handed me a cup of tea.

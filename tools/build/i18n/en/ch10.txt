@@ -48,9 +48,9 @@
 1346|You're doing it right now.
 1347|That Sunday, Seoyun asked me a favor.
 1348|(text) Dad, can you send me some Korean picture books? I need them for an assignment. Pick them yourself. Don't order online.
-1349|(reply) You know I can't tell good art.
+1349|(reply) I don't know the first thing about art, remember?
 1350|(text) That's why it's fun. I need ones picked with your eyes.
-1351|The big bookstore was too big to know what to choose. I wandered for an hour and came out empty-handed.
+1351|The big bookstore had so many books I couldn't tell where to start. I wandered for an hour and came out empty-handed.
 1352|On the way back, I took a wrong turn in an alley behind the office. A neighborhood I'd walked for ten years, and an alley I'd never seen.
 1353|At the end of the alley was a small sign. Handwritten on a wooden board.
 1354|“Comma Books.”
@@ -60,7 +60,7 @@
 1358|Welcome— Oh?
 1359|She stood up from behind the counter. Round glasses, mustard cardigan. Not soaked, this time.
 1360|Umbrella Guy!
-1361|…Book Lady.
+1361|…Miss Books.
 1362|Having said it, we both laughed, embarrassed.
 1363|I waited three weeks. To give your umbrella back. I went to that bus stop every rainy day, but you never came.
 1364|I don't usually use that stop. I just walked there that one day.
@@ -97,7 +97,7 @@
 1395|She looked at me quietly. The same eyes that had looked up at me at the bus stop.
 1396|I see why your daughter wanted to borrow her dad's eyes.
 1397|When I paid and was about to leave, she spoke.
-1398|I'm Yoon Jisoo. Not Book Lady. I'm past forty, a bit old for “lady.”
+1398|I'm Yoon Jisoo. Not Miss Books. I'm past forty, a bit old for “Miss.”
 1399|Han Jeongwoo. And “guy”… is accurate.
 1400|Take a wrong turn again sometime, Jeongwoo.
 1401|Walking out of the alley, I realized: there was no way I could take a wrong turn in a neighborhood I'd walked for ten years.

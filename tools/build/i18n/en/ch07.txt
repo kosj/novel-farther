@@ -6,13 +6,13 @@
 1025|Python's a snake. These are letters. Easier.
 1026|And so at forty-six I learned hiragana. With cards taped inside a stall in the office restroom.
 1027|Boss, there's a “ぬ” taped up in the restroom. That's yours, isn't it?
-1028|It's “nu.” I keep mixing it up with “me,” so I put it up.
+1028|It's “nu.” I keep mixing it up with “め,” so I put it up.
 1029|I thought it was a drawing of an earthworm.
 1030|Every night we practiced interviews at the kitchen table. I played the professor. Seoyun wrote the questions, and I read them without understanding a word.
 1031|Anata wa… naze… kono daigaku o… erabimashita ka.
 1032|Your pronunciation makes me less nervous. Good. Once more.
 1033|Seoyun answered at length in Japanese. I didn't understand a single word. But in the middle I heard “otōsan” three times.
-1034|You just talked about Dad, didn't you?
+1034|You were talking about me just now, weren't you?
 1035|…No.
 1036|Otōsan means dad. I memorized that one.
 1037|Ugh, I shouldn't have taught you.
@@ -23,37 +23,37 @@
 1042|(Pretend not to notice and read the next question)
 1043|I pretended not to hear and turned a page of the questions.
 1044|…You're not asking.
-1045|You'll have your own timing.
+1045|I figure you've got your own order for things.
 1046|Yeah. I do.
 1047|December. The portfolio deadline approached. She had to choose twenty pieces.
 1048|Seoyun had spread about a hundred drawings across the academy studio floor and sat in the middle of them.
 1049|I can't choose. They all seem bad, and I can't let any of them go.
 1050|I opened the “seoyun_art” folder on my phone. It was past v300 now.
-1051|I can't tell art, but I can read logs. I know which ones you kept working on the longest.
+1051|I don't know the first thing about art, but I can read logs. I know which ones you kept working on the longest.
 1052|I sorted by file modification time. The drawings Seoyun had reworked for days rose to the top.
 1053|A man running dead last. The plate outside the door. A back asleep at the table. Grandpa fixing a bicycle. A wrinkled hand pouring barley tea.
-1054|…They're all people. And all people from our house.
+1054|…They're all people. And they're all our people.
 1055|You finished the landscapes in a day. The people you held on to for a week each.
 1056|Seoyun looked at the screen for a long time. Then she picked those drawings up off the floor one by one.
-1057|My teacher says to put in a variety. Still life, landscape, figures, evenly.
+1057|My teacher says to mix it up. Some still life, some landscape, some figures.
 1058|Twenty pieces. What should go in?
 1059|“Wouldn't it be safer to mix them evenly, like your teacher says?”
 1060|Safe is boring. You didn't live a safe life either.
-1061|Dad wanted to live safely.
+1061|I wanted to, though.
 1062|But you had me. That's the least safe thing there is.
 1063|“Put in the ones you looked at the longest. Those are your drawings.”
 1064|And if I fail?
-1065|Then that school doesn't know how to see people.
+1065|Then that school's a poor judge of people.
 1066|…Dad, that was kind of cool just now. If only you weren't wearing your company ID.
 1067|Of the twenty, three became landscapes and still lifes. The other seventeen were all people.
-1068|All twenty became people.
+1068|All twenty ended up being people.
 1069|On the cover, she put the hands from when she was seven beside the hands from when she was nineteen.
 1070|Seoyun gave it a title. <The Same Hand, Twelve Years>.
 1071|That winter, there was one more incident.
 1072|Ten at night, I heard someone at the front door. Through the peephole I saw Seoyun standing with someone. A boy in a school uniform.
 1073|The boy handed Seoyun something, bowed his head, and ran down the stairs.
 1074|Seoyun came in holding a wrapped scarf. Her cheeks were red. Not just from the cold, it seemed.
-1075|(It's come. Here it comes again. This is harder than kimbap.)
+1075|(Here it is. Here it is again. This is harder than kimbap.)
 1076|A scarf seen through the peephole.
 1077|(Pretend I saw nothing and watch TV)
 1078|I was watching the switched-off TV very seriously.
@@ -63,18 +63,18 @@
 1082|“Who is he. Name, grade, class, career goals.”
 1083|Dad, are you an interviewer?
 1084|These days Dad conducts interviews in Japanese.
-1085|A friend from the academy. Just a friend. …Until he confessed just now.
+1085|A friend from the academy. Just a friend. …Or he was, until he told me he likes me.
 1086|Seoyun plopped down on the sofa. She set the scarf on her lap and stared down at it for a long time.
 1087|I turned him down.
 1088|Oh… okay. Why?
 1089|I'm going to Japan in three months. And… he's nice to me, but he doesn't look at my drawings. He just says they're pretty.
-1090|I like someone who looks at my drawings for a long time. Like you, even if they can't tell good art, someone who looks for a long time.
+1090|I like people who look at my drawings for a long time. Like you. You don't know the first thing about art, but you keep looking.
 1091|Seoyun. Someone like Dad might be a little boring.
 1092|I know. They don't make your heart flutter.
 1093|Seoyun laughed, and I laughed too. Then I washed the same cup twice.
 1094|Seoyun said she politely returned the scarf the next day. And that she drew the boy a picture.
-1095|When I asked what she drew, Seoyun laughed. “A drawing of the scarf. We'll call it received.”
-1096|At the end of December we made kimjang at my parents' house. It was the last kimjang the four of us would make together.
+1095|When I asked what she drew, Seoyun laughed. “The scarf. I told him to count it as accepted.”
+1096|At the end of December we did the kimjang at my parents' house. It was the last one all four of us would do together.
 1097|For the first time, Mother taught Seoyun the seasoning ratios. Moving forty years of eyeballing into measuring cups.
 1098|Write it down. When I die, this taste is gone.
 1099|Grandma, don't say that.
