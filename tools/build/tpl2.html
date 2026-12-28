@@ -92,18 +92,22 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 @keyframes kb{from{transform:scale(1.02) translate(var(--kx0,0%),var(--ky0,0%))}to{transform:scale(1.1) translate(var(--kx1,-1.5%),var(--ky1,-1%))}}
 .scene::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 55%,rgba(10,14,30,.5)),linear-gradient(180deg,transparent 52%,rgba(10,14,30,.45))}
 #fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* 세로 화면: 그림을 위쪽 72%에 크게 두고, 그 아래는 같은 그림을 뒤집어 흐린 것이 이어 받아 빈 띠로 보이지 않게 합니다 */
 @media (max-aspect-ratio:4/5){
-  .scene{bottom:auto;height:66%;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
-  .layer img{object-position:var(--fx,50%) 50%}
+  .layer img{height:72%;object-position:var(--fx,50%) 50%;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+  .layer::before{content:"";position:absolute;left:-40px;right:-40px;top:calc(72% - 84px);bottom:-50px;background:var(--src) var(--fx,50%) 100%/auto 72vh no-repeat;transform:scaleY(-1);filter:blur(16px) brightness(.74) var(--mf,)}
   .layer.on img{animation:breathe var(--kbd,32s) ease-in-out infinite alternate}
-  .scene .layer img{transition:filter 1.4s ease,object-position 1.5s cubic-bezier(.45,.05,.25,1)}
-  .scene .layer.cut img{transition:none}
   :root{--fs:clamp(88px,12.5vh,124px)}
 }
 @keyframes breathe{from{transform:scale(1.02)}to{transform:scale(1.07)}}
 #game.shake .scene{animation:shake .38s}
 /* 감정 연출: 말하는 사람의 표정에 따라 장면 그림의 빛과 색, 효과가 바뀝니다 */
-.scene .layer img{transition:filter 1.4s ease}
+#game .scene .layer img{filter:var(--mf,none);transition:filter 1.4s ease}
+@media (max-aspect-ratio:4/5){
+  #game .scene .layer img{transition:filter 1.4s ease,object-position 1.5s cubic-bezier(.45,.05,.25,1)}
+  .layer::before{transition:background-position 1.5s cubic-bezier(.45,.05,.25,1)}
+  #game .scene .layer.cut img,.layer.cut::before{transition:none}
+}
 .mood{position:absolute;inset:0;pointer-events:none}
 .mood i{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
 .mood i[data-m=blue]{background:radial-gradient(ellipse at 50% 42%,transparent 34%,rgba(16,30,70,.6)),linear-gradient(rgba(70,105,170,.18),rgba(40,60,120,.24))}
@@ -115,17 +119,17 @@ h1 span{display:inline-block;clip-path:inset(-25% 100% -25% -5%);animation:write
 .mood i[data-m=think]{background:radial-gradient(ellipse at 50% 44%,transparent 48%,rgba(20,26,52,.42))}
 .mood i[data-m=ser]{background:radial-gradient(ellipse at 50% 46%,transparent 52%,rgba(6,8,18,.4))}
 #game[data-mood=blue] .mood i[data-m=blue],#game[data-mood=warm] .mood i[data-m=warm],#game[data-mood=joy] .mood i[data-m=joy],#game[data-mood=ang] .mood i[data-m=ang],#game[data-mood=emb] .mood i[data-m=emb],#game[data-mood=dim] .mood i[data-m=dim],#game[data-mood=think] .mood i[data-m=think],#game[data-mood=ser] .mood i[data-m=ser]{opacity:1}
-#game[data-mood=blue] .scene .layer img{filter:saturate(.55) brightness(.86) contrast(.96)}
-#game[data-mood=warm] .scene .layer img{filter:saturate(1.1) brightness(1.05) sepia(.14)}
-#game[data-mood=joy] .scene .layer img{filter:saturate(1.16) brightness(1.06)}
-#game[data-mood=ang] .scene .layer img{filter:saturate(1.2) contrast(1.1)}
-#game[data-mood=dim] .scene .layer img{filter:brightness(.8) saturate(.78)}
-#game[data-mood=think] .scene .layer img{filter:brightness(.92) saturate(.9)}
-#game[data-mood=ser] .scene .layer img{filter:contrast(1.12) saturate(.8)}
+#game[data-mood=blue]{--mf:saturate(.55) brightness(.86) contrast(.96)}
+#game[data-mood=warm]{--mf:saturate(1.1) brightness(1.05) sepia(.14)}
+#game[data-mood=joy]{--mf:saturate(1.16) brightness(1.06)}
+#game[data-mood=ang]{--mf:saturate(1.2) contrast(1.1)}
+#game[data-mood=dim]{--mf:brightness(.8) saturate(.78)}
+#game[data-mood=think]{--mf:brightness(.92) saturate(.9)}
+#game[data-mood=ser]{--mf:contrast(1.12) saturate(.8)}
 @media (prefers-reduced-motion:no-preference){#game[data-mood=ang] .mood i[data-m=ang]{animation:throb 1.7s ease-in-out infinite}}
 @keyframes throb{50%{opacity:.5}}
 .burst{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-@media (max-aspect-ratio:4/5){.burst{bottom:auto;height:66%}}
+@media (max-aspect-ratio:4/5){.burst{bottom:auto;height:72%}}
 .burst b{position:absolute;display:block}
 .burst .sp{width:var(--z);height:var(--z);background:#fff7cf;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);filter:drop-shadow(0 0 6px #ffe9a0);opacity:0;animation:twinkle 1.4s ease-out forwards}
 @keyframes twinkle{0%{opacity:0;transform:scale(.2) rotate(0)}30%{opacity:1;transform:scale(1.1) rotate(25deg)}100%{opacity:0;transform:scale(.6) rotate(70deg) translateY(-10px)}}
@@ -308,7 +312,7 @@ html[lang=en] .book p{font-size:clamp(23px,3.2vh,30px)}
 /* 몽타주: 지난 장면이 사진처럼 한 장씩 내려앉습니다 */
 .montage{position:absolute;inset:0;z-index:4;background:rgba(8,10,22,.72);animation:fadein .8s}
 .montage img{position:absolute;left:50%;top:46%;width:min(720px,84vw,118vh);aspect-ratio:16/9;object-fit:cover;border:10px solid #fbfaf5;border-bottom-width:30px;box-shadow:0 24px 60px rgba(0,0,0,.6);opacity:0;transform:translate(-50%,-50%);animation:mont 2.1s cubic-bezier(.2,.7,.3,1) forwards}
-@media (max-aspect-ratio:4/5){.montage img{width:88vw;top:40%;border-width:7px;border-bottom-width:22px}}
+@media (max-aspect-ratio:4/5){.montage img{width:90vw;aspect-ratio:4/3;object-position:var(--mx,50%) 50%;top:42%;border-width:7px;border-bottom-width:22px}}
 @keyframes mont{0%{opacity:0;transform:translate(-50%,-62%) rotate(calc(var(--r)*3)) scale(1.12)}30%{opacity:1}100%{opacity:1;transform:translate(-50%,-50%) rotate(var(--r)) scale(1)}}
 /* 저장 칸, 갈림길 */
 .sheet.wide{max-width:760px}
@@ -1129,6 +1133,7 @@ function showScene(src, same){
   let fired = false;
   const go = () => {
     if(fired) return; fired = true;
+    L.style.setProperty("--src", "url('"+src+"')");
     if(same && O.classList.contains("on")){
       // 같은 장면의 표정만 바뀐 그림: 카메라 움직임을 그대로 이어받아 얼굴만 바뀌어 보이게
       ["--kx0","--ky0","--kx1","--ky1","--fx","--kbd"].forEach(v=>L.style.setProperty(v, O.style.getPropertyValue(v)));
@@ -1159,13 +1164,15 @@ function focusNow(n, first){
     else { for(const k of ["서윤","지수"]) if(x===null && n[1].includes(NAME(k))) x = at(FID[k]); if(x===null && /^(나는|내 |나도|I |My |僕)/.test(n[1])) x = at("j"); }
   } else if(n && n.c){   // 선택지: 두 사람이 한 화면에 들어오면 둘 다, 아니면 고르는 정우
     const xs = list.map(e=>+e.slice(1)), lo = Math.min(...xs), hi = Math.max(...xs);
-    x = xs.length>1 && hi-lo<=34 ? (lo+hi)/2 : at("j");
+    x = xs.length>1 && hi-lo<=seenW()*100-6 ? (lo+hi)/2 : at("j");
   }
   return x===null && first ? (list.length ? +list[0].slice(1) : 50) : x;
 }
-// !! focus N: 그림이 바뀔 때까지 초점을 가로 N%에 고정합니다(두 사람 사이, 겹쳐진 손처럼 말하는 사람 쪽이 아닌 곳)
-function focusSet(){ if(st.obg) return null; for(let k=st.i;k>=0;k--){ const n = S[k]; if(!n) continue; if(n.sd==="focus") return +n.a; if(n.bg || n.v!==undefined) return null; } return null; }
-function focusX(x){ const b = $("la").getBoundingClientRect(), w = Math.min(.98, b.width/Math.max(1,b.height)*9/16); return Math.max(0, Math.min(100, (x/100 - w/2)/(1-w)*100)).toFixed(1)+"%"; }
+// !! focus N: 그림이 바뀔 때까지 초점을 가로 N%에 고정합니다(두 사람 사이, 겹쳐진 손처럼 말하는 사람 쪽이 아닌 곳). 0이면 고정을 풉니다
+function focusSet(){ if(st.obg) return null; for(let k=st.i;k>=0;k--){ const n = S[k]; if(!n) continue; if(n.sd==="focus") return +n.a || null; if(n.bg || n.v!==undefined) return null; } return null; }
+// 지금 화면에 그림이 가로로 얼마나 보이는지(0~1). 가로 화면에서는 거의 1
+function seenW(){ const b = $("la").firstElementChild; return Math.min(.98, b.offsetWidth/Math.max(1,b.offsetHeight)*9/16); }
+function focusX(x, w=seenW()){ return Math.max(0, Math.min(100, (x/100 - w/2)/(1-w)*100)).toFixed(1)+"%"; }
 function focusOn(n){ const x = focusNow(n, false); if(x!==null) $(layerOn).style.setProperty("--fx", focusX(x)); }
 function showLoc(name){
   const el = $("loc"); el.textContent = name; el.classList.remove("show"); void el.offsetWidth; el.classList.add("show");
@@ -1366,7 +1373,7 @@ function showMontage(n){
   beatOn = true; $("box").classList.add("hid"); hideFace(); hideBook();
   if(skip) { beatT = setTimeout(()=>advance(), 30); return; }
   const m = $("montage"), list = String(n.a).split(","), each = reduce ? 1500 : 1750;
-  m.innerHTML = list.map((k,i)=>{ const [b,v] = k.split("/"); return '<img alt="" src="'+(v ? PIC("images/anim/bg_"+b+"_"+v+".jpg") : BG[b].img)+'" style="animation-delay:'+(i*each)+'ms;--r:'+[-2.4,1.8,-1.2,2.6,-1.9][i%5]+'deg">'; }).join("");
+  m.innerHTML = list.map((k,i)=>{ const [b,v] = k.split("/"); return '<img alt="" src="'+(v ? PIC("images/anim/bg_"+b+"_"+v+".jpg") : BG[b].img)+'" style="--mx:'+focusX(+(FOC[k.replace("/","_")]||"o50").split(" ")[0].slice(1), .75)+';animation-delay:'+(i*each)+'ms;--r:'+[-2.4,1.8,-1.2,2.6,-1.9][i%5]+'deg">'; }).join("");
   m.hidden = false;
   beatT = setTimeout(()=>{ if(beatOn && view==="play") advance(); }, list.length*each + 1500);
 }
